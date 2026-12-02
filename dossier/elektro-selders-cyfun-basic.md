@@ -58,6 +58,7 @@ Schema van de opstelling: `schema-lab.html`.
 Alle beleidsdocumenten zijn gebaseerd op de CCB-sjablonen voor CyFun Basic (cyfun.eu, toolbox, NL), ingekort tot wat voor een eenmanszaak geldt. Ze gelden pas na goedkeuring en ondertekening door de zaakvoerder (versietabel in elk document).
 | PR.PS-05.1 | Webfilter: Edge met Microsoft Defender SmartScreen aan, "Block potentially unwanted apps" aan (was uit), "Website typo protection" aan, "Automatic HTTPS" aan (was uit), "Enhance your security on the web" op Balanced (was uit) | 02-12-2026 | `bewijs/2026-12-02_filter_edge-smartscreen.png` |
 | PR.PS-05.1 | E-mailfilter: Gmail-spamfilter actief (4 berichten in Spam); geen eigen filters of uitzonderingen, geen geblokkeerde adressen | 02-12-2026 | `bewijs/2026-12-02_filter_gmail-spam-map.png` (lijst afgesneden: bevat adressen), `…_filter_gmail-filters-geen.png` |
+| PR.AA-01.1 | Windows Account Lockout Policy nagekeken: 10 pogingen, 10 minuten vergrendeld, teller reset na 10 minuten, ook voor Administrator (standaardwaarden, conform beleid 01) | 02-12-2026 | `bewijs/2026-12-02_lockout-windows-account-lockout-policy.png` |
 
 ## 3. Toets aan het Basic-document (CCB, CyFun 2025, versie 2025-10-01)
 
@@ -68,7 +69,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | Eis | Omschrijving | Stand | Waar / wat ontbreekt |
 |---|---|---|---|
 | ID.AM-08.2 | Patches en beveiligingsupdates geïnstalleerd | Aangetoond | Small: Windows Update, routerfirmware; maandelijkse controle (Small 5d) |
-| PR.AA-01.1 | Identiteiten en wachtwoorden beheerd | Aangetoond | `toegangsrechten.md`, beleid 01. Windows-lockoutbeleid nog in te stellen |
+| PR.AA-01.1 | Identiteiten en wachtwoorden beheerd | Aangetoond | `toegangsrechten.md`, beleid 01, lockoutbeleid aangetoond |
 | PR.AA-03.2 | MFA bij toegang op afstand | Aangetoond | Geen toegang op afstand in scope; mailbox met MFA (Small punt 1) |
 | PR.AA-05.1 | Toegangsrechten bepaald, beheerd, afgedwongen, herzien | Aangetoond | `toegangsrechten.md`; herziening halfjaarlijks, eerste nog uit te voeren |
 | PR.AA-05.2 | Wie heeft toegang tot bedrijfskritieke informatie, en hoe | Aangetoond | `toegangsrechten.md`, deel 2 |
@@ -126,7 +127,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - Herziening toegangsrechten: halfjaarlijks, op dezelfde dag als het incidentcontactblad en de restore-test (Small 5a, 5b).
 - Verschil lab/klant: de printer Brother DCP-J1460DW hangt op het thuisnetwerk van de dienstverlener, niet op het kantoornetwerk ElektroSelders. Bij een klant hangt hij op het kantoornetwerk en krijgt hij dezelfde behandeling als de router: standaardwachtwoord van de beheerpagina wijzigen, firmware bijwerken.
 - Open: firmware van smartphone en printer nakijken; Google Play Protect op de smartphone; WordPress.com-back-up (Jetpack) nakijken en een restore-test plannen; de gebruiker met rol Klant op WordPress.com heeft geen MFA (WordPress.com biedt dat alleen per WordPress.com-account).
-- Open na stap 5: goedkeuring en ondertekening van beleid 00–05 door de zaakvoerder; Windows-lockoutbeleid instellen; gebruikersgedrag monitoren (DE.CM-03.1: te beoordelen of Defender volstaat op Basic); tweede back-upschijf buiten het gebouw; restore-test website.
+- Open na stap 5: goedkeuring en ondertekening van beleid 00–05 door de zaakvoerder; gebruikersgedrag monitoren (DE.CM-03.1: te beoordelen of Defender volstaat op Basic); tweede back-upschijf buiten het gebouw; restore-test website.
 - Bevinding 02-12-2026: Gmail zet de meldingen van de eigen WordPress-site (nieuwe klant, nieuwe gebruiker) in Spam, omdat WordPress.com ze verstuurt namens het Gmail-adres. Bij een klant betekent dat gemiste afspraken. Mogelijke oplossing: één filter "never send to Spam" voor het afzenderadres van WordPress.com, en alleen dat; of de meldingen laten versturen vanaf een WordPress.com-adres. Nog te beslissen.
 - Volgende stap: de open punten hierboven afwerken, dan zelfevaluatie met de CCB-tool.
 

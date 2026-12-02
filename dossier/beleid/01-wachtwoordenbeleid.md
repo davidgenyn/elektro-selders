@@ -22,6 +22,6 @@ Gebaseerd op het CCB-sjabloon "Wachtwoordenbeleid", aangepast: geen verplichte p
 5. **Bewaren:** offline op papier in de afgesloten kast (zie incidentcontactblad), of in een wachtwoordmanager die de zaakvoerder kiest. Niet in de browser, niet in een mail, niet in een notitie op de pc.
 6. **Nooit delen**, ook niet met de dienstverlener. De dienstverlener werkt onder toezicht met de account van de klant; de klant typt het wachtwoord zelf.
 7. **Wisselen** meteen bij vermoeden van lek, na elk incident, en als iemand die het kende de zaak verlaat (gedeelde wifi-sleutel, routerbeheerder).
-8. **Mislukte aanmeldingen:** na 5 mislukte pogingen 5 minuten wachten (Windows: standaard lockout-beleid instellen; WordPress.com en Gmail doen dit zelf).
+8. **Mislukte aanmeldingen:** na 10 mislukte pogingen is het account 10 minuten vergrendeld (Windows-standaard sinds 2022, aanbevolen door Microsoft en NIST; vastgesteld 02-12-2026). WordPress.com en Gmail doen dit zelf.
 9. **Beginwachtwoorden** die de dienstverlener instelt, wijzigt de gebruiker bij de eerste aanmelding.
 10. **Ongebruikte accounts** worden na 90 dagen uitgeschakeld, bij de halfjaarlijkse herziening.

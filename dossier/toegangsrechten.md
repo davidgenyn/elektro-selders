@@ -46,7 +46,7 @@ Elk account heeft alleen wat zijn taak vraagt:
 
 - Bij elke wijziging (nieuw toestel, nieuwe medewerker, vertrek, nieuwe dienst) wordt deze lijst aangepast, op de dag zelf. Bij vertrek: account uitschakelen, wifi-sleutel van het kantoor wijzigen als de persoon die kende.
 - Halfjaarlijkse herziening: elk account nalopen (nog nodig? juiste rechten?), accounts die 90 dagen niet gebruikt zijn uitschakelen.
-- Nieuwe accounts: beginwachtwoord wordt bij de eerste aanmelding door de gebruiker gewijzigd; na 5 mislukte aanmeldpogingen 5 minuten vergrendeling (Windows-lockoutbeleid; nog in te stellen op de kantoor-pc).
+- Nieuwe accounts: beginwachtwoord wordt bij de eerste aanmelding door de gebruiker gewijzigd; na 10 mislukte aanmeldpogingen 10 minuten vergrendeling (Windows Account Lockout Policy, standaard; vastgesteld 02-12-2026).
 - Wachtwoorden volgens `beleid/01-wachtwoordenbeleid.md`.
 
 | Datum | Door | Wat |
