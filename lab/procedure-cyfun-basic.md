@@ -89,7 +89,22 @@ Elke online dienst die je tegenkomt, krijgt meteen een nulmeting van het account
 ### WordPress.com
 Mijn WordPress.com-account > Beveiliging: wachtwoord instellen, tweestapsverificatie met authenticator-app (back-upcodes offline), herstel-e-mail. Schermafbeelding vóór en ná.
 
+## Stap 5 — Beleid en papieren eisen
+
+Het CCB biedt negen Word-sjablonen voor Basic (cyfun.eu > Toolbox > Policy templates, ook in het Nederlands). Ze zijn geschreven voor een bedrijf met IT-afdeling, AD, VLAN's en een CIRT. Voor een micro-kmo: inkorten tot wat geldt, en per sjabloon één zin waarom de rest niet van toepassing is. Documentcontrole en versietabel van het CCB overnemen, zodat de verificateur de structuur herkent.
+
+Wat ervan gemaakt is bij deze testklant (`dossier/beleid/`):
+- 00 Cyberbeveiligingsbeleid: rollen, wettelijke eisen, risicostrategie, risicoanalyse als tabel van 10 dreigingen, prioritering. Dekt in één document zes eisen.
+- 01 Wachtwoorden, 02 Netwerk, 03 Updates, 04 Back-up en herstel (met RPO/RTO en rampscenario's), 05 10 gouden regels (te ondertekenen).
+- Toegangsbeleid en Assetmanagement niet apart: `toegangsrechten.md` en `inventaris.md` aangevuld met wat in het sjabloon stond en bij ons ontbrak.
+- Cyber Incident Response Plan niet overgenomen (18 pagina's): het incidentcontactblad uitgebreid met classificatie, wie beslist, datalekmelding en evaluatie na incident.
+
+Het beleid telt pas als de zaakvoerder het goedkeurt en ondertekent. Zonder handtekening blijft GV.PO-01.1 "gedeeltelijk".
+
 ## Valkuilen
+
+- De cyfun.eu-site blokkeert geautomatiseerde opvragingen; de sjablonen zelf downloaden in de browser.
+- Het CCB-wachtwoordsjabloon bevat nog een verplichte periodieke wissel; dat is achterhaald (NIST SP 800-63B) en het sjabloon zegt dat zelf in de inleiding. Niet overnemen.
 
 - Een WordPress.com-account kan bestaan zonder wachtwoord (magic link via e-mail). Dan is de hele site zo veilig als de mailbox. Altijd wachtwoord én MFA zetten.
 - Na het wijzigen van wachtwoord of MFA weigert WordPress.com gevoelige wijzigingen met "A fresh access token must be used to access this endpoint". Uitloggen, opnieuw inloggen, dan de herstel-e-mail invullen.
@@ -108,4 +123,4 @@ Mijn WordPress.com-account > Beveiliging: wachtwoord instellen, tweestapsverific
 
 ## Nog niet in deze procedure
 
-Stap 5 volgt.
+Alle vijf stappen uitgewerkt. Open punten staan in het dossier, deel 4.

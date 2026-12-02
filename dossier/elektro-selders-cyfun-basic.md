@@ -8,7 +8,7 @@
 | Vorig niveau | CyFun Small, afgerond 11 november 2026 (`elektro-selders-cyfun-small.md`) |
 | Datum opmaak | 21 november 2026 |
 | Laatste bijwerking | 2 december 2026 |
-| Status | In uitvoering. Stap 1 firewall aangetoond; stap 2 logs ingericht (back-up van de logs open, 4c); stap 3 toegangsrechten vastgelegd; stap 4 inventaris vastgelegd, WordPress.com-account beveiligd. |
+| Status | In uitvoering. Stap 1 firewall aangetoond; stap 2 logs ingericht (back-up van de logs open, 4c); stap 3 toegangsrechten vastgelegd; stap 4 inventaris vastgelegd, WordPress.com-account beveiligd; stap 5 beleid geschreven (goedkeuring door de klant open). |
 
 Bron: `CyFun2025_Booklet-BASIC.pdf` (CCB). Basic telt 34 eisen in 6 functies; 13 daarvan zijn key measures (Annex A). Het CCB schrijft dat de key measures op dit niveau verplicht aangepakt moeten worden.
 
@@ -46,6 +46,16 @@ Schema van de opstelling: `schema-lab.html`.
 | PR.AA-01.1, GV.RR-04.1 | Nulmeting WordPress.com-eigenaarsaccount `lotusflowcontact`: geen wachtwoord ingesteld (aanmelding via e-maillink), geen tweestapsverificatie, geen herstel-e-mail | 29-11-2026 | `bewijs/2026-11-29_wp_wordpresscom-beveiliging-voor.png` |
 | PR.AA-01.1, GV.RR-04.1 | WordPress.com-eigenaarsaccount: wachtwoord ingesteld (wachtzin, anders dan Gmail), tweestapsverificatie met authenticator-app, back-upcodes offline, herstel-e-mail toegevoegd | 02-12-2026 | `bewijs/2026-12-02_wp_wordpresscom-beveiliging-na.png` |
 | ID.AM-01.1, 02.1, 07.1 | Inventaris opgesteld: hardware, software en diensten, gegevens | 02-12-2026 | `inventaris.md` |
+| GV.PO-01.1, GV.OC-03.1, GV.RM-03.1, ID.RA-01.1, ID.RA-05.1, ID.AM-05.1 | Cyberbeveiligingsbeleid met rollen, wettelijke eisen, risicostrategie en risicoanalyse (10 dreigingen), prioritering | 02-12-2026 | `beleid/00-cyberbeveiligingsbeleid.md` |
+| PR.AA-01.1 | Wachtwoordenbeleid | 02-12-2026 | `beleid/01-wachtwoordenbeleid.md` |
+| PR.IR-01.1, PR.AA-03.1 | Netwerkbeveiligingsbeleid | 02-12-2026 | `beleid/02-netwerkbeveiligingsbeleid.md` |
+| ID.AM-08.2 | Beleid updates en kwetsbaarheden | 02-12-2026 | `beleid/03-updatebeleid.md` |
+| PR.DS-11.1, RC.RP-01.1 | Back-up- en herstelbeleid met RPO/RTO en rampscenario's | 02-12-2026 | `beleid/04-backup-en-herstelbeleid.md` |
+| PR.AT-01.1 | 10 gouden regels, te ondertekenen door elke gebruiker | 02-12-2026 | `beleid/05-10-gouden-regels.md` |
+| PR.DS-01.9, ID.AM-05.1 | Afvoer van toestellen en prioritering toegevoegd aan de inventaris | 02-12-2026 | `inventaris.md`, deel 4 en 5 |
+| RS.MA-01.1, RS.CO-02.1, ID.IM-03.1 | Incidentcontactblad uitgebreid: classificatie, wie beslist, datalekmelding GBA, evaluatie na incident | 02-12-2026 | `incidentcontactblad-sjabloon.md` |
+
+Alle beleidsdocumenten zijn gebaseerd op de CCB-sjablonen voor CyFun Basic (cyfun.eu, toolbox, NL), ingekort tot wat voor een eenmanszaak geldt. Ze gelden pas na goedkeuring en ondertekening door de zaakvoerder (versietabel in elk document).
 
 ## 3. Toets aan het Basic-document (CCB, CyFun 2025, versie 2025-10-01)
 
@@ -56,7 +66,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | Eis | Omschrijving | Stand | Waar / wat ontbreekt |
 |---|---|---|---|
 | ID.AM-08.2 | Patches en beveiligingsupdates geïnstalleerd | Aangetoond | Small: Windows Update, routerfirmware; maandelijkse controle (Small 5d) |
-| PR.AA-01.1 | Identiteiten en wachtwoorden beheerd | Gedeeltelijk | Aparte accounts, routerbeheerder hernoemd (Small); regels voor wijziging en vertrek in `toegangsrechten.md`, deel 4. Geen wachtwoordbeleid op papier |
+| PR.AA-01.1 | Identiteiten en wachtwoorden beheerd | Aangetoond | `toegangsrechten.md`, beleid 01. Windows-lockoutbeleid nog in te stellen |
 | PR.AA-03.2 | MFA bij toegang op afstand | Aangetoond | Geen toegang op afstand in scope; mailbox met MFA (Small punt 1) |
 | PR.AA-05.1 | Toegangsrechten bepaald, beheerd, afgedwongen, herzien | Aangetoond | `toegangsrechten.md`; herziening halfjaarlijks, eerste nog uit te voeren |
 | PR.AA-05.2 | Wie heeft toegang tot bedrijfskritieke informatie, en hoe | Aangetoond | `toegangsrechten.md`, deel 2 |
@@ -73,20 +83,20 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 
 | Eis | Omschrijving | Stand | Waar / wat ontbreekt |
 |---|---|---|---|
-| GV.OC-03.1 | Wettelijke en reglementaire eisen geïdentificeerd | Afwezig | |
-| GV.RM-03.1 | Strategie voor cyberrisico's | Afwezig | |
+| GV.OC-03.1 | Wettelijke en reglementaire eisen geïdentificeerd | Aangetoond | beleid 00, deel 4 |
+| GV.RM-03.1 | Strategie voor cyberrisico's | Aangetoond | beleid 00, deel 5 |
 | GV.RR-04.1 | Personeel met toegang tot kritieke info geauthenticeerd | Gedeeltelijk | Persoonlijke accounts; MFA op mailbox en WordPress.com. Lokale Windows-accounts zonder MFA |
-| GV.PO-01.1 | Beleid en procedures vastgelegd, goedgekeurd, gecommuniceerd | Afwezig | Small-afspraken 5a–5e zijn afspraken, geen beleid |
+| GV.PO-01.1 | Beleid en procedures vastgelegd, goedgekeurd, gecommuniceerd | Gedeeltelijk | beleid 00–05 geschreven; goedkeuring en ondertekening door de zaakvoerder open |
 | ID.AM-01.1 | Inventaris infrastructuur | Aangetoond | `inventaris.md`, deel 1; firmware smartphone en printer nog na te kijken |
 | ID.AM-02.1 | Inventaris software en diensten | Aangetoond | `inventaris.md`, deel 2 |
-| ID.AM-05.1 | Prioritering van middelen | Afwezig | |
+| ID.AM-05.1 | Prioritering van middelen | Aangetoond | `inventaris.md` deel 4; beleid 00 deel 5 |
 | ID.AM-07.1 | Gegevens geïdentificeerd | Aangetoond | `inventaris.md`, deel 3 |
-| ID.RA-01.1 | Dreigingen en kwetsbaarheden geïdentificeerd | Gedeeltelijk | Nulmeting Small: zwaktes, geen dreigingen |
-| ID.RA-05.1 | Risicoanalyse | Afwezig | |
-| ID.IM-03.1 | Evaluatie na incident | Afwezig | |
+| ID.RA-01.1 | Dreigingen en kwetsbaarheden geïdentificeerd | Aangetoond | beleid 00, deel 5 (10 dreigingen) |
+| ID.RA-05.1 | Risicoanalyse | Aangetoond | beleid 00, deel 5: kans, impact, maatregel, restrisico |
+| ID.IM-03.1 | Evaluatie na incident | Aangetoond | incidentcontactblad, "Na het incident" |
 | PR.AA-03.1 | Wifi veilig ingesteld, beheerd en gemonitord | Gedeeltelijk | Instellingen aangetoond (Small punt 4); monitoring niet |
 | PR.AA-06.1 | Fysieke toegang ("should") | Gedeeltelijk | Advies gegeven (Small 5c) |
-| PR.AT-01.1 | Opleidingsprogramma | Afwezig | |
+| PR.AT-01.1 | Opleidingsprogramma | Gedeeltelijk | 10 gouden regels opgesteld; ondertekening door de zaakvoerder open; jaarlijkse herhaling vastgelegd |
 | PR.DS-01.9 | Veilige afvoer van toestellen | Afwezig | |
 | PR.PS-05.1 | Web- en e-mailfilters | Afwezig | |
 | DE.CM-01.1 | Firewall aan de netwerkgrens en op de endpoints | Aangetoond | Dit dossier, 21-11-2026 |
@@ -99,9 +109,9 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 
 | | Alle 34 | Key measures (13) |
 |---|---|---|
-| Aangetoond | 12 | 8 |
-| Gedeeltelijk | 11 | 5 |
-| Afwezig | 11 | 0 |
+| Aangetoond | 23 | 9 |
+| Gedeeltelijk | 9 | 4 |
+| Afwezig | 2 | 0 |
 
 ## 4. Afspraken en open punten
 
@@ -114,11 +124,13 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - Herziening toegangsrechten: halfjaarlijks, op dezelfde dag als het incidentcontactblad en de restore-test (Small 5a, 5b).
 - Verschil lab/klant: de printer Brother DCP-J1460DW hangt op het thuisnetwerk van de dienstverlener, niet op het kantoornetwerk ElektroSelders. Bij een klant hangt hij op het kantoornetwerk en krijgt hij dezelfde behandeling als de router: standaardwachtwoord van de beheerpagina wijzigen, firmware bijwerken.
 - Open: firmware van smartphone en printer nakijken; Google Play Protect op de smartphone; WordPress.com-back-up (Jetpack) nakijken en een restore-test plannen; de gebruiker met rol Klant op WordPress.com heeft geen MFA (WordPress.com biedt dat alleen per WordPress.com-account).
-- Volgende stap: beleid, risicoanalyse en overige papieren eisen (Govern, ID.RA, PR.AT, RS, RC).
+- Open na stap 5: goedkeuring en ondertekening van beleid 00–05 door de zaakvoerder; Windows-lockoutbeleid instellen; web- en mailfilters aantonen (PR.PS-05.1: SmartScreen in Edge, Gmail-spamfilter); gebruikersgedrag monitoren (DE.CM-03.1: te beoordelen of Defender volstaat op Basic); tweede back-upschijf buiten het gebouw; restore-test website.
+- Volgende stap: de open punten hierboven afwerken, dan zelfevaluatie met de CCB-tool.
 
 ## 5. Bijlagen
 
 - `bewijs/2026-11-21_*.png`, `bewijs/2026-11-22_*.png`: schermafbeeldingen (bestandsnaam = datum, onderwerp).
 - `toegangsrechten.md`: accounts, rechten, kritieke informatie, herziening.
-- `inventaris.md`: hardware, software en diensten, gegevens.
+- `inventaris.md`: hardware, software en diensten, gegevens, prioriteit, afvoer.
+- `beleid/00` t.e.m. `05`: cyberbeveiligingsbeleid, wachtwoorden, netwerk, updates, back-up en herstel, 10 gouden regels.
 - Small-dossier en bijlagen: `elektro-selders-cyfun-small.md`, `incidentcontactblad-sjabloon.md`, `schema-lab.html`.
