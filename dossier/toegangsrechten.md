@@ -45,9 +45,11 @@ Elk account heeft alleen wat zijn taak vraagt:
 ## 4. Beheer van deze lijst (PR.AA-05.1)
 
 - Bij elke wijziging (nieuw toestel, nieuwe medewerker, vertrek, nieuwe dienst) wordt deze lijst aangepast, op de dag zelf. Bij vertrek: account uitschakelen, wifi-sleutel van het kantoor wijzigen als de persoon die kende.
-- Halfjaarlijkse herziening: elk account nalopen (nog nodig? juiste rechten?), ongebruikte accounts uitschakelen.
+- Halfjaarlijkse herziening: elk account nalopen (nog nodig? juiste rechten?), accounts die 90 dagen niet gebruikt zijn uitschakelen.
+- Nieuwe accounts: beginwachtwoord wordt bij de eerste aanmelding door de gebruiker gewijzigd; na 5 mislukte aanmeldpogingen 5 minuten vergrendeling (Windows-lockoutbeleid; nog in te stellen op de kantoor-pc).
+- Wachtwoorden volgens `beleid/01-wachtwoordenbeleid.md`.
 
 | Datum | Door | Wat |
 |---|---|---|
 | 22-11-2026 | dienstverlener | eerste versie |
-| 02-12-2026 | dienstverlener | WordPress.com toegevoegd |
+| 02-12-2026 | dienstverlener | WordPress.com toegevoegd; regels lockout, 90 dagen, beginwachtwoord (uit CCB-sjabloon Toegangsbeleid) |

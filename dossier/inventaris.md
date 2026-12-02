@@ -43,8 +43,20 @@ Geen andere software op de kantoor-pc. Elke installatie gebeurt via `labadmin` e
 | Windows-logs | kantoor-pc, winevt\Logs | beperkt | middel: bewijs bij incident | alleen `labadmin`; back-up open (4c) |
 | Wachtwoorden, back-upcodes, wifi-sleutels | offline, bij de klant (zie incidentcontactblad) | nee | hoog | fysiek |
 
-## 4. Wijzigingen
+## 4. Prioriteit bij uitval (ID.AM-05.1)
+
+1. Mailbox (klanten bereiken, offertes). 2. Kantoor-pc met Documenten (factureren). 3. Website (vindbaarheid, afspraken). 4. Router (zonder router werkt de pc via de gsm-hotspot). Herstelvolgorde en -tijden: `beleid/04-backup-en-herstelbeleid.md`.
+
+## 5. Afvoer van toestellen en diensten (PR.DS-01.9)
+
+- Pc of schijf die de zaak verlaat (verkoop, afvoer, herstelling buitenshuis): eerst de schijf wissen (Windows: "Deze pc opnieuw instellen" met "Station opschonen", of de schijf fysiek vernietigen). Noteren in de wijzigingstabel.
+- Smartphone: fabrieksreset na verwijderen van het Google-account; authenticator eerst overzetten.
+- Router en printer: fabrieksreset voor afvoer (wifi-sleutel en beheerderswachtwoord staan erin).
+- Papier met klantgegevens: versnipperen.
+- Domeinnaam lotusflow.net en WordPress.com-account: niet laten verlopen zonder beslissing; een verlopen domein kan door een ander worden geregistreerd en voor phishing op klanten worden gebruikt.
+
+## 6. Wijzigingen
 
 | Datum | Door | Wat |
 |---|---|---|
-| 02-12-2026 | dienstverlener | eerste versie |
+| 02-12-2026 | dienstverlener | eerste versie; prioriteit en afvoer toegevoegd (uit CCB-sjabloon Assetmanagement) |

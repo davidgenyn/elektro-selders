@@ -1,0 +1,47 @@
+# Back-up- en herstelbeleid — Elektro Selders
+
+| Documentcontrole | |
+|---|---|
+| Auteur | Weblotus, David Genyn |
+| Eigenaar | Zaakvoerder |
+| Datum aangemaakt | 02-12-2026 |
+| Herziening | jaarlijks |
+
+| Versie | Datum goedkeuring | Goedgekeurd door | Wijziging |
+|---|---|---|---|
+| 1.0 | | zaakvoerder | eerste versie |
+
+Gebaseerd op het CCB-sjabloon "Back-up en herstelbeleid". GFS-rotatie uit het sjabloon is niet van toepassing; de 3-2-1-regel wel. Dekt PR.DS-11.1, RC.RP-01.1.
+
+## 1. Wat, hoe, waar
+
+| Gegevens | Hoe | Waarheen | Hoe vaak | Bewaren |
+|---|---|---|---|---|
+| Documenten, Bureaublad, Afbeeldingen op de kantoor-pc | File History | externe schijf WD Elements (offline, afgesloten kast) | elk uur als de schijf aangesloten is; schijf aansluiten op de wekelijkse back-updag | versies tot de schijf vol is |
+| Opgeslagen routerlogs | in Documenten\Logs | mee met File History | maandelijks | 2 jaar |
+| Mailbox | Google bewaart; geen lokale kopie | — | — | **open**: export (Google Takeout) halfjaarlijks overwegen |
+| Website | WordPress.com (Jetpack-back-up in het plan Premium); thema in GitHub | WordPress.com; GitHub | automatisch | **open**: restore-test nog niet gedaan |
+| Routerconfiguratie | handmatig: Beheer > Instellingen opslaan | Documenten\Router | na elke wijziging | laatste 3 |
+
+3-2-1: drie kopieën (pc, schijf 1, schijf 2), twee media, één buiten het gebouw. **Schijf 2 buiten het gebouw is nog niet aanwezig**; aankoop en wisselritme (tweewekelijks) af te spreken met de zaakvoerder (Small 5a).
+
+## 2. Hersteldoelen
+
+- **RPO** (maximaal gegevensverlies): 1 week voor Documenten (wekelijkse back-updag); 1 dag als de schijf dagelijks wordt aangesloten.
+- **RTO** (maximale hersteltijd): 1 werkdag voor de pc (herinstallatie Windows + File History terugzetten); 1 uur voor de mailbox (wachtwoord resetten via back-upcodes); 1 werkdag voor de website.
+
+## 3. Herstel bij rampen (RC.RP-01.1)
+
+| Scenario | Wie beslist | Eerste stap | Herstel |
+|---|---|---|---|
+| Ransomware / versleutelde pc | zaakvoerder, met dienstverlener | netwerk af, back-upschijf niet aansluiten (incidentcontactblad) | pc opnieuw installeren, File History terugzetten vanaf de schijf die niet aangesloten was |
+| Defect of gestolen pc | zaakvoerder | aangifte bij diefstal; wachtwoorden wisselen | nieuwe pc, zelfde procedure |
+| Brand, water, inbraak | zaakvoerder | verzekeraar en politie | schijf 2 van buiten het gebouw; nieuwe pc en router |
+| Mailbox gekaapt | zaakvoerder | bank bellen als er geld in het spel is | Google-herstel met back-upcodes; MFA opnieuw instellen |
+| Website gekaapt of offline | zaakvoerder, met dienstverlener | WordPress.com-wachtwoord wisselen | WordPress.com-back-up terugzetten; thema uit GitHub |
+
+## 4. Bewaking en test
+
+- Op de maandelijkse controledag: File History-status nakijken ("laatste back-up" datum), schijf veilig verwijderd.
+- Restore-test **halfjaarlijks**: één bestand verwijderen en terugzetten, met schermafbeelding. Laatst: 11-11-2026.
+- Jaarlijks: volledige restore-oefening op een lege VM of tweede pc, en restore-test van de website.

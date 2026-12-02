@@ -1,6 +1,6 @@
 # Incidentcontactblad — sjabloon
 
-CyberFundamentals Small, punt 7 (slotaanbevelingen), Centrum voor Cybersecurity België.
+CyberFundamentals Small, punt 7 (slotaanbevelingen), Centrum voor Cybersecurity België. Uitgebreid op 02-12-2026 voor CyFun Basic: classificatie, wie beslist, datalekmelding, evaluatie na incident (RS.MA-01.1, RS.CO-02.1, ID.IM-03.1).
 
 ## Doel en gebruik
 
@@ -72,6 +72,24 @@ Doe dit vóór je belt, in deze volgorde. Het doel is de schade stoppen, niet op
 7. Noteer alles wat je doet, met uur. Dat vraagt de politie en de verzekeraar.
 
 Verwittig de medewerkers mondeling, niet via de getroffen mailbox.
+
+## Hoe erg is het, en wie beslist
+
+| Klasse | Voorbeeld | Wie beslist | Wie wordt gebeld |
+|---|---|---|---|
+| Laag | één phishingmail herkend en verwijderd; mislukte aanmeldpoging in het log | zaakvoerder | niemand; noteren in het dossier |
+| Hoog | pc versleuteld, mailbox gekaapt, geld overgemaakt, toestel met klantgegevens gestolen, website gekaapt | zaakvoerder, met de dienstverlener | lijst hierboven; politie voor aangifte |
+| Datalek | klantgegevens bij een derde beland (gestolen pc zonder versleuteling, gekaapte mailbox met klantmails) | zaakvoerder | Gegevensbeschermingsautoriteit **binnen 72 uur** (gegevensbeschermingsautoriteit.be, melding datalek); de betrokken klanten als er risico voor hen is |
+
+Elk hoog incident wordt gemeld bij het CCB (lijst hierboven). NIS2-meldplicht is niet van toepassing.
+
+## Na het incident
+
+Binnen twee weken na elk hoog incident bespreken zaakvoerder en dienstverlener: wat is er gebeurd, hoe is het ontdekt, wat werkte, wat niet, welke maatregel of regel passen we aan. Het verslag komt in het dossier; aanpassingen gaan in het beleid en de procedure.
+
+| Datum | Incident | Klasse | Wat geleerd | Wat aangepast |
+|---|---|---|---|---|
+| | | | | |
 
 ## Waar ligt wat
 
