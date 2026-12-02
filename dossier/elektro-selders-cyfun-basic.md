@@ -97,13 +97,13 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | PR.AA-03.1 | Wifi veilig ingesteld, beheerd en gemonitord | Gedeeltelijk | Instellingen aangetoond (Small punt 4); monitoring niet |
 | PR.AA-06.1 | Fysieke toegang ("should") | Gedeeltelijk | Advies gegeven (Small 5c) |
 | PR.AT-01.1 | Opleidingsprogramma | Gedeeltelijk | 10 gouden regels opgesteld; ondertekening door de zaakvoerder open; jaarlijkse herhaling vastgelegd |
-| PR.DS-01.9 | Veilige afvoer van toestellen | Afwezig | |
+| PR.DS-01.9 | Veilige afvoer van toestellen | Aangetoond | `inventaris.md`, deel 5 |
 | PR.PS-05.1 | Web- en e-mailfilters | Afwezig | |
 | DE.CM-01.1 | Firewall aan de netwerkgrens en op de endpoints | Aangetoond | Dit dossier, 21-11-2026 |
 | DE.CM-03.1 | Gebruikersgedrag gemonitord | Afwezig | |
-| RS.MA-01.1 | Incidentresponsplan met rollen en bevoegdheden | Gedeeltelijk | Incidentcontactblad met eerste handelingen |
-| RS.CO-02.1 | Incidentinformatie naar personeel | Gedeeltelijk | Eén regel in het incidentcontactblad |
-| RC.RP-01.1 | Herstelproces voor rampen en incidenten | Gedeeltelijk | Alleen cyberincidenten; brand, inbraak, natuurramp ontbreken |
+| RS.MA-01.1 | Incidentresponsplan met rollen en bevoegdheden | Aangetoond | incidentcontactblad: eerste handelingen, classificatie, wie beslist, wie gebeld wordt |
+| RS.CO-02.1 | Incidentinformatie naar personeel | Aangetoond | incidentcontactblad (mondeling verwittigen) en evaluatie na incident |
+| RC.RP-01.1 | Herstelproces voor rampen en incidenten | Aangetoond | beleid 04, deel 3: ransomware, defect/diefstal, brand/water/inbraak, mailbox, website |
 
 ### Telling
 
