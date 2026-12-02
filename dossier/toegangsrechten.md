@@ -11,6 +11,8 @@ CyFun Basic 2025, PR.AA-05.1, PR.AA-05.2, PR.AA-05.3. Opgesteld 22 november 2026
 | Router ASUS RT-AX55 | beheerder (eigen naam, niet "admin") | zaakvoerder; dienstverlener onder toezicht | volledig beheer | routerinstellingen, firmware, logcontrole | wachtwoord; alleen vanaf het kantoornetwerk, beheer vanaf internet uit |
 | Mailbox lotusflow.contact@gmail.com | eigenaar | zaakvoerder | volledig | zakelijke e-mail | wachtwoord + tweestapsverificatie (authenticator-app) |
 | Back-upschijf WD Elements | geen account | zaakvoerder | fysiek | back-up | in afgesloten kast |
+| WordPress.com (site lotusflow.net) | `lotusflowcontact` (lotusflow.contact@gmail.com) | zaakvoerder; dienstverlener onder toezicht | eigenaar: site, plan, domein, thema, gebruikers | websitebeheer | wachtwoord + tweestapsverificatie (authenticator-app); herstel-e-mail ingesteld (02-12-2026) |
+| WordPress.com (site) | gebruiker met rol Klant | zaakvoerder (dagelijks) | alleen pagina's, media, bedrijfsgegevens | inhoud bewerken | wachtwoord |
 | Wifi kantoor (ElektroSelders) | gedeelde sleutel | zaakvoerder, kantoor-pc | toegang tot het kantoornetwerk | — | WPA2/WPA3 |
 | Wifi gast (ElektroSelders-Gast) | gedeelde sleutel | bezoekers | alleen internet, geen toegang tot het kantoornetwerk | — | WPA2/WPA3 |
 
@@ -27,6 +29,7 @@ Regels:
 | Boekhouding, facturen, klantgegevens | map Documenten op de kantoor-pc | zaakvoerder (`David`, `labadmin`) | aanmelden op de kantoor-pc |
 | Kopie daarvan | back-upschijf (File History) | wie de schijf fysiek heeft | schijf aansluiten op de kantoor-pc |
 | Zakelijke e-mail | mailbox Gmail | zaakvoerder | wachtwoord + tweestapsverificatie |
+| Website-inhoud en klantenzone | WordPress.com | zaakvoerder (eigenaar en rol Klant); dienstverlener onder toezicht | WordPress.com-account met MFA; rol Klant zonder MFA |
 | Routerconfiguratie en -logs | router | zaakvoerder, dienstverlener onder toezicht | routerbeheerder, vanaf het kantoornetwerk |
 | Windows-logs (Security, System, Application) | kantoor-pc, `C:\Windows\System32\winevt\Logs` | alleen `labadmin` | aanmelden als beheerder; Standard user heeft geen leesrecht (aangetoond 21-11-2026) |
 
@@ -36,6 +39,7 @@ Elk account heeft alleen wat zijn taak vraagt:
 - `David` kan werken, maar geen software installeren, geen instellingen wijzigen, geen beveiligingslogs lezen.
 - `labadmin` kan alles op de pc, maar wordt niet gebruikt voor e-mail of documenten.
 - De routerbeheerder kan alleen de router.
+- De rol Klant op WordPress.com kan inhoud bewerken, geen thema, plugins, instellingen of gebruikers (getest 25-11-2026).
 - Bezoekers op het gastnetwerk komen niet op het kantoornetwerk (getest 10-11-2026).
 
 ## 4. Beheer van deze lijst (PR.AA-05.1)
@@ -46,3 +50,4 @@ Elk account heeft alleen wat zijn taak vraagt:
 | Datum | Door | Wat |
 |---|---|---|
 | 22-11-2026 | dienstverlener | eerste versie |
+| 02-12-2026 | dienstverlener | WordPress.com toegevoegd |

@@ -1,6 +1,6 @@
 # Procedure CyFun Basic bij een micro-kmo
 
-Stand: 22 november 2026. Gebaseerd op CyFun Basic, CyFun 2025, versie 2025-10-01 (CCB). Basic 2025 telt 34 eisen (6 functies, met de nieuwe functie Govern) en 13 key measures. Versie 2023-03-01 blijft tijdelijk naast 2025 bestaan; daarna aanvaardt het CCB alleen nog 2025. Werk dus op 2025.
+Stand: 2 december 2026. Gebaseerd op CyFun Basic, CyFun 2025, versie 2025-10-01 (CCB). Basic 2025 telt 34 eisen (6 functies, met de nieuwe functie Govern) en 13 key measures. Versie 2023-03-01 blijft tijdelijk naast 2025 bestaan; daarna aanvaardt het CCB alleen nog 2025. Werk dus op 2025.
 
 Dit is de interne werkinstructie van Weblotus. Het klantdossier staat apart in `dossier/`. Vooraf: Small volledig afgerond en gedocumenteerd; Basic bouwt daarop verder.
 
@@ -78,7 +78,23 @@ Vul het in vanuit wat er al is: Small punt 6 (accounts), punt 4 (wifi), punt 5 (
 
 Eigen account voor de dienstverlener: bij deze testklant niet; je werkt met het beheerdersaccount van de klant onder toezicht. Bij een echte klant is een eigen account traceerbaar en intrekbaar, maar het is een extra account dat beheerd moet worden. Beslissing per klant, en ze staat in deel 1.
 
+## Stap 4 — Inventaris (ID.AM-01.1, 02.1, 07.1)
+
+Wat het CCB vraagt: een inventaris van hardware, van software en (cloud)diensten, en van de gegevens, elk met eigenaar en herziening.
+
+Eén document (`dossier/inventaris.md`), drie tabellen. Vraag de klant letterlijk af: welke toestellen (ook smartphone en printer), welke online diensten (website, domein, afspraken, boekhouding, e-mail), welke gegevens en waar ze staan. Alles wat een aanmelding heeft, komt ook in `toegangsrechten.md`.
+
+Elke online dienst die je tegenkomt, krijgt meteen een nulmeting van het account: wachtwoord, MFA, herstel. Bij deze testklant bleek het WordPress.com-account, eigenaar van site en domein, zonder wachtwoord en zonder MFA te werken (aanmelding via e-maillink). Dat is het type vondst waarvoor de inventaris dient.
+
+### WordPress.com
+Mijn WordPress.com-account > Beveiliging: wachtwoord instellen, tweestapsverificatie met authenticator-app (back-upcodes offline), herstel-e-mail. Schermafbeelding vóór en ná.
+
 ## Valkuilen
+
+- Een WordPress.com-account kan bestaan zonder wachtwoord (magic link via e-mail). Dan is de hele site zo veilig als de mailbox. Altijd wachtwoord én MFA zetten.
+- Na het wijzigen van wachtwoord of MFA weigert WordPress.com gevoelige wijzigingen met "A fresh access token must be used to access this endpoint". Uitloggen, opnieuw inloggen, dan de herstel-e-mail invullen.
+- Een gebruiker met rol Klant op de site (geen WordPress.com-account) krijgt geen MFA. Noteren als beperking.
+- De gebruikersnaam op WordPress.com staat rechtsboven in het dashboard ("Hallo …") en in het profielmenu (@…). Niet uit het hoofd noteren.
 
 - Als Standard user zie je het Security-log niet en geeft Administrative Events een foutmelding. Niet proberen te omzeilen; aanmelden als beheerder.
 - Regedit en Event Viewer-instellingen: ook als beheerder werkt een wijziging soms pas met "Run as administrator" (UAC).
@@ -92,4 +108,4 @@ Eigen account voor de dienstverlener: bij deze testklant niet; je werkt met het 
 
 ## Nog niet in deze procedure
 
-Stappen 4 en 5 volgen.
+Stap 5 volgt.

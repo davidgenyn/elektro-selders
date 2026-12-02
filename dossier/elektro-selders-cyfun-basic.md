@@ -7,8 +7,8 @@
 | Kader | CyFun Basic, Centrum voor Cybersecurity België, CyFun 2025, versie 2025-10-01 |
 | Vorig niveau | CyFun Small, afgerond 11 november 2026 (`elektro-selders-cyfun-small.md`) |
 | Datum opmaak | 21 november 2026 |
-| Laatste bijwerking | 22 november 2026 |
-| Status | In uitvoering. Stap 1 firewall aangetoond; stap 2 logs ingericht (back-up van de logs open, 4c); stap 3 toegangsrechten vastgelegd. |
+| Laatste bijwerking | 2 december 2026 |
+| Status | In uitvoering. Stap 1 firewall aangetoond; stap 2 logs ingericht (back-up van de logs open, 4c); stap 3 toegangsrechten vastgelegd; stap 4 inventaris vastgelegd, WordPress.com-account beveiligd. |
 
 Bron: `CyFun2025_Booklet-BASIC.pdf` (CCB). Basic telt 34 eisen in 6 functies; 13 daarvan zijn key measures (Annex A). Het CCB schrijft dat de key measures op dit niveau verplicht aangepakt moeten worden.
 
@@ -24,7 +24,7 @@ Overgenomen uit het Small-dossier, ongewijzigd:
 - Geen server. Geen toegang op afstand (geen VPN, geen extern bureaublad).
 - Microsoft 365: niet in scope.
 
-Nog toe te voegen aan de scope voor Basic: de smartphone met de authenticator-app (DE.CM-01.2 vraagt antimalware op alle toestellen; ID.AM-01.1 vraagt een inventaris van alle hardware).
+Toegevoegd op 02-12-2026 (zie `inventaris.md`): smartphone Samsung Galaxy A56 (authenticator-app), printer Brother DCP-J1460DW (wifi), website op WordPress.com (lotusflow.net) met Vimexx (DNS) en Cal.com (afspraken).
 
 Schema van de opstelling: `schema-lab.html`.
 
@@ -43,6 +43,9 @@ Schema van de opstelling: `schema-lab.html`.
 | DE.AE-03.1 | Security-log ingesteld: 100 MB, "Archive the log when full, do not overwrite" (archieven in `C:\Windows\System32\winevt\Logs`); niets gaat verloren | 22-11-2026 | `bewijs/2026-11-22_log_security-properties-na.png`, `…_log_winevt-logs-map.png` |
 | DE.AE-03.1 | Routerlog nagekeken (Systeemlogboek): firewall logt sinds 21-11-2026 (DROP van broadcasts op WAN; aanmeldingen op de beheerpagina). Geen externe logserver; log staat in het geheugen van de router en verdwijnt bij herstart. Log opgeslagen als bestand op de kantoor-pc | 22-11-2026 | `bewijs/2026-11-22_log_asus-syslog.png` (logregels afgesneden: bevatten MAC- en IP-adressen) |
 | PR.AA-05.1, 05.2, 05.3 | Toegangsrechten vastgelegd: alle accounts en rechten per systeem, bedrijfskritieke informatie en wie erbij kan, least privilege per account, beheer en halfjaarlijkse herziening | 22-11-2026 | `toegangsrechten.md` |
+| PR.AA-01.1, GV.RR-04.1 | Nulmeting WordPress.com-eigenaarsaccount `lotusflowcontact`: geen wachtwoord ingesteld (aanmelding via e-maillink), geen tweestapsverificatie, geen herstel-e-mail | 29-11-2026 | `bewijs/2026-11-29_wp_wordpresscom-beveiliging-voor.png` |
+| PR.AA-01.1, GV.RR-04.1 | WordPress.com-eigenaarsaccount: wachtwoord ingesteld (wachtzin, anders dan Gmail), tweestapsverificatie met authenticator-app, back-upcodes offline, herstel-e-mail toegevoegd | 02-12-2026 | `bewijs/2026-12-02_wp_wordpresscom-beveiliging-na.png` |
+| ID.AM-01.1, 02.1, 07.1 | Inventaris opgesteld: hardware, software en diensten, gegevens | 02-12-2026 | `inventaris.md` |
 
 ## 3. Toets aan het Basic-document (CCB, CyFun 2025, versie 2025-10-01)
 
@@ -63,7 +66,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | PR.PS-04.1 | Logs bijgehouden, gedocumenteerd, gemonitord | Gedeeltelijk | Logs aanwezig en nagekeken (dit dossier); maandelijkse controle vastgelegd (4b). Nog geen eerste uitvoering van die routine |
 | PR.IR-01.1 | Firewall op alle netwerken, geconfigureerd en onderhouden | Aangetoond | Dit dossier, 21-11-2026 |
 | PR.IR-01.2 | Segmentatie | Gedeeltelijk | Gastnetwerk gescheiden en getest (Small punt 4). Verder niets |
-| DE.CM-01.2 | Antimalware geïnstalleerd en bijgewerkt | Gedeeltelijk | Defender op de pc (Small punt 3). Smartphone niet in scope |
+| DE.CM-01.2 | Antimalware geïnstalleerd en bijgewerkt | Gedeeltelijk | Defender op de pc (Small punt 3). Smartphone (Samsung A56): Google Play Protect nog na te kijken |
 | DE.AE-03.1 | Logging van beveiligingstools aan, geback-upt, bewaard, nagekeken | Gedeeltelijk | Logging aan (router, Windows); bewaartermijn Security-log vastgelegd (archiveren, 100 MB); controleroutine 4b. Back-up van de Windows-logs nog open (4c) |
 
 ### Overige eisen (21)
@@ -72,12 +75,12 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 |---|---|---|---|
 | GV.OC-03.1 | Wettelijke en reglementaire eisen geïdentificeerd | Afwezig | |
 | GV.RM-03.1 | Strategie voor cyberrisico's | Afwezig | |
-| GV.RR-04.1 | Personeel met toegang tot kritieke info geauthenticeerd | Gedeeltelijk | Persoonlijke accounts; MFA alleen op de mailbox |
+| GV.RR-04.1 | Personeel met toegang tot kritieke info geauthenticeerd | Gedeeltelijk | Persoonlijke accounts; MFA op mailbox en WordPress.com. Lokale Windows-accounts zonder MFA |
 | GV.PO-01.1 | Beleid en procedures vastgelegd, goedgekeurd, gecommuniceerd | Afwezig | Small-afspraken 5a–5e zijn afspraken, geen beleid |
-| ID.AM-01.1 | Inventaris infrastructuur | Gedeeltelijk | Scope-lijst; smartphone ontbreekt; geen herziening |
-| ID.AM-02.1 | Inventaris software en diensten | Gedeeltelijk | Softwarelijst pc (Small 5d) en Gmail |
+| ID.AM-01.1 | Inventaris infrastructuur | Aangetoond | `inventaris.md`, deel 1; firmware smartphone en printer nog na te kijken |
+| ID.AM-02.1 | Inventaris software en diensten | Aangetoond | `inventaris.md`, deel 2 |
 | ID.AM-05.1 | Prioritering van middelen | Afwezig | |
-| ID.AM-07.1 | Gegevens geïdentificeerd | Gedeeltelijk | "Essentiële gegevens = Documenten" (Small, toets punt 5) |
+| ID.AM-07.1 | Gegevens geïdentificeerd | Aangetoond | `inventaris.md`, deel 3 |
 | ID.RA-01.1 | Dreigingen en kwetsbaarheden geïdentificeerd | Gedeeltelijk | Nulmeting Small: zwaktes, geen dreigingen |
 | ID.RA-05.1 | Risicoanalyse | Afwezig | |
 | ID.IM-03.1 | Evaluatie na incident | Afwezig | |
@@ -96,8 +99,8 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 
 | | Alle 34 | Key measures (13) |
 |---|---|---|
-| Aangetoond | 9 | 8 |
-| Gedeeltelijk | 14 | 5 |
+| Aangetoond | 12 | 8 |
+| Gedeeltelijk | 11 | 5 |
 | Afwezig | 11 | 0 |
 
 ## 4. Afspraken en open punten
@@ -109,10 +112,13 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - **4c. Back-up van de logs, open:** File History neemt `C:\Windows\System32\winevt\Logs` niet mee. Het opgeslagen routerlog in Documenten wel. Oplossing voor de Windows-logs nog te bepalen.
 - Verschil lab/klant: een echte ping of scan van buiten komt niet in het routerlog, want het publieke adres hoort bij de thuisrouter ervóór. Bij een klant is dat anders.
 - Herziening toegangsrechten: halfjaarlijks, op dezelfde dag als het incidentcontactblad en de restore-test (Small 5a, 5b).
-- Volgende stap: inventaris en gegevens (ID.AM-01.1, 02.1, 07.1).
+- Verschil lab/klant: de printer Brother DCP-J1460DW hangt op het thuisnetwerk van de dienstverlener, niet op het kantoornetwerk ElektroSelders. Bij een klant hangt hij op het kantoornetwerk en krijgt hij dezelfde behandeling als de router: standaardwachtwoord van de beheerpagina wijzigen, firmware bijwerken.
+- Open: firmware van smartphone en printer nakijken; Google Play Protect op de smartphone; WordPress.com-back-up (Jetpack) nakijken en een restore-test plannen; de gebruiker met rol Klant op WordPress.com heeft geen MFA (WordPress.com biedt dat alleen per WordPress.com-account).
+- Volgende stap: beleid, risicoanalyse en overige papieren eisen (Govern, ID.RA, PR.AT, RS, RC).
 
 ## 5. Bijlagen
 
 - `bewijs/2026-11-21_*.png`, `bewijs/2026-11-22_*.png`: schermafbeeldingen (bestandsnaam = datum, onderwerp).
 - `toegangsrechten.md`: accounts, rechten, kritieke informatie, herziening.
+- `inventaris.md`: hardware, software en diensten, gegevens.
 - Small-dossier en bijlagen: `elektro-selders-cyfun-small.md`, `incidentcontactblad-sjabloon.md`, `schema-lab.html`.
