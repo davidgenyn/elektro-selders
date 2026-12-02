@@ -101,7 +101,18 @@ Wat ervan gemaakt is bij deze testklant (`dossier/beleid/`):
 
 Het beleid telt pas als de zaakvoerder het goedkeurt en ondertekent. Zonder handtekening blijft GV.PO-01.1 "gedeeltelijk".
 
+## Web- en e-mailfilters (PR.PS-05.1)
+
+Menunamen in het Engels; de Windows-evaluatieversie en Gmail staan bij deze testklant in het Engels.
+
+Edge, als gewone gebruiker: Settings > Privacy, search, and services > Security. Aanzetten en schermafbeelding: "Protect from harmful sites and downloads (SmartScreen)", "Block potentially unwanted apps" (standaard uit), "Website typo protection", "Automatically switch to more secure connections with Automatic HTTPS" (standaard uit), "Enhance your security on the web" op Balanced (standaard uit). Laten staan: Scareware blocker (preview), Edge Secure Network (VPN, niet nodig).
+
+Gmail: map Spam (bewijs dat de filter werkt) en Settings > See all settings > Filters and Blocked Addresses (bewijs dat er geen uitzonderingen zijn). Eigen filters "never send to Spam" zijn een bekende manier waarop phishing toch binnenkomt; alleen toestaan voor één afzenderadres, met reden in het dossier.
+
 ## Valkuilen
+
+- Meldingen van de eigen WordPress.com-site belanden in Gmail-Spam (verstuurd namens het Gmail-adres). Bij elke klant met Gmail + WordPress nakijken.
+- De Spam-map bevat adressen en telefoonnummers: schermafbeelding afsnijden boven de berichtenlijst.
 
 - De cyfun.eu-site blokkeert geautomatiseerde opvragingen; de sjablonen zelf downloaden in de browser.
 - Het CCB-wachtwoordsjabloon bevat nog een verplichte periodieke wissel; dat is achterhaald (NIST SP 800-63B) en het sjabloon zegt dat zelf in de inleiding. Niet overnemen.
