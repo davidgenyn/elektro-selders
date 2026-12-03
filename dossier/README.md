@@ -1,0 +1,83 @@
+# Dossier cyberbeveiliging — Elektro Selders
+
+**Leesvolgorde:** deze pagina, dan `elektro-selders-cyfun-basic.md`. De rest is onderbouwing.
+
+## Samenvatting
+
+| | |
+|---|---|
+| Klant | Elektro Selders, elektricien, Achel. Testklant: fictief bedrijf, echt lab |
+| Dienstverlener | Weblotus, David Genyn |
+| Kader | CyberFundamentals (CyFun) van het Centrum voor Cybersecurity België |
+| Niveau Small | Afgerond 11-11-2026. 7 punten, alle conform |
+| Niveau Basic | CyFun 2025, versie 2025-10-01: 34 eisen, 13 key measures. Stand 03-12-2026: **27 aangetoond, 7 gedeeltelijk, 0 afwezig**. Alle 13 key measures minstens gedeeltelijk, 9 volledig |
+| Beleid | 6 documenten, gebaseerd op de CCB-sjablonen, goedgekeurd door de zaakvoerder op 03-12-2026 |
+| Verificatie | 8 tests uitgevoerd (van buitenaf, van binnenuit, herstel, mens). 6 geslaagd, 2 met bevinding |
+| Bewijs | 48 schermafbeeldingen in `bewijs/`, bestandsnaam = datum + onderwerp; wachtwoorden, sleutels, adressen en publieke IP's afgedekt |
+| Periode | 10-11-2026 tot 03-12-2026, negen werksessies |
+
+Wat er beveiligd is: één router (ASUS RT-AX55), één kantoor-pc (Windows 11), één back-upschijf, één zakelijke mailbox (Gmail), één website (WordPress.com), één smartphone, één printer. Geen server, geen toegang op afstand, geen Microsoft 365.
+
+## Bestanden
+
+| Bestand | Wat | Voor wie |
+|---|---|---|
+| `elektro-selders-cyfun-basic.md` | Het hoofddossier Basic: scope, uitgevoerde maatregelen met bewijs, toets per eis, open punten, klantgegevens op de website | verificateur, klant |
+| `elektro-selders-cyfun-small.md` | Het afgeronde Small-dossier (nulmeting, maatregelen, afspraken) | verificateur |
+| `verificatie.md` | De 8 tests met resultaat en gevolg | verificateur, klant |
+| `inventaris.md` | Hardware, software en diensten, gegevens, prioriteit, afvoer | klant (bijhouden) |
+| `toegangsrechten.md` | Accounts, rechten, kritieke informatie, least privilege, herziening | klant (bijhouden) |
+| `incidentcontactblad-sjabloon.md` | Wie bellen, eerste handelingen, classificatie, datalekmelding, evaluatie | klant (afdrukken, in de kast) |
+| `beleid/00` t.e.m. `05` | Cyberbeveiligingsbeleid (met risicoanalyse), wachtwoorden, netwerk, updates, back-up en herstel, 10 gouden regels | klant (ondertekenen, jaarlijks) |
+| `schema-lab.html`, `schema-lab-ip.md` | Netwerkschema, met adressen | dienstverlener |
+| `bewijs/` | Schermafbeeldingen | verificateur |
+
+## Stand per eis (CyFun Basic 2025)
+
+Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 7 die niet volledig zijn, met reden:
+
+| Eis | Wat ontbreekt | Waarom nog open |
+|---|---|---|
+| PR.PS-04.1 logs | Eerste uitvoering van de maandelijkse controleroutine | Routine vastgelegd 22-11; eerste controledag nog niet geweest |
+| PR.IR-01.2 segmentatie | Alleen gast/kantoor gescheiden | Meer is er niet te segmenteren bij één pc |
+| DE.CM-01.2 antimalware | Smartphone: Play Protect niet nagekeken | Toestel pas op 29-11 in scope |
+| DE.AE-03.1 logging | Back-up van de Windows-logs | File History neemt `winevt\Logs` niet mee; oplossing nog te kiezen |
+| GV.RR-04.1 authenticatie | Lokale Windows-accounts zonder MFA | Vraagt Microsoft Entra (Microsoft 365 Business); bewuste keuze zonder abonnement |
+| PR.AA-03.1 wifi | Monitoring | AiProtection dekt het deels sinds 03-12; geen aparte wifi-monitoring |
+| PR.AA-06.1 fysiek | Alleen advies gegeven | "Should", geen harde eis; klant beslist |
+
+## Verificatie in één oogopslag
+
+| Test | Resultaat |
+|---|---|
+| UPnP vanaf internet | Router antwoordt niet |
+| Poortscan 1056 poorten vanaf internet | Alle poorten stealth; ping beantwoord door de providerrouter (niet de ASUS) |
+| Routerlog na DMZ | 20 inbraakpogingen van 13 adressen in 110 seconden, alle geweigerd |
+| Gastnetwerk | Router, kantoor-pc en gastgateway onbereikbaar |
+| Antimalware (EICAR) | Defender detecteert en quarantineert |
+| Restore uit back-up | Bestand terug binnen één minuut |
+| Phishingmail | Komt in Inbox (niet Spam); 2 van 6 kenmerken herkend → jaarlijkse oefening |
+| Website gebruikersnamen | Aanmeldnaam zichtbaar via REST-API; weergavenaam aangepast, rest aanvaard (MFA) |
+
+## Wat bij een echte klant anders is
+
+- De providerrouter is de grens, of een eigen router met DMZ/bridge erachter. In het lab hangt de ASUS achter de thuisrouter van de dienstverlener.
+- De kantoor-pc is fysiek; in het lab een VM. Gevolgen: Memory integrity kan aan, back-upschijf zit rechtstreeks in de pc, geen gedeelde map.
+- De printer hangt op het kantoornetwerk en krijgt dezelfde behandeling als de router.
+- Beleid wordt op papier ondertekend; hier is de goedkeuring in de werksessie vastgelegd.
+- AiProtection (Trend Micro) is een keuze van de klant; alternatieven staan in het hoofddossier, deel 4.
+
+## Tijdlijn
+
+| Datum | Wat |
+|---|---|
+| 10-11-2026 | Small punt 4: router (reset, beheerder, wifi, gast, WPS, firmware) |
+| 11-11-2026 | Small punten 1, 2, 3, 5, 6, 7: MFA mailbox, updates, Defender, back-up met restore, accounts, incidentcontactblad. Small afgerond |
+| 21-11-2026 | Basic stap 1: firewall router en pc; pc achter de router gehangen. Stap 2 gestart: Windows-logs |
+| 22-11-2026 | Stap 2: Security-log bewaartermijn, routerlog. Stap 3: toegangsrechten |
+| 29-11 / 02-12-2026 | Stap 4: inventaris; WordPress.com-account beveiligd (wachtwoord, MFA, herstel). Stap 5: beleid uit CCB-sjablonen; filters; lockout |
+| 03-12-2026 | Routerscan, UPnP uit, AiProtection; beleid goedgekeurd; DMZ; verificatie tests 1–8; klantgegevens website |
+
+## Nog te doen
+
+Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: eerste controledag uitvoeren, smartphone en printer afwerken, back-up van Windows-logs, tweede back-upschijf buiten het gebouw, restore-test website, Automattic DPA aanvaarden. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
