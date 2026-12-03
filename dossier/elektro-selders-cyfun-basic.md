@@ -7,7 +7,7 @@
 | Kader | CyFun Basic, Centrum voor Cybersecurity België, CyFun 2025, versie 2025-10-01 |
 | Vorig niveau | CyFun Small, afgerond 11 november 2026 (`elektro-selders-cyfun-small.md`) |
 | Datum opmaak | 21 november 2026 |
-| Laatste bijwerking | 3 december 2026 |
+| Laatste bijwerking | 3 december 2026 (avond) |
 | Status | In uitvoering. Stap 1 firewall aangetoond; stap 2 logs ingericht (back-up van de logs open, 4c); stap 3 toegangsrechten vastgelegd; stap 4 inventaris vastgelegd, WordPress.com-account beveiligd; stap 5 beleid goedgekeurd 03-12-2026; verificatie gestart (`verificatie.md`). |
 
 Bron: `CyFun2025_Booklet-BASIC.pdf` (CCB). Basic telt 34 eisen in 6 functies; 13 daarvan zijn key measures (Annex A). Het CCB schrijft dat de key measures op dit niveau verplicht aangepakt moeten worden.
@@ -63,6 +63,7 @@ Alle beleidsdocumenten zijn gebaseerd op de CCB-sjablonen voor CyFun Basic (cyfu
 | PR.IR-01.1 | Correctie op Small punt 4: UPnP uitgeschakeld (WAN > Internetverbinding); DNS Rebind protection ingeschakeld | 02-12-2026 | `bewijs/2026-12-03_aiprot_asus-scan-2-oranje-upnp-uit.png` |
 | DE.CM-03.1 | AiProtection (Trend Micro) ingeschakeld: blokkeren van boosaardige sites, two-way IPS, preventie en blokkering van geïnfecteerde apparaten. Routerscan: 15 veilig, 0 risico. Beslissing zaakvoerder na afweging (zie 4, AiProtection) | 03-12-2026 | `bewijs/2026-12-03_aiprot_asus-aiprotection-on-15-veilig.png` |
 | GV.PO-01.1, PR.AT-01.1 | Beleid 00–05 goedgekeurd door de zaakvoerder; 10 gouden regels aanvaard | 03-12-2026 | versietabellen in `beleid/`; ondertekentabel in `beleid/05` |
+| DE.CM-01.2 | Windows Security-aanbevelingen nagelopen: "Block potentially unwanted apps" in Defender aangezet; Microsoft-account en OneDrive bewust afgewezen (lokale accounts, offline back-up). Local Security Authority protection: aan. Memory integrity (Core isolation): **kan niet aan in de VM** (stuurprogramma's VirtualBox); bij een fysieke pc verplicht aan | 03-12-2026 | `bewijs/2026-12-03_defender-home-4-aanbevelingen.png`, `…_defender-core-isolation-vm-beperking.png` |
 
 ## 3. Toets aan het Basic-document (CCB, CyFun 2025, versie 2025-10-01)
 
@@ -135,6 +136,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - Bevinding 02-12-2026: Gmail zet de meldingen van de eigen WordPress-site (nieuwe klant, nieuwe gebruiker) in Spam, omdat WordPress.com ze verstuurt namens het Gmail-adres. Bij een klant betekent dat gemiste afspraken. Mogelijke oplossing: één filter "never send to Spam" voor het afzenderadres van WordPress.com, en alleen dat; of de meldingen laten versturen vanaf een WordPress.com-adres. Nog te beslissen.
 - **AiProtection, afweging en alternatieven (03-12-2026):** met AiProtection aan stuurt de router de domeinnamen van bezochte sites en app-verkeer naar Trend Micro (zie de Trend Micro EULA op de router; uit te schakelen via Beheer > Privacy). Niet de inhoud van pagina's of mails. De zaakvoerder heeft dat aanvaard voor de bescherming die het geeft. Alternatieven, te kiezen per klant: (a) AiProtection uit, alleen Edge SmartScreen op de pc; dan geen detectie van besmette toestellen op het netwerk; (b) beveiligde DNS op de router (bv. Quad9: blokkeert bekende kwaadaardige domeinen voor alle toestellen, stuurt alleen DNS-vragen naar een stichting zonder logging per gebruiker); (c) AiProtection aan. Bij een klant met gevoelige surfgegevens (advocaat, arts) eerder (b).
 - Nog geen correctie in het Small-dossier voor UPnP en DNS Rebind: Small is afgesloten; de correctie staat hier.
+- Verschil lab/klant: Memory integrity (Core isolation) staat uit en kan niet aan in de VirtualBox-VM. Bij een klant-pc: aan, en controleren op de controledag.
 - Lab-wijziging 03-12-2026: DMZ op de thuisrouter naar de ASUS (WAN vast 192.168.1.5), zodat internetverkeer bij de ASUS aankomt. Zie `schema-lab-ip.md`.
 - Volgende stap: verificatie voortzetten (`verificatie.md`).
 

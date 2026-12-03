@@ -141,6 +141,10 @@ Laptop (niet de VM) op het gastnetwerk, **kabel eruit**. `ipconfig` (gast krijgt
 
 Als gewone gebruiker in Notepad de EICAR-teststring (68 tekens, eicar.org) plakken en opslaan als eicar.txt in Documents. Defender moet detecteren als Virus:DOS/EICAR_Test_File. Niet op een pop-up wachten: Windows Security > Protection history. Staat er "action needed": op het blok klikken > Actions > Remove. Bewijs: het blok "Threat quarantined" met datum. Het bestand is onschadelijk; het is de afgesproken teststring die elke antivirus herkent.
 
+## Windows Security Home nalopen
+
+Na de EICAR-test: Windows Security > Home. Elk geel uitroepteken afhandelen en noteren: App & browser control "Turn on" (PUA in Defender; staat standaard uit, aanzetten); Device security "Memory integrity" (aanzetten op een fysieke pc; in een VM lukt het niet door stuurprogramma's, noteren als lab-beperking); Account protection "Sign in with Microsoft" (Dismiss: lokale accounts zijn een bewuste keuze); Virus & threat protection "Set up OneDrive" (Dismiss: back-up is File History naar offline schijf, tot er Microsoft 365 is).
+
 ## Poort handmatig openzetten (alleen als het echt moet)
 
 Eerst vragen: moet het via een open poort? Cloud-oplossing (toestel belt zelf naar buiten) of VPN gaat voor. Zo ja:
