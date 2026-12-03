@@ -13,6 +13,8 @@ Overgenomen van het Centrum voor Cybersecurity België (CyFun Basic), aangepast 
 9. **Installeer zelf geen software.** Dat gebeurt via het beheerdersaccount, in overleg met de dienstverlener. Download alleen van officiële sites.
 10. **Meld alles wat vreemd is**, meteen, aan de zaakvoerder of de dienstverlener (contactgegevens op het incidentcontactblad). Liever één keer te veel.
 
+Jaarlijkse oefening: de dienstverlener stuurt drie voorbeeldmails (factuurfraude, gekaapte-mailboxverzoek, valse leveranciersmelding); de gebruiker benoemt per mail de kenmerken. Eerste oefening 03-12-2026: 2 van 6 kenmerken herkend; de gedragskenmerken (druk, verzoek, afzender ≠ handtekening) worden het vaakst gemist.
+
 | Naam | Functie | Datum | Handtekening |
 |---|---|---|---|
 | Zaakvoerder Elektro Selders | zaakvoerder | 03-12-2026 | goedgekeurd in de werksessie (testklant; bij een echte klant: handtekening op papier) |

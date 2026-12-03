@@ -145,6 +145,10 @@ Als gewone gebruiker in Notepad de EICAR-teststring (68 tekens, eicar.org) plakk
 
 Na de EICAR-test: Windows Security > Home. Elk geel uitroepteken afhandelen en noteren: App & browser control "Turn on" (PUA in Defender; staat standaard uit, aanzetten); Device security "Memory integrity" (aanzetten op een fysieke pc; in een VM lukt het niet door stuurprogramma's, noteren als lab-beperking); Account protection "Sign in with Microsoft" (Dismiss: lokale accounts zijn een bewuste keuze); Virus & threat protection "Set up OneDrive" (Dismiss: back-up is File History naar offline schijf, tot er Microsoft 365 is).
 
+## Verificatie: phishingtest
+
+Eén nagemaakte mail, verstuurd tussen twee eigen adressen (nooit naar derden, nooit met een echt bedrijfsdomein van een ander): factuurfraude met link, onbestaand afzenderdomein in de handtekening, tijdsdruk, verzoek om bankgegevens, verzonnen factuurnummer. Twee metingen: komt hij in Inbox of Spam (filter), en welke kenmerken benoemt de gebruiker zelf, zonder voorzeggen (mens). Noteer het aantal herkende kenmerken en welke gemist zijn; de gedragskenmerken worden bijna altijd gemist. Resultaat gaat in beleid 05 als startpunt van de jaarlijkse oefening.
+
 ## Poort handmatig openzetten (alleen als het echt moet)
 
 Eerst vragen: moet het via een open poort? Cloud-oplossing (toestel belt zelf naar buiten) of VPN gaat voor. Zo ja:
