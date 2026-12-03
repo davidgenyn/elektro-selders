@@ -151,7 +151,7 @@ Eén nagemaakte mail, verstuurd tussen twee eigen adressen (nooit naar derden, n
 
 ## Verificatie: website (WordPress)
 
-Zonder aanmelding, in de browser: `/wp-json/wp/v2/users` en `/?author=1`. Toont de site gebruikersnamen, dan weet een aanvaller de aanmeldnaam. Op WordPress.com zonder Business-plan is dat niet af te schermen: noteren als aanvaard restrisico, MFA verplicht. Bij zelf gehoste WordPress: REST-gebruikerslijst blokkeren (beveiligingsplugin) en auteursarchieven uit. Daarna `/wp-login.php`: moet naar de WordPress.com-aanmelding met MFA gaan. Headers: securityheaders.com met het domein.
+Zonder aanmelding, in de browser: `/wp-json/wp/v2/users` en `/?author=1`. Toont de site gebruikersnamen, dan weet een aanvaller de aanmeldnaam. Op WordPress.com zonder Business-plan is de slug niet af te schermen. Wat wel kan: my.wordpress.com/me/account > Weergavenaam op de bedrijfsnaam en Webadres op het eigen domein, zodat de API geen aanmeldnaam-achtige schermnaam en geen oud wordpress.com-adres meer toont. Rest: aanvaard restrisico, MFA verplicht. Bij zelf gehoste WordPress: REST-gebruikerslijst blokkeren (beveiligingsplugin) en auteursarchieven uit. Daarna `/wp-login.php`: moet naar de WordPress.com-aanmelding met MFA gaan. Headers: securityheaders.com met het domein.
 
 ## Poort handmatig openzetten (alleen als het echt moet)
 
