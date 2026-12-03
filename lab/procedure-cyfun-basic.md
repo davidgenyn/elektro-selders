@@ -133,6 +133,10 @@ Op elke GRC-pagina staat het publieke IP meerdere keren (vak, lopende tekst, rev
 
 Na een nieuwe providerrouter (bv. overstap naar fiber): DMZ en vast IP opnieuw, scans herhalen, nulmeting van de nieuwe box eerst.
 
+## Verificatie van binnenuit: gastnetwerk
+
+Laptop (niet de VM) op het gastnetwerk, **kabel eruit**. `ipconfig` (gast krijgt bij ASUS een eigen subnet, 192.168.102.x), dan `ping` naar de router (LAN-adres), de kantoor-pc en de gastgateway, en `http://<gastgateway>` in de browser. Alles moet mislukken; alleen `ping 8.8.8.8` moet lukken. Eén schermafbeelding met alle resultaten.
+
 ## Poort handmatig openzetten (alleen als het echt moet)
 
 Eerst vragen: moet het via een open poort? Cloud-oplossing (toestel belt zelf naar buiten) of VPN gaat voor. Zo ja:
