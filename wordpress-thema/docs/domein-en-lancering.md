@@ -4,6 +4,21 @@ Handleiding bij wat op 25 november 2026 gedaan is voor **lotusflow.net** → Wor
 `famous-pirate-blizzard.wpcomstaging.com` (Elektro Selders, plan Premium). Zo kun je het de volgende
 keer zelf, voor een echte klant.
 
+## Accounts en logins (geen wachtwoorden hier)
+
+| Dienst | Waar | Account | Opmerking |
+|---|---|---|---|
+| WordPress.com (site, domeinkoppeling, Premium) | wordpress.com / lotusflow.net/wp-admin | lotusflow.contact@gmail.com (gebruikersnaam `lotusflow.contact`) | Klantaccount. Inloggen op wp-admin via de link "Login met gebruikersnaam en wachtwoord", niet via de blauwe WordPress.com-knop. Jetpack vraagt een rekensom. |
+| Google Search Console | search.google.com/search-console | Google-account **lotusflow.contact@gmail.com** | In Chrome: profiel **"David • Lotusflow"**. In het persoonlijke profiel "David" (ander Google-account) toont Search Console een verificatiescherm — dan zit je in het verkeerde account; "Later verifiëren" klikken, niets verwijderen. |
+| Bing Webmaster Tools | bing.com/webmasters | Google-account lotusflow.contact@gmail.com | Zelfde profiel als Search Console. |
+| Cal.com (agenda Mijn Elektro) | app.cal.com | lotusflow.contact@gmail.com, gebruikersnaam `lotusflow` | Gratis plan, Google Agenda gekoppeld. |
+| Vimexx (domein lotusflow.net, DNS) | my.vimexx.nl | eigen Vimexx-klantaccount van David | Domein opgezegd per 05-09-2027. |
+| GitHub (code + documentatie) | github.com/davidgenyn/elektro-selders | davidgenyn | |
+| Netlify (oude Decap-hosting) | app.netlify.com | login via GitHub (davidgenyn), team "Weblotus" | Project elektro-selders **verwijderd op 3 dec 2026**; team gaat op 9 dec 2026 naar Free. Zie §5. |
+
+Les (3 dec 2026): dit blok ontbrak en daardoor was niet meer terug te vinden onder welk Google-account Search Console
+stond. Bij elke nieuwe dienst meteen hier een regel toevoegen.
+
 Volgorde: **1 domein koppelen in WordPress.com → 2 DNS aanpassen bij de registrar → 3 wachten op
 verificatie → 4 site lanceren → 5 oude hosting stopzetten.** Niet omgekeerd: zet je eerst de DNS om,
 dan wijst het domein naar WordPress.com terwijl dat het domein nog niet kent.
@@ -94,6 +109,24 @@ Let op: op het tabblad General staat alleen "Upgrade"; de downgrade-link staat o
 "Delete payment method". Gedaan op 25 nov 2026 (door David, in het david.genyn-profiel).
 (Een site verwijderen: Site configuration → General → Danger zone → Delete site. Niet gedaan.)
 
+**Vervolg 3 dec 2026 — project verwijderd.** Netlify mailde "You've used 75% of your credits on Weblotus". Het team
+stond nog op het Personal-plan ($9/maand, 1000 credits) tot het einde van de factuurperiode (9 dec); de downgrade
+naar Free was ingepland, niet al uitgevoerd. Usage & billing → Credits toonde dat vrijwel alle credits naar
+**Production deploys** gingen: de Netlify-site was nog gekoppeld aan de GitHub-repo `elektro-selders`, en elke commit
+(thema, documentatie, het cyberdossier van 2–3 dec) liet de oude Decap-site opnieuw bouwen. Pieken: 25 nov (±240
+credits), 26 nov, 2 dec.
+
+![Netlify: credits gaan naar builds](domein/16_netlify_credits.png)
+
+Gedaan: Projects → elektro-selders → **Project configuration → Configuration → Danger zone → Delete this project**
+(projectnaam typen ter bevestiging). Gevolg: geen builds, geen verbruik, geen mails meer; de code blijft in GitHub
+(`netlify.toml`, `admin/` en de Decap-bestanden staan er nog als archief en doen niets). Het team Weblotus blijft
+bestaan en wordt op 9 dec Free. Niet gedaan, kan later: de GitHub-app "Netlify" loskoppelen (GitHub → Settings →
+Applications) en het DecapBridge-account (klantlogin van de Decap-versie, 7 nov) opzeggen.
+
+Les: een gratis of goedkoop hostingproject dat aan een actieve repo hangt, kost credits bij elke commit, ook als
+niemand de site nog gebruikt. Bij een afgebouwde site het project verwijderen, niet alleen het plan verlagen.
+
 ## Na de verificatie: primair domein en vindbaarheid (gedaan 26 nov 2026)
 
 Verificatie was op 26 nov om 12:24 volledig ("Actief", drie records "Geverifieerd"), ca. 20 uur na de DNS-wijziging.
@@ -133,8 +166,48 @@ automatische verlenging daarna **uitgezet**. Na 26 december valt de site terug o
 weg, eigen thema en plugins verwijderd, 13 GB opslag weg. Alles staat op GitHub; herbouwen = thema opnieuw via de
 thema-editor + pagina's uit de patronen (zie README). Wie de demo langer wil, moet vóór 26 december verlengen.
 
-**Agenda:** 3 december 2026 — in WordPress.com → Instellingen → Zichtbaarheid site de twee vinkjes
-("Zoekmachines ontmoedigen", "Voorkom delen door derden") **terug aan** (demo uit Google en AI-crawlers).
+**Agenda:** ~~3 december 2026~~ **10 december 2026** — in WordPress.com → Instellingen → Zichtbaarheid site de twee
+vinkjes ("Zoekmachines ontmoedigen", "Voorkom delen door derden") **terug aan** (demo uit Google en AI-crawlers).
+Op 3 dec met een week uitgesteld, zie hieronder.
+
+## SEO: bewijs dat het werkt (controle 3 dec 2026, 7 dagen na lancering)
+
+Dit is wat je een klant toont als hij vraagt "wordt mijn site gevonden?". Twee controles, allebei gratis.
+
+**Controle 1 — Google zelf.** In Google zoeken op `site:lotusflow.net`. Resultaat op 3 dec: 5 pagina's, met de
+titels en beschrijvingen die het thema levert (Home, Diensten, Contact, Over ons, Mijn Elektro).
+
+![Google: site:lotusflow.net op 3 dec 2026](domein/12_google_site_lotusflow.png)
+
+**Controle 2 — Search Console** (Google-account lotusflow.contact@gmail.com, zie Accounts bovenaan).
+Overview → Indexing: **5 geïndexeerd, 11 niet**. Pages → "Why pages aren't indexed" geeft de redenen:
+
+![Search Console: overzicht](domein/13_search_console_overzicht.png)
+![Search Console: redenen niet geïndexeerd](domein/14_search_console_redenen.png)
+
+| Reden | Aantal | Betekenis |
+|---|---|---|
+| Page with redirect | 3 | adressen die doorsturen (http→https, www, wpcomstaging) — normaal |
+| Excluded by 'noindex' tag | 2 | oude Decap-adressen — normaal |
+| Not found (404) | 2 | oude Decap-adressen — normaal |
+| Blocked by robots.txt | 1 | /wp-admin — normaal |
+| Discovered – currently not indexed | 3 | `/diensten/installatie/`, `/diensten/storingen/`, `/diensten/energie/`: Google kent ze (sinds 14 nov, Decap-periode) maar heeft ze nog nooit opgehaald ("Last crawled: N/A") |
+
+![Search Console: de drie dienstpagina's](domein/15_search_console_discovered.png)
+
+`/afspraak/` (aangemaakt 26 nov) komt nergens voor: Google heeft die nog niet ontdekt.
+
+**Conclusie:** 5 van de 9 pagina's staan na 7 dagen in Google. Dat is normaal voor een nieuwe, kleine site;
+Google haalt de rest in zijn eigen tempo op. SEO (titels, beschrijvingen, sitemap, FAQ-structuur) werkt.
+
+**Versnellen (gedaan 3 dec):** Search Console → veld "Inspect any URL" → adres plakken → **Request indexing**,
+voor de vier ontbrekende pagina's. Google haalt ze dan meestal binnen enkele dagen op. Daarom de omkering
+(vinkjes aan) een week uitgesteld naar 10 dec: dan controle herhalen (`site:lotusflow.net` → verwacht 9).
+
+**Bij een echte klant:** dezelfde twee controles 1–2 weken na lancering, screenshot bewaren. Zeg erbij dat
+Google weken kan nemen voor alle pagina's en dat "gevonden worden op de bedrijfsnaam" eerder komt dan
+"gevonden worden op *elektricien Achel*" (daarvoor tellen concurrentie en ouderdom van de site mee).
+Search Console → Performance toont later op welke zoekwoorden de site vertoond en aangeklikt wordt.
 
 ### Oorspronkelijke instructie (geschreven vóór de verificatie)
 
