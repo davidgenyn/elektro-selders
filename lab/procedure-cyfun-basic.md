@@ -137,6 +137,10 @@ Na een nieuwe providerrouter (bv. overstap naar fiber): DMZ en vast IP opnieuw, 
 
 Laptop (niet de VM) op het gastnetwerk, **kabel eruit**. `ipconfig` (gast krijgt bij ASUS een eigen subnet, 192.168.102.x), dan `ping` naar de router (LAN-adres), de kantoor-pc en de gastgateway, en `http://<gastgateway>` in de browser. Alles moet mislukken; alleen `ping 8.8.8.8` moet lukken. Eén schermafbeelding met alle resultaten.
 
+## Verificatie van binnenuit: antimalware (EICAR)
+
+Als gewone gebruiker in Notepad de EICAR-teststring (68 tekens, eicar.org) plakken en opslaan als eicar.txt in Documents. Defender moet detecteren als Virus:DOS/EICAR_Test_File. Niet op een pop-up wachten: Windows Security > Protection history. Staat er "action needed": op het blok klikken > Actions > Remove. Bewijs: het blok "Threat quarantined" met datum. Het bestand is onschadelijk; het is de afgesproken teststring die elke antivirus herkent.
+
 ## Poort handmatig openzetten (alleen als het echt moet)
 
 Eerst vragen: moet het via een open poort? Cloud-oplossing (toestel belt zelf naar buiten) of VPN gaat voor. Zo ja:
