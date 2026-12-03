@@ -5,13 +5,13 @@
 | Auteur | Weblotus, David Genyn (dienstverlener) |
 | Eigenaar | Zaakvoerder Elektro Selders |
 | Datum aangemaakt | 02-12-2026 |
-| Laatst herzien door | — |
-| Laatste herzieningsdatum | — |
+| Laatst herzien door | zaakvoerder |
+| Laatste herzieningsdatum | 03-12-2026 |
 | Herziening | jaarlijks, en na elk incident |
 
 | Versie | Datum goedkeuring | Goedgekeurd door | Wijziging |
 |---|---|---|---|
-| 1.0 | | zaakvoerder | eerste versie |
+| 1.0 | 03-12-2026 | Zaakvoerder Elektro Selders (goedkeuring in de werksessie met de dienstverlener) | eerste versie |
 
 Gebaseerd op het sjabloon "Cyberbeveiligingsbeleid" van het Centrum voor Cybersecurity België (CyFun Basic), ingekort tot wat voor een eenmanszaak zonder IT-afdeling geldt. Dekt CyFun Basic 2025: GV.OC-03.1, GV.RM-03.1, GV.PO-01.1, ID.RA-01.1, ID.RA-05.1, ID.AM-05.1.
 

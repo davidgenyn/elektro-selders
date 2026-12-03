@@ -9,7 +9,7 @@
 
 | Versie | Datum goedkeuring | Goedgekeurd door | Wijziging |
 |---|---|---|---|
-| 1.0 | | zaakvoerder | eerste versie |
+| 1.0 | 03-12-2026 | Zaakvoerder Elektro Selders (goedkeuring in de werksessie met de dienstverlener) | eerste versie |
 
 Gebaseerd op het CCB-sjabloon "Back-up en herstelbeleid". GFS-rotatie uit het sjabloon is niet van toepassing; de 3-2-1-regel wel. Dekt PR.DS-11.1, RC.RP-01.1.
 

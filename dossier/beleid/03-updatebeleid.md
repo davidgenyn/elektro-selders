@@ -9,7 +9,7 @@
 
 | Versie | Datum goedkeuring | Goedgekeurd door | Wijziging |
 |---|---|---|---|
-| 1.0 | | zaakvoerder | eerste versie |
+| 1.0 | 03-12-2026 | Zaakvoerder Elektro Selders (goedkeuring in de werksessie met de dienstverlener) | eerste versie |
 
 Gebaseerd op het CCB-sjabloon "Beleid beheer kwetsbaarheden en patches", niveau Basic. Kwetsbaarheidsscans, pentests, IDS/IPS en CVDP zijn niet van toepassing. Dekt ID.AM-08.2, ID.RA-01.1.
 

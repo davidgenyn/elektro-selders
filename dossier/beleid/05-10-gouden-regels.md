@@ -15,4 +15,4 @@ Overgenomen van het Centrum voor Cybersecurity België (CyFun Basic), aangepast 
 
 | Naam | Functie | Datum | Handtekening |
 |---|---|---|---|
-| | zaakvoerder | | |
+| Zaakvoerder Elektro Selders | zaakvoerder | 03-12-2026 | goedgekeurd in de werksessie (testklant; bij een echte klant: handtekening op papier) |

@@ -9,7 +9,7 @@
 
 | Versie | Datum goedkeuring | Goedgekeurd door | Wijziging |
 |---|---|---|---|
-| 1.0 | | zaakvoerder | eerste versie |
+| 1.0 | 03-12-2026 | Zaakvoerder Elektro Selders (goedkeuring in de werksessie met de dienstverlener) | eerste versie |
 
 Gebaseerd op het CCB-sjabloon "Netwerkbeveiligingsbeleid". VLAN's, VPN, RADIUS en SLA's uit het sjabloon zijn niet van toepassing: één router, één pc, geen server, geen toegang op afstand. Dekt PR.IR-01.1, PR.IR-01.2, PR.AA-03.1, DE.CM-01.1.
 

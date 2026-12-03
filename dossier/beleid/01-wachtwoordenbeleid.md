@@ -9,7 +9,7 @@
 
 | Versie | Datum goedkeuring | Goedgekeurd door | Wijziging |
 |---|---|---|---|
-| 1.0 | | zaakvoerder | eerste versie |
+| 1.0 | 03-12-2026 | Zaakvoerder Elektro Selders (goedkeuring in de werksessie met de dienstverlener) | eerste versie |
 
 Gebaseerd op het CCB-sjabloon "Wachtwoordenbeleid", aangepast: geen verplichte periodieke wissel (achterhaald volgens NIST en het CCB-sjabloon zelf), wel wisselen bij vermoeden van lek. Dekt PR.AA-01.1.
 
