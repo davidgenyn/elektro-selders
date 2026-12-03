@@ -7,7 +7,7 @@
 | Kader | CyFun Basic, Centrum voor Cybersecurity België, CyFun 2025, versie 2025-10-01 |
 | Vorig niveau | CyFun Small, afgerond 11 november 2026 (`elektro-selders-cyfun-small.md`) |
 | Datum opmaak | 21 november 2026 |
-| Laatste bijwerking | 2 december 2026 |
+| Laatste bijwerking | 3 december 2026 |
 | Status | In uitvoering. Stap 1 firewall aangetoond; stap 2 logs ingericht (back-up van de logs open, 4c); stap 3 toegangsrechten vastgelegd; stap 4 inventaris vastgelegd, WordPress.com-account beveiligd; stap 5 beleid geschreven (goedkeuring door de klant open). |
 
 Bron: `CyFun2025_Booklet-BASIC.pdf` (CCB). Basic telt 34 eisen in 6 functies; 13 daarvan zijn key measures (Annex A). Het CCB schrijft dat de key measures op dit niveau verplicht aangepakt moeten worden.
@@ -59,6 +59,9 @@ Alle beleidsdocumenten zijn gebaseerd op de CCB-sjablonen voor CyFun Basic (cyfu
 | PR.PS-05.1 | Webfilter: Edge met Microsoft Defender SmartScreen aan, "Block potentially unwanted apps" aan (was uit), "Website typo protection" aan, "Automatic HTTPS" aan (was uit), "Enhance your security on the web" op Balanced (was uit) | 02-12-2026 | `bewijs/2026-12-02_filter_edge-smartscreen.png` |
 | PR.PS-05.1 | E-mailfilter: Gmail-spamfilter actief (4 berichten in Spam); geen eigen filters of uitzonderingen, geen geblokkeerde adressen | 02-12-2026 | `bewijs/2026-12-02_filter_gmail-spam-map.png` (lijst afgesneden: bevat adressen), `…_filter_gmail-filters-geen.png` |
 | PR.AA-01.1 | Windows Account Lockout Policy nagekeken: 10 pogingen, 10 minuten vergrendeld, teller reset na 10 minuten, ook voor Administrator (standaardwaarden, conform beleid 01) | 02-12-2026 | `bewijs/2026-12-02_lockout-windows-account-lockout-policy.png` |
+| DE.CM-03.1 | Nulmeting router: AiProtection uit; ingebouwde beveiligingsscan meldt 4 risico's: UPnP aan, boosaardige-siteblokkering uit, preventie geïnfecteerde apparaten uit (en één dat na het aanzetten verdween) | 02-12-2026 | `bewijs/2026-12-02_aiprot_asus-aiprotection-off-4-risico.png`, `…_aiprot_asus-scan-3-oranje.png` |
+| PR.IR-01.1 | Correctie op Small punt 4: UPnP uitgeschakeld (WAN > Internetverbinding); DNS Rebind protection ingeschakeld | 02-12-2026 | `bewijs/2026-12-03_aiprot_asus-scan-2-oranje-upnp-uit.png` |
+| DE.CM-03.1 | AiProtection (Trend Micro) ingeschakeld: blokkeren van boosaardige sites, two-way IPS, preventie en blokkering van geïnfecteerde apparaten. Routerscan: 15 veilig, 0 risico. Beslissing zaakvoerder na afweging (zie 4, AiProtection) | 03-12-2026 | `bewijs/2026-12-03_aiprot_asus-aiprotection-on-15-veilig.png` |
 
 ## 3. Toets aan het Basic-document (CCB, CyFun 2025, versie 2025-10-01)
 
@@ -103,7 +106,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | PR.DS-01.9 | Veilige afvoer van toestellen | Aangetoond | `inventaris.md`, deel 5 |
 | PR.PS-05.1 | Web- en e-mailfilters | Aangetoond | Edge SmartScreen; Gmail-spamfilter |
 | DE.CM-01.1 | Firewall aan de netwerkgrens en op de endpoints | Aangetoond | Dit dossier, 21-11-2026 |
-| DE.CM-03.1 | Gebruikersgedrag gemonitord | Afwezig | |
+| DE.CM-03.1 | Gebruikersgedrag gemonitord | Aangetoond (Basic-niveau) | Endpoint: Defender met realtime- en cloudbescherming, Edge SmartScreen. Netwerk: AiProtection op de router. Geen EDR/NDR/ITDR: bewuste keuze zonder abonnement; de richtlijn zegt "should be considered" |
 | RS.MA-01.1 | Incidentresponsplan met rollen en bevoegdheden | Aangetoond | incidentcontactblad: eerste handelingen, classificatie, wie beslist, wie gebeld wordt |
 | RS.CO-02.1 | Incidentinformatie naar personeel | Aangetoond | incidentcontactblad (mondeling verwittigen) en evaluatie na incident |
 | RC.RP-01.1 | Herstelproces voor rampen en incidenten | Aangetoond | beleid 04, deel 3: ransomware, defect/diefstal, brand/water/inbraak, mailbox, website |
@@ -112,9 +115,9 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 
 | | Alle 34 | Key measures (13) |
 |---|---|---|
-| Aangetoond | 24 | 9 |
+| Aangetoond | 25 | 9 |
 | Gedeeltelijk | 9 | 4 |
-| Afwezig | 1 | 0 |
+| Afwezig | 0 | 0 |
 
 ## 4. Afspraken en open punten
 
@@ -127,9 +130,11 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - Herziening toegangsrechten: halfjaarlijks, op dezelfde dag als het incidentcontactblad en de restore-test (Small 5a, 5b).
 - Verschil lab/klant: de printer Brother DCP-J1460DW hangt op het thuisnetwerk van de dienstverlener, niet op het kantoornetwerk ElektroSelders. Bij een klant hangt hij op het kantoornetwerk en krijgt hij dezelfde behandeling als de router: standaardwachtwoord van de beheerpagina wijzigen, firmware bijwerken.
 - Open: firmware van smartphone en printer nakijken; Google Play Protect op de smartphone; WordPress.com-back-up (Jetpack) nakijken en een restore-test plannen; de gebruiker met rol Klant op WordPress.com heeft geen MFA (WordPress.com biedt dat alleen per WordPress.com-account).
-- Open na stap 5: goedkeuring en ondertekening van beleid 00–05 door de zaakvoerder; gebruikersgedrag monitoren (DE.CM-03.1: te beoordelen of Defender volstaat op Basic); tweede back-upschijf buiten het gebouw; restore-test website.
+- Open na stap 5: goedkeuring en ondertekening van beleid 00–05 door de zaakvoerder; tweede back-upschijf buiten het gebouw; restore-test website.
 - Bevinding 02-12-2026: Gmail zet de meldingen van de eigen WordPress-site (nieuwe klant, nieuwe gebruiker) in Spam, omdat WordPress.com ze verstuurt namens het Gmail-adres. Bij een klant betekent dat gemiste afspraken. Mogelijke oplossing: één filter "never send to Spam" voor het afzenderadres van WordPress.com, en alleen dat; of de meldingen laten versturen vanaf een WordPress.com-adres. Nog te beslissen.
-- Volgende stap: de open punten hierboven afwerken, dan zelfevaluatie met de CCB-tool.
+- **AiProtection, afweging en alternatieven (03-12-2026):** met AiProtection aan stuurt de router de domeinnamen van bezochte sites en app-verkeer naar Trend Micro (zie de Trend Micro EULA op de router; uit te schakelen via Beheer > Privacy). Niet de inhoud van pagina's of mails. De zaakvoerder heeft dat aanvaard voor de bescherming die het geeft. Alternatieven, te kiezen per klant: (a) AiProtection uit, alleen Edge SmartScreen op de pc; dan geen detectie van besmette toestellen op het netwerk; (b) beveiligde DNS op de router (bv. Quad9: blokkeert bekende kwaadaardige domeinen voor alle toestellen, stuurt alleen DNS-vragen naar een stichting zonder logging per gebruiker); (c) AiProtection aan. Bij een klant met gevoelige surfgegevens (advocaat, arts) eerder (b).
+- Nog geen correctie in het Small-dossier voor UPnP en DNS Rebind: Small is afgesloten; de correctie staat hier.
+- Volgende stap: goedkeuring beleid door de zaakvoerder, dan de testfase (zie `lab/`).
 
 ## 5. Bijlagen
 

@@ -109,7 +109,20 @@ Edge, als gewone gebruiker: Settings > Privacy, search, and services > Security.
 
 Gmail: map Spam (bewijs dat de filter werkt) en Settings > See all settings > Filters and Blocked Addresses (bewijs dat er geen uitzonderingen zijn). Eigen filters "never send to Spam" zijn een bekende manier waarop phishing toch binnenkomt; alleen toestaan voor één afzenderadres, met reden in het dossier.
 
+## Routerscan en AiProtection (DE.CM-03.1, PR.IR-01.1)
+
+De ASUS heeft onder AiProtection een gratis beveiligingsscan ("Beoordeling van routerbeveiliging"). Altijd draaien, vóór en ná: hij controleert 14 à 15 punten (standaardwachtwoord, WPA, WPS, UPnP, beheer vanaf WAN, ping, DMZ, port forwarding, FTP, AiProtection). Bij deze testklant vond hij na Small nog **UPnP aan**; dat was in Small gemist. Uitzetten: WAN > Internetverbinding > UPnP inschakelen: Nee. Op dezelfde pagina: Enable DNS Rebind protection: Ja.
+
+AiProtection (Trend Micro) is het netwerkdeel van DE.CM-03.1 zonder abonnement. Het vraagt een EULA: domeinnamen en app-verkeer gaan naar Trend Micro. Dat is een beslissing van de klant; zo voorleggen: "De router kan bekende kwaadaardige sites en besmette toestellen blokkeren, maar dan gaan de adressen van de sites die u bezoekt naar Trend Micro. Wilt u dat?" Drie opties, met het antwoord in het dossier:
+- AiProtection aan (meeste bescherming, meeste gegevens naar een derde).
+- Beveiligde DNS op de router (WAN > DNS-server > Toewijzen > Quad9 of Cloudflare for Families): blokkeert kwaadaardige domeinen voor alle toestellen, kleinere privacyprijs, geen detectie van besmette toestellen.
+- Alleen Edge SmartScreen op de pc.
+
+Let op: de hoofdschakelaar "Ingeschakeld AiProtection" moet op ON; de twee onderdelen eronder kunnen op ON staan terwijl de hoofdschakelaar uit is, en dan doen ze niets. De scan blijft dan oranje.
+
 ## Valkuilen
+
+- Routerscan na Small draaien: hij vindt wat je zelf gemist hebt (UPnP).
 
 - Meldingen van de eigen WordPress.com-site belanden in Gmail-Spam (verstuurd namens het Gmail-adres). Bij elke klant met Gmail + WordPress nakijken.
 - De Spam-map bevat adressen en telefoonnummers: schermafbeelding afsnijden boven de berichtenlijst.
