@@ -50,7 +50,7 @@ Strategie: we beschermen ons tegen de veelvoorkomende aanvallen op kleine bedrij
 | 2 | Ransomware op de kantoor-pc | middel | hoog | Defender, automatische updates, Standard user, offline back-up met restore-test | laag |
 | 3 | Factuurfraude (vervalst rekeningnummer) | middel | hoog | bankrekening van leveranciers telefonisch verifiëren bij wijziging; bank bellen | middel |
 | 4 | Defect of diefstal van de kantoor-pc | middel | hoog | back-up; herinstallatie uit procedure; geen gegevens enkel op de pc | laag |
-| 5 | Website gekaapt of offline | laag | middel | WordPress.com-account met MFA; thema in GitHub; WordPress.com-back-up | middel (restore nog niet getest) |
+| 5 | Website gekaapt of offline | laag | middel | WordPress.com-account met MFA; thema in GitHub; WordPress.com-back-up. Gebruikersnaam is publiek via de REST-API (niet af te schermen op dit plan) | middel (restore nog niet getest; naam publiek, gedekt door MFA) |
 | 6 | Router met standaardinstellingen misbruikt | laag | middel | beheerder hernoemd, firmware, firewall, geen beheer vanaf internet | laag |
 | 7 | Verlies van de smartphone met authenticator | middel | middel | back-upcodes offline; schermvergrendeling | laag |
 | 8 | Brand of waterschade in het kantoor | laag | hoog | back-upschijf buiten het gebouw (afspraak 5a Small) | middel: tweede schijf nog niet aanwezig |

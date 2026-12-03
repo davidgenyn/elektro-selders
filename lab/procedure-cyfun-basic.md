@@ -149,6 +149,10 @@ Na de EICAR-test: Windows Security > Home. Elk geel uitroepteken afhandelen en n
 
 Eén nagemaakte mail, verstuurd tussen twee eigen adressen (nooit naar derden, nooit met een echt bedrijfsdomein van een ander): factuurfraude met link, onbestaand afzenderdomein in de handtekening, tijdsdruk, verzoek om bankgegevens, verzonnen factuurnummer. Twee metingen: komt hij in Inbox of Spam (filter), en welke kenmerken benoemt de gebruiker zelf, zonder voorzeggen (mens). Noteer het aantal herkende kenmerken en welke gemist zijn; de gedragskenmerken worden bijna altijd gemist. Resultaat gaat in beleid 05 als startpunt van de jaarlijkse oefening.
 
+## Verificatie: website (WordPress)
+
+Zonder aanmelding, in de browser: `/wp-json/wp/v2/users` en `/?author=1`. Toont de site gebruikersnamen, dan weet een aanvaller de aanmeldnaam. Op WordPress.com zonder Business-plan is dat niet af te schermen: noteren als aanvaard restrisico, MFA verplicht. Bij zelf gehoste WordPress: REST-gebruikerslijst blokkeren (beveiligingsplugin) en auteursarchieven uit. Daarna `/wp-login.php`: moet naar de WordPress.com-aanmelding met MFA gaan. Headers: securityheaders.com met het domein.
+
 ## Poort handmatig openzetten (alleen als het echt moet)
 
 Eerst vragen: moet het via een open poort? Cloud-oplossing (toestel belt zelf naar buiten) of VPN gaat voor. Zo ja:
