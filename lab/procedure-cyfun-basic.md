@@ -120,7 +120,37 @@ AiProtection (Trend Micro) is het netwerkdeel van DE.CM-03.1 zonder abonnement. 
 
 Let op: de hoofdschakelaar "Ingeschakeld AiProtection" moet op ON; de twee onderdelen eronder kunnen op ON staan terwijl de hoofdschakelaar uit is, en dan doen ze niets. De scan blijft dan oranje.
 
+## Verificatie van buitenaf (testfase)
+
+Eerst de opstelling: hangt de te testen router achter een providerrouter, dan op die providerrouter **DMZ-host** naar het WAN-adres van de eigen router zetten (Proximus b-box: Access Control > Firewall > DMZ Host), en op de eigen router het WAN op een **vast IP** (anders wijst de DMZ morgen naar een ander toestel). Zonder DMZ test je de providerrouter, niet de eigen router. Bij een klant met alleen een providerrouter: geen DMZ, je test die router zelf.
+
+Tests, vanuit een pc achter de router (de scanner scant het adres van de bezoeker):
+1. grc.com/shieldsup > Proceed > **GRC's Instant UPnP Exposure Test**. Moet: "did not respond".
+2. Zelfde pagina, blauwe balk > **All Service Ports**. Moet: alle 1056 groen (Stealth). Onder het raster "TruStealth Analysis": TCP, unsolicited, ping. Ping "received" achter een providerrouter is meestal die router, niet de eigen; noteren, niet als fout van de eigen router.
+3. Routerlog nakijken: DROP-regels van de scanner (4.79.142.192–207) én van willekeurige internetadressen. Dat laatste is het sterkste klantargument: zoveel pogingen per minuut, allemaal geweigerd.
+
+Op elke GRC-pagina staat het publieke IP meerdere keren (vak, lopende tekst, reverse DNS onderaan). Alles afdekken voor het dossier.
+
+Na een nieuwe providerrouter (bv. overstap naar fiber): DMZ en vast IP opnieuw, scans herhalen, nulmeting van de nieuwe box eerst.
+
+## Poort handmatig openzetten (alleen als het echt moet)
+
+Eerst vragen: moet het via een open poort? Cloud-oplossing (toestel belt zelf naar buiten) of VPN gaat voor. Zo ja:
+1. Toestel vast IP geven: LAN > DHCP-server > Handmatig toegewezen IP (MAC + IP).
+2. WAN > Virtuele server / Poort doorsturen: naam, externe poort, interne poort, intern IP, protocol. Toepassen.
+3. Van buiten testen dat het werkt, en met ShieldsUP dat alleen die poort open is.
+4. Dossier: poort, toestel, reden, datum, aanvrager. Risicoanalyse: toestel is bereikbaar van internet, dus firmware en geen standaardwachtwoord.
+
+UPnP blijft uit; de klant krijgt geen pop-up en merkt niets, want niets wat een micro-kmo gebruikt heeft een open poort nodig.
+
+## Toegang op afstand
+
+De vraag aan de klant is niet "wil je een VPN" maar "wat staat er op kantoor dat je van thuis nodig hebt". Meestal niets (mail, boekhouding, documenten in de cloud): dan geen toegang op afstand, en zo in de scope. Staat er wel iets: Documenten naar de cloud verhuizen gaat voor op VPN + extern bureaublad. VPN op de ASUS kan (WireGuard/OpenVPN), maar CyFun vraagt dan MFA op die toegang, en dat kan de router niet zelf.
+
 ## Valkuilen
+
+- ShieldsUP op de gsm openen scant de gsm, niet het netwerk. Altijd vanuit een pc achter de router.
+- Zonder Guest Additions geen klembord tussen laptop en VM; VirtualBox > Devices > Insert Guest Additions CD Image, installeren als beheerder, dan Devices > Shared Clipboard > Bidirectional.
 
 - Routerscan na Small draaien: hij vindt wat je zelf gemist hebt (UPnP).
 

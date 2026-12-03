@@ -8,7 +8,7 @@
 | Vorig niveau | CyFun Small, afgerond 11 november 2026 (`elektro-selders-cyfun-small.md`) |
 | Datum opmaak | 21 november 2026 |
 | Laatste bijwerking | 3 december 2026 |
-| Status | In uitvoering. Stap 1 firewall aangetoond; stap 2 logs ingericht (back-up van de logs open, 4c); stap 3 toegangsrechten vastgelegd; stap 4 inventaris vastgelegd, WordPress.com-account beveiligd; stap 5 beleid geschreven en goedgekeurd door de zaakvoerder op 03-12-2026. |
+| Status | In uitvoering. Stap 1 firewall aangetoond; stap 2 logs ingericht (back-up van de logs open, 4c); stap 3 toegangsrechten vastgelegd; stap 4 inventaris vastgelegd, WordPress.com-account beveiligd; stap 5 beleid goedgekeurd 03-12-2026; verificatie gestart (`verificatie.md`). |
 
 Bron: `CyFun2025_Booklet-BASIC.pdf` (CCB). Basic telt 34 eisen in 6 functies; 13 daarvan zijn key measures (Annex A). Het CCB schrijft dat de key measures op dit niveau verplicht aangepakt moeten worden.
 
@@ -135,12 +135,14 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - Bevinding 02-12-2026: Gmail zet de meldingen van de eigen WordPress-site (nieuwe klant, nieuwe gebruiker) in Spam, omdat WordPress.com ze verstuurt namens het Gmail-adres. Bij een klant betekent dat gemiste afspraken. Mogelijke oplossing: één filter "never send to Spam" voor het afzenderadres van WordPress.com, en alleen dat; of de meldingen laten versturen vanaf een WordPress.com-adres. Nog te beslissen.
 - **AiProtection, afweging en alternatieven (03-12-2026):** met AiProtection aan stuurt de router de domeinnamen van bezochte sites en app-verkeer naar Trend Micro (zie de Trend Micro EULA op de router; uit te schakelen via Beheer > Privacy). Niet de inhoud van pagina's of mails. De zaakvoerder heeft dat aanvaard voor de bescherming die het geeft. Alternatieven, te kiezen per klant: (a) AiProtection uit, alleen Edge SmartScreen op de pc; dan geen detectie van besmette toestellen op het netwerk; (b) beveiligde DNS op de router (bv. Quad9: blokkeert bekende kwaadaardige domeinen voor alle toestellen, stuurt alleen DNS-vragen naar een stichting zonder logging per gebruiker); (c) AiProtection aan. Bij een klant met gevoelige surfgegevens (advocaat, arts) eerder (b).
 - Nog geen correctie in het Small-dossier voor UPnP en DNS Rebind: Small is afgesloten; de correctie staat hier.
-- Volgende stap: testfase (verificatie van de maatregelen; zie `lab/`).
+- Lab-wijziging 03-12-2026: DMZ op de thuisrouter naar de ASUS (WAN vast 192.168.1.5), zodat internetverkeer bij de ASUS aankomt. Zie `schema-lab-ip.md`.
+- Volgende stap: verificatie voortzetten (`verificatie.md`).
 
 ## 5. Bijlagen
 
 - `bewijs/2026-11-21_*.png`, `bewijs/2026-11-22_*.png`: schermafbeeldingen (bestandsnaam = datum, onderwerp).
 - `toegangsrechten.md`: accounts, rechten, kritieke informatie, herziening.
 - `inventaris.md`: hardware, software en diensten, gegevens, prioriteit, afvoer.
+- `verificatie.md`: tests van buitenaf en van binnenuit, met resultaat.
 - `beleid/00` t.e.m. `05`: cyberbeveiligingsbeleid, wachtwoorden, netwerk, updates, back-up en herstel, 10 gouden regels.
 - Small-dossier en bijlagen: `elektro-selders-cyfun-small.md`, `incidentcontactblad-sjabloon.md`, `schema-lab.html`.
