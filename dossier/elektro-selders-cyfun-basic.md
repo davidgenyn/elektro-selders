@@ -140,7 +140,18 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - Lab-wijziging 03-12-2026: DMZ op de thuisrouter naar de ASUS (WAN vast 192.168.1.5), zodat internetverkeer bij de ASUS aankomt. Zie `schema-lab-ip.md`.
 - Volgende stap: verificatie voortzetten (`verificatie.md`).
 
-## 5. Bijlagen
+## 5. Klantgegevens op de website
+
+De klantenzone "Mijn Elektro" op lotusflow.net bewaart per klant naam, e-mail, telefoon, adres en installatiegegevens. Dat zijn persoonsgegevens onder de AVG (`inventaris.md`, deel 3). Geen wachtwoorden van klanten in eigen beheer, geen betaalgegevens.
+
+Wie beschermt wat:
+- **WordPress.com (Automattic)** host de site: servers, updates van WordPress en Jetpack, firewall, HTTPS, back-ups, en de verwerkersovereenkomst (Automattic Data Processing Agreement, AVG-conform; te aanvaarden in het WordPress.com-dashboard). De meeste datalekken bij websites komen van niet-bijgewerkte zelf gehoste sites, lekke plugins of gestolen beheerderswachtwoorden. De eerste twee gelden hier niet (geen plugins, hoster werkt bij); de derde is gedekt door wachtwoord + MFA sinds 02-12-2026.
+- **De zaakvoerder** is het zwakste punt: wie zijn WordPress.com-account overneemt, heeft alle klantgegevens. Bescherming: MFA, 10 gouden regels, phishingoefening (verificatie test 7).
+- **De klantaccounts** op Mijn Elektro hebben een wachtwoord zonder MFA (niet mogelijk op dit plan). Een klant met een zwak wachtwoord riskeert zijn eigen gegevens, niet die van anderen.
+
+Afspraak: **dataminimalisatie.** Alleen wat de klant online nodig heeft, staat in de klantenzone; adres en installatiedetails horen in Documenten op de kantoor-pc, tenzij de klant ze zelf online moet kunnen zien. Jaarlijks nakijken welke velden echt nodig zijn. Wat niet online staat, kan niet online lekken.
+
+## 6. Bijlagen
 
 - `bewijs/2026-11-21_*.png`, `bewijs/2026-11-22_*.png`: schermafbeeldingen (bestandsnaam = datum, onderwerp).
 - `toegangsrechten.md`: accounts, rechten, kritieke informatie, herziening.

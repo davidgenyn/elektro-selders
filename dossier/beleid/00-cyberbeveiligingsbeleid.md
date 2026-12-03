@@ -35,7 +35,7 @@ Alles wat in `inventaris.md` staat: toestellen, software en diensten, gegevens. 
 
 | Eis | Wat het voor ons betekent |
 |---|---|
-| AVG / GDPR | we bewaren klantgegevens (naam, adres, telefoon, installatie) alleen zolang nodig; bij een datalek met risico voor de betrokkenen melden we binnen 72 uur bij de Gegevensbeschermingsautoriteit |
+| AVG / GDPR | we bewaren klantgegevens (naam, adres, telefoon, installatie) alleen zolang nodig en zo weinig mogelijk online (dataminimalisatie, dossier Basic deel 5); verwerkersovereenkomst met WordPress.com (Automattic DPA) aanvaard; bij een datalek met risico voor de betrokkenen melden we binnen 72 uur bij de Gegevensbeschermingsautoriteit |
 | Boekhoudwet | boekhoudstukken 7 jaar bewaren (10 jaar voor onroerend goed); daarom back-up met restore-test |
 | NIS2 | niet van toepassing: micro-onderneming buiten de sectoren van de wet |
 | Verzekering | aangifte bij de politie is nodig voor een cyberschadeclaim |
