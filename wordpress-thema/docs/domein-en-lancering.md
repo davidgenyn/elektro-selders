@@ -15,6 +15,7 @@ keer zelf, voor een echte klant.
 | Vimexx (domein lotusflow.net, DNS) | my.vimexx.nl | eigen Vimexx-klantaccount van David | Domein opgezegd per 05-09-2027. |
 | GitHub (code + documentatie) | github.com/davidgenyn/elektro-selders | davidgenyn | |
 | Netlify (oude Decap-hosting) | app.netlify.com | login via GitHub (davidgenyn), team "Weblotus" | Project elektro-selders **verwijderd op 3 dec 2026**; team gaat op 9 dec 2026 naar Free. Zie §5. |
+| DecapBridge (oude klantlogin Decap) | decapbridge.com | eigenaar: Google-login **david.genyn@gmail.com**; klantlogin: lotusflow.contact@gmail.com (e-mail) | **Afgesloten 3 dec 2026**: site Elektro Selders verwijderd, klantaccount verwijderd. Het eigenaarsaccount zelf gaf bij "Delete your account" een "unexpected error" en staat nog leeg; onschadelijk. |
 
 Les (3 dec 2026): dit blok ontbrak en daardoor was niet meer terug te vinden onder welk Google-account Search Console
 stond. Bij elke nieuwe dienst meteen hier een regel toevoegen.
@@ -121,8 +122,8 @@ credits), 26 nov, 2 dec.
 Gedaan: Projects → elektro-selders → **Project configuration → Configuration → Danger zone → Delete this project**
 (projectnaam typen ter bevestiging). Gevolg: geen builds, geen verbruik, geen mails meer; de code blijft in GitHub
 (`netlify.toml`, `admin/` en de Decap-bestanden staan er nog als archief en doen niets). Het team Weblotus blijft
-bestaan en wordt op 9 dec Free. Niet gedaan, kan later: de GitHub-app "Netlify" loskoppelen (GitHub → Settings →
-Applications) en het DecapBridge-account (klantlogin van de Decap-versie, 7 nov) opzeggen.
+bestaan en wordt op 9 dec Free. DecapBridge is dezelfde dag afgesloten (zie Accounts bovenaan). Niet gedaan, kan later: de GitHub-app "Netlify"
+loskoppelen (GitHub → Settings → Applications).
 
 Les: een gratis of goedkoop hostingproject dat aan een actieve repo hangt, kost credits bij elke commit, ook als
 niemand de site nog gebruikt. Bij een afgebouwde site het project verwijderen, niet alleen het plan verlagen.
