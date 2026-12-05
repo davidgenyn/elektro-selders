@@ -64,6 +64,9 @@ Alle beleidsdocumenten zijn gebaseerd op de CCB-sjablonen voor CyFun Basic (cyfu
 | DE.CM-03.1 | AiProtection (Trend Micro) ingeschakeld: blokkeren van boosaardige sites, two-way IPS, preventie en blokkering van geïnfecteerde apparaten. Routerscan: 15 veilig, 0 risico. Beslissing zaakvoerder na afweging (zie 4, AiProtection) | 03-12-2026 | `bewijs/2026-12-03_aiprot_asus-aiprotection-on-15-veilig.png` |
 | GV.PO-01.1, PR.AT-01.1 | Beleid 00–05 goedgekeurd door de zaakvoerder; 10 gouden regels aanvaard | 03-12-2026 | versietabellen in `beleid/`; ondertekentabel in `beleid/05` |
 | DE.CM-01.2 | Windows Security-aanbevelingen nagelopen: "Block potentially unwanted apps" in Defender aangezet; Microsoft-account en OneDrive bewust afgewezen (lokale accounts, offline back-up). Local Security Authority protection: aan. Memory integrity (Core isolation): **kan niet aan in de VM** (stuurprogramma's VirtualBox); bij een fysieke pc verplicht aan | 03-12-2026 | `bewijs/2026-12-03_defender-home-4-aanbevelingen.png`, `…_defender-core-isolation-vm-beperking.png` |
+| ID.AM-08.2 | Smartphone (Samsung Galaxy A56) bijgewerkt: Android 15, beveiligingspatch van 05-10-2026 naar 05-11-2026 | 05-12-2026 | `bewijs/2026-12-05_smartphone-android-patchniveau.png` |
+| ID.RA-05.1 (dreiging 7) | Smartphone met de authenticator-app: schermvergrendeling met pincode en vingerafdruk | 05-12-2026 | `bewijs/2026-12-05_smartphone-schermvergrendeling.png` |
+| ID.AM-01.1 | Smartphone verbonden met het kantoornetwerk ElektroSelders, niet met het gastnetwerk | 05-12-2026 | `bewijs/2026-12-05_smartphone-wifi-kantoornetwerk.png` (lijst van andere netwerken afgesneden) |
 
 ## 3. Toets aan het Basic-document (CCB, CyFun 2025, versie 2025-10-01)
 
@@ -73,7 +76,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 
 | Eis | Omschrijving | Stand | Waar / wat ontbreekt |
 |---|---|---|---|
-| ID.AM-08.2 | Patches en beveiligingsupdates geïnstalleerd | Aangetoond | Small: Windows Update, routerfirmware; maandelijkse controle (Small 5d) |
+| ID.AM-08.2 | Patches en beveiligingsupdates geïnstalleerd | Aangetoond | Small: Windows Update, routerfirmware; maandelijkse controle (Small 5d). Smartphone: patch 05-11-2026 (05-12-2026) |
 | PR.AA-01.1 | Identiteiten en wachtwoorden beheerd | Aangetoond | `toegangsrechten.md`, beleid 01, lockoutbeleid aangetoond |
 | PR.AA-03.2 | MFA bij toegang op afstand | Aangetoond | Geen toegang op afstand in scope; mailbox met MFA (Small punt 1) |
 | PR.AA-05.1 | Toegangsrechten bepaald, beheerd, afgedwongen, herzien | Aangetoond | `toegangsrechten.md`; herziening halfjaarlijks, eerste nog uit te voeren |
@@ -95,7 +98,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | GV.RM-03.1 | Strategie voor cyberrisico's | Aangetoond | beleid 00, deel 5 |
 | GV.RR-04.1 | Personeel met toegang tot kritieke info geauthenticeerd | Gedeeltelijk | Persoonlijke accounts; MFA op mailbox en WordPress.com. Lokale Windows-accounts zonder MFA |
 | GV.PO-01.1 | Beleid en procedures vastgelegd, goedgekeurd, gecommuniceerd | Aangetoond | beleid 00–05, goedgekeurd 03-12-2026; jaarlijkse herziening |
-| ID.AM-01.1 | Inventaris infrastructuur | Aangetoond | `inventaris.md`, deel 1; firmware smartphone en printer nog na te kijken |
+| ID.AM-01.1 | Inventaris infrastructuur | Aangetoond | `inventaris.md`, deel 1; smartphone nagekeken 05-12-2026; firmware printer nog na te kijken |
 | ID.AM-02.1 | Inventaris software en diensten | Aangetoond | `inventaris.md`, deel 2 |
 | ID.AM-05.1 | Prioritering van middelen | Aangetoond | `inventaris.md` deel 4; beleid 00 deel 5 |
 | ID.AM-07.1 | Gegevens geïdentificeerd | Aangetoond | `inventaris.md`, deel 3 |
@@ -131,7 +134,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - Verschil lab/klant: een echte ping of scan van buiten komt niet in het routerlog, want het publieke adres hoort bij de thuisrouter ervóór. Bij een klant is dat anders.
 - Herziening toegangsrechten: halfjaarlijks, op dezelfde dag als het incidentcontactblad en de restore-test (Small 5a, 5b).
 - Verschil lab/klant: de printer Brother DCP-J1460DW hangt op het thuisnetwerk van de dienstverlener, niet op het kantoornetwerk ElektroSelders. Bij een klant hangt hij op het kantoornetwerk en krijgt hij dezelfde behandeling als de router: standaardwachtwoord van de beheerpagina wijzigen, firmware bijwerken.
-- Open: firmware van smartphone en printer nakijken; Google Play Protect op de smartphone; WordPress.com-back-up (Jetpack) nakijken en een restore-test plannen; de gebruiker met rol Klant op WordPress.com heeft geen MFA (WordPress.com biedt dat alleen per WordPress.com-account).
+- Open: firmware van de printer nakijken; Google Play Protect op de smartphone (bewijs nog toe te voegen); WordPress.com-back-up (Jetpack) nakijken en een restore-test plannen; de gebruiker met rol Klant op WordPress.com heeft geen MFA (WordPress.com biedt dat alleen per WordPress.com-account).
 - Open na stap 5: tweede back-upschijf buiten het gebouw; restore-test website.
 - Bevinding 02-12-2026: Gmail zet de meldingen van de eigen WordPress-site (nieuwe klant, nieuwe gebruiker) in Spam, omdat WordPress.com ze verstuurt namens het Gmail-adres. Bij een klant betekent dat gemiste afspraken. Mogelijke oplossing: één filter "never send to Spam" voor het afzenderadres van WordPress.com, en alleen dat; of de meldingen laten versturen vanaf een WordPress.com-adres. Nog te beslissen.
 - **AiProtection, afweging en alternatieven (03-12-2026):** met AiProtection aan stuurt de router de domeinnamen van bezochte sites en app-verkeer naar Trend Micro (zie de Trend Micro EULA op de router; uit te schakelen via Beheer > Privacy). Niet de inhoud van pagina's of mails. De zaakvoerder heeft dat aanvaard voor de bescherming die het geeft. Alternatieven, te kiezen per klant: (a) AiProtection uit, alleen Edge SmartScreen op de pc; dan geen detectie van besmette toestellen op het netwerk; (b) beveiligde DNS op de router (bv. Quad9: blokkeert bekende kwaadaardige domeinen voor alle toestellen, stuurt alleen DNS-vragen naar een stichting zonder logging per gebruiker); (c) AiProtection aan. Bij een klant met gevoelige surfgegevens (advocaat, arts) eerder (b).

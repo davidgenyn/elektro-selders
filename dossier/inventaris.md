@@ -9,7 +9,7 @@ CyFun Basic 2025, ID.AM-01.1 (hardware), ID.AM-02.1 (software en diensten), ID.A
 | Router | ASUS RT-AX55 | kantoornetwerk, wifi, firewall, gastnetwerk | zaakvoerder | firmware 3.0.0.4.386_53370 (10-11-2026) | grens kantoor/internet | 21-11-2026 |
 | Kantoor-pc | Windows 11 Enterprise 26H2 (lab: VirtualBox-VM Win11-Lab) | administratie, e-mail, facturatie | zaakvoerder | Windows Update automatisch | kantoornetwerk, bekabeld, achter de router | 22-11-2026 |
 | Back-upschijf | WD Elements 1 TB, USB, NTFS | File History | zaakvoerder | — | geen; alleen aangesloten tijdens de back-up | 11-11-2026 |
-| Smartphone | Samsung Galaxy A56, Android | authenticator-app (MFA mailbox en WordPress.com), telefonie | zaakvoerder | Android-updates: nog na te kijken | mobiel; kantoorwifi nog niet vastgelegd | open |
+| Smartphone | Samsung Galaxy A56, Android | authenticator-app (MFA mailbox en WordPress.com), telefonie | zaakvoerder | Android 15, beveiligingspatch 05-11-2026; updates door Samsung. Schermvergrendeling: pincode en vingerafdruk | kantoorwifi ElektroSelders; mobiele data | 05-12-2026 |
 | Printer | Brother DCP-J1460DW, multifunctioneel | afdrukken, scannen | zaakvoerder | firmware: nog na te kijken | wifi (lab: thuisnetwerk, niet het kantoornetwerk) | open |
 
 Niet aanwezig: server, NAS, vaste telefoon, kassasysteem, camera's.

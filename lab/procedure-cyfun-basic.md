@@ -1,6 +1,6 @@
 # Procedure CyFun Basic bij een micro-kmo
 
-Stand: 2 december 2026. Gebaseerd op CyFun Basic, CyFun 2025, versie 2025-10-01 (CCB). Basic 2025 telt 34 eisen (6 functies, met de nieuwe functie Govern) en 13 key measures. Versie 2023-03-01 blijft tijdelijk naast 2025 bestaan; daarna aanvaardt het CCB alleen nog 2025. Werk dus op 2025.
+Stand: 5 december 2026. Gebaseerd op CyFun Basic, CyFun 2025, versie 2025-10-01 (CCB). Basic 2025 telt 34 eisen (6 functies, met de nieuwe functie Govern) en 13 key measures. Versie 2023-03-01 blijft tijdelijk naast 2025 bestaan; daarna aanvaardt het CCB alleen nog 2025. Werk dus op 2025.
 
 Dit is de interne werkinstructie van Weblotus. Het klantdossier staat apart in `dossier/`. Vooraf: Small volledig afgerond en gedocumenteerd; Basic bouwt daarop verder.
 
@@ -88,6 +88,14 @@ Elke online dienst die je tegenkomt, krijgt meteen een nulmeting van het account
 
 ### WordPress.com
 Mijn WordPress.com-account > Beveiliging: wachtwoord instellen, tweestapsverificatie met authenticator-app (back-upcodes offline), herstel-e-mail. Schermafbeelding vóór en ná.
+
+### Smartphone (Android, Samsung)
+De gsm hoort in de inventaris zodra er een authenticator-app of zakelijke mail op staat. Vier controles, elk een schermafbeelding. Menunamen zoals op een Samsung in het Nederlands (One UI, Android 15):
+
+1. **Patchniveau**: Instellingen > Info telefoon > Software-informatie > "Niv. Android-beveiligingspatch". Ouder dan twee maanden: Instellingen > Software-update > Downloaden en installeren, daarna opnieuw kijken. Waarom: zonder patches blijven bekende lekken open (ID.AM-08.2).
+2. **Play Protect**: Play Store > profielfoto > Play Protect. Moet scannen en geen schadelijke apps melden. Waarom: dit is de antimalware van Android (DE.CM-01.2).
+3. **Schermvergrendeling**: Instellingen > Vergrendelscherm en AOD > "Schermvergrendeling en biometrie" toont het type. Pincode, patroon of wachtwoord, eventueel met vingerafdruk. Waarom: wie de gsm vindt, heeft anders de tweede factor in handen. Alleen het type vastleggen, nooit de code.
+4. **Wifi**: Instellingen > Verbindingen > Wi-Fi. Zakelijke gsm op het kantoornetwerk, niet op het gastnetwerk; bezoekers omgekeerd. De schermafbeelding afsnijden onder "Huidig netwerk": de lijst eronder toont netwerken van buren.
 
 ## Stap 5 — Beleid en papieren eisen
 
