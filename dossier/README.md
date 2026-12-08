@@ -25,6 +25,7 @@ Wat er beveiligd is: één router (ASUS RT-AX55), één kantoor-pc (Windows 11),
 | `elektro-selders-cyfun-basic.md` | Het hoofddossier Basic: scope, uitgevoerde maatregelen met bewijs, toets per eis, open punten, klantgegevens op de website | verificateur, klant |
 | `elektro-selders-cyfun-small.md` | Het afgeronde Small-dossier (nulmeting, maatregelen, afspraken) | verificateur |
 | `verificatie.md` | De 8 tests met resultaat en gevolg | verificateur, klant |
+| `zelfevaluatie-voorbereiding.md` | Voorlopige maturiteitsscores (documentatie/uitvoering, 1–5) per eis, in afwachting van de officiële CCB-tool | dienstverlener |
 | `inventaris.md` | Hardware, software en diensten, gegevens, prioriteit, afvoer | klant (bijhouden) |
 | `toegangsrechten.md` | Accounts, rechten, kritieke informatie, least privilege, herziening | klant (bijhouden) |
 | `incidentcontactblad-sjabloon.md` | Wie bellen, eerste handelingen, classificatie, datalekmelding, evaluatie | klant (afdrukken, in de kast) |
@@ -79,5 +80,7 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 7 die niet
 | 03-12-2026 | Routerscan, UPnP uit, AiProtection; beleid goedgekeurd; DMZ; verificatie tests 1–8; klantgegevens website |
 
 ## Nog te doen
+
+Zelfevaluatie: voorlopig gemiddeld 2,81 (minimum 2,5); twee key measures op exact 2,5 (logs). Eerst de eerste controledag uitvoeren en de back-up van de Windows-logs regelen, dan de officiële CCB-Excel invullen (cyfun.eu, op 08-12-2026 in onderhoud).
 
 Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: eerste controledag uitvoeren, smartphone en printer afwerken, back-up van Windows-logs, tweede back-upschijf buiten het gebouw, restore-test website, Automattic DPA aanvaarden. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
