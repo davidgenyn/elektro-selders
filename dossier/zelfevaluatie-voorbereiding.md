@@ -63,8 +63,8 @@ KM = key measure. D = documentatie, U = uitvoering.
 
 | | Documentatie | Uitvoering | Gemiddeld |
 |---|---|---|---|
-| Alle 34 | 2,97 | 2,65 | **2,81** |
-| 13 key measures | 3,00 | 2,69 | **2,85** |
+| Alle 34 | 2,97 | 2,71 | **2,84** |
+| 13 key measures | 3,00 | 2,77 | **2,88** |
 | Laagste key measure | | | 2,5 (PR.PS-04.1, DE.AE-03.1) |
 
 Boven het minimum van 2,5, maar twee key measures staan er precies op. Eén lagere score bij verificatie (bv. uitvoering 1 omdat de routine nog nooit gelopen heeft) zet ze eronder.

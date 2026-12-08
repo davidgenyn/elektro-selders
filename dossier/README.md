@@ -81,6 +81,6 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 7 die niet
 
 ## Nog te doen
 
-Zelfevaluatie: voorlopig gemiddeld 2,81 (minimum 2,5); twee key measures op exact 2,5 (logs). Eerst de eerste controledag uitvoeren en de back-up van de Windows-logs regelen, dan de officiële CCB-Excel invullen (cyfun.eu, op 08-12-2026 in onderhoud).
+Zelfevaluatie: voorlopig gemiddeld 2,84 (minimum 2,5); twee key measures op exact 2,5 (logs). Eerst de eerste controledag uitvoeren en de back-up van de Windows-logs regelen, dan de officiële CCB-Excel invullen (cyfun.eu, op 08-12-2026 in onderhoud).
 
 Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: eerste controledag uitvoeren, smartphone en printer afwerken, back-up van Windows-logs, tweede back-upschijf buiten het gebouw, restore-test website, Automattic DPA aanvaarden. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
