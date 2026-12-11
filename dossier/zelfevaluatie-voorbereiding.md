@@ -1,6 +1,6 @@
 # Zelfevaluatie CyFun Basic — voorbereiding
 
-Voorlopige scores op de schaal van de CCB-zelfevaluatietool, ingevuld vanuit dit dossier op 08-12-2026. Over te nemen in de officiële Excel van het CCB zodra die beschikbaar is (cyfun.eu was op 08-12-2026 in onderhoud). Bij verificatie telt alleen de officiële tool.
+Voorlopige scores op de schaal van de CCB-zelfevaluatietool, ingevuld vanuit dit dossier op 08-12-2026. Op 11-12-2026 overgenomen in de officiële Excel van het CCB (CyFun 2025 Basic, toolversie 2026-02-20): `CyFun2025_Self-Assessment_BASIC_Elektro-Selders_2026-12-11_TEST.xlsx`, zie "Resultaat in de officiële tool". Bij verificatie telt alleen de officiële tool.
 
 ## De schaal (CCB Conformity Assessment Scheme)
 
@@ -68,6 +68,20 @@ KM = key measure. D = documentatie, U = uitvoering.
 | Laagste key measure | | | 2,5 (PR.AA-05.1, herziening pas mei 2027) |
 
 Boven het minimum van 2,5. Eén key measure op exact 2,5 (PR.AA-05.1: de eerste halfjaarlijkse herziening is pas in mei 2027).
+
+## Resultaat in de officiële tool (11-12-2026)
+
+Bestand: `CyFun2025_Self-Assessment_BASIC_Elektro-Selders_2026-12-11_TEST.xlsx` (elk tabblad gemarkeerd met "TESTLABO – FICTIEVE KLANT"). Ingevuld: de 68 scores hierboven, de onderbouwing per eis in de kolom Comments, datum 11-12-2026. Formules, beveiliging en diagram zijn die van het CCB.
+
+| | Score | Drempel Basic |
+|---|---|---|
+| Total Maturity level | **2,82** | 2,5 |
+| 12 key measures | 3,0 | 2,5 |
+| PR.AA-05.1 (key measure) | 2,5 | 2,5 |
+
+De tool komt op 2,82 en niet op 2,87 omdat ze anders middelt: eerst per categorie (17 categorieën), dan het gemiddelde van die categorieën. Hierboven is het gemiddelde over de 34 eisen genomen. Laagste categorieën, elk 2,5: GV.RR, ID.IM, PR.AT, RS.MA, RS.CO.
+
+Let op bij het downloaden: op atwork.safeonweb.be/cyberfundamentals-toolbox staat de tool voor CyFun **2023** (`CyFun2023_Self-Assessment_tool_V2025-10-21.xlsx`; de datum in de naam is de toolversie, niet het raamwerk). De tool voor 2025 staat op cyfun.eu/en/cyberfundamentals-framework-2025, per niveau een apart bestand.
 
 ## Vóór het invullen van de officiële tool
 

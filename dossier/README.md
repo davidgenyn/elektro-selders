@@ -25,7 +25,8 @@ Wat er beveiligd is: één router (ASUS RT-AX55), één kantoor-pc (Windows 11),
 | `elektro-selders-cyfun-basic.md` | Het hoofddossier Basic: scope, uitgevoerde maatregelen met bewijs, toets per eis, open punten, klantgegevens op de website | verificateur, klant |
 | `elektro-selders-cyfun-small.md` | Het afgeronde Small-dossier (nulmeting, maatregelen, afspraken) | verificateur |
 | `verificatie.md` | De 8 tests met resultaat en gevolg | verificateur, klant |
-| `zelfevaluatie-voorbereiding.md` | Voorlopige maturiteitsscores (documentatie/uitvoering, 1–5) per eis, in afwachting van de officiële CCB-tool | dienstverlener |
+| `zelfevaluatie-voorbereiding.md` | Maturiteitsscores (documentatie/uitvoering, 1–5) per eis, met het resultaat van de officiële CCB-tool | dienstverlener |
+| `CyFun2025_Self-Assessment_BASIC_Elektro-Selders_2026-12-11_TEST.xlsx` | De officiële CCB-zelfevaluatietool (CyFun 2025 Basic), ingevuld op 11-12-2026; gemarkeerd als testlabo | dienstverlener |
 | `inventaris.md` | Hardware, software en diensten, gegevens, prioriteit, afvoer | klant (bijhouden) |
 | `toegangsrechten.md` | Accounts, rechten, kritieke informatie, least privilege, herziening | klant (bijhouden) |
 | `incidentcontactblad-sjabloon.md` | Wie bellen, eerste handelingen, classificatie, datalekmelding, evaluatie | klant (afdrukken, in de kast) |
@@ -80,6 +81,6 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 5 die niet
 
 ## Nog te doen
 
-Zelfevaluatie: voorlopig gemiddeld 2,87, key measures 2,96 (minimum 2,5). Officiële CCB-Excel invullen zodra cyfun.eu weer bereikbaar is.
+Zelfevaluatie in de officiële CCB-tool (11-12-2026): Total Maturity level 2,82; 12 key measures op 3,0 en PR.AA-05.1 op 2,5 (drempel 2,5).
 
 Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: smartphone (schermvergrendeling) en printer afwerken, tweede back-upschijf buiten het gebouw, restore-test website. Automattic DPA: aangevraagd en ontvangen op 11-12-2026, niet teruggestuurd (lab); bij een echte klant vult de klant zelf in en stuurt hij ze terug. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
