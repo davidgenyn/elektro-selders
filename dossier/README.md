@@ -10,7 +10,7 @@
 | Dienstverlener | Weblotus, David Genyn |
 | Kader | CyberFundamentals (CyFun) van het Centrum voor Cybersecurity België |
 | Niveau Small | Afgerond 11-11-2026. 7 punten, alle conform |
-| Niveau Basic | CyFun 2025, versie 2025-10-01: 34 eisen, 13 key measures. Stand 11-12-2026: **29 aangetoond, 5 gedeeltelijk, 0 afwezig**. 11 van 13 key measures volledig |
+| Niveau Basic | CyFun 2025, versie 2025-10-01: 34 eisen, 13 key measures. Stand 11-12-2026: **30 aangetoond, 4 gedeeltelijk, 0 afwezig**. 12 van 13 key measures volledig |
 | Beleid | 6 documenten, gebaseerd op de CCB-sjablonen, goedgekeurd door de zaakvoerder op 03-12-2026 |
 | Verificatie | 8 tests uitgevoerd (van buitenaf, van binnenuit, herstel, mens). 6 geslaagd, 2 met bevinding |
 | Bewijs | 48 schermafbeeldingen in `bewijs/`, bestandsnaam = datum + onderwerp; wachtwoorden, sleutels, adressen en publieke IP's afgedekt |
@@ -36,12 +36,11 @@ Wat er beveiligd is: één router (ASUS RT-AX55), één kantoor-pc (Windows 11),
 
 ## Stand per eis (CyFun Basic 2025)
 
-Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 5 die niet volledig zijn, met reden:
+Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 4 die niet volledig zijn, met reden:
 
 | Eis | Wat ontbreekt | Waarom nog open |
 |---|---|---|
 | PR.IR-01.2 segmentatie | Alleen gast/kantoor gescheiden | Meer is er niet te segmenteren bij één pc |
-| DE.CM-01.2 antimalware | Smartphone: Play Protect niet nagekeken | Toestel pas op 29-11 in scope |
 | GV.RR-04.1 authenticatie | Lokale Windows-accounts zonder MFA | Vraagt Microsoft Entra (Microsoft 365 Business); bewuste keuze zonder abonnement |
 | PR.AA-03.1 wifi | Monitoring | AiProtection dekt het deels sinds 03-12; geen aparte wifi-monitoring |
 | PR.AA-06.1 fysiek | Alleen advies gegeven | "Should", geen harde eis; klant beslist |
@@ -77,10 +76,10 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 5 die niet
 | 22-11-2026 | Stap 2: Security-log bewaartermijn, routerlog. Stap 3: toegangsrechten |
 | 29-11 / 02-12-2026 | Stap 4: inventaris; WordPress.com-account beveiligd (wachtwoord, MFA, herstel). Stap 5: beleid uit CCB-sjablonen; filters; lockout |
 | 03-12-2026 | Routerscan, UPnP uit, AiProtection; beleid goedgekeurd; DMZ; verificatie tests 1–8; klantgegevens website |
-| 09–11-12-2026 | Back-up Windows-logs; eerste controledag (routine 4b) met twee bevindingen; zelfevaluatie voorbereid; Automattic DPA aangevraagd en ontvangen |
+| 09–11-12-2026 | Back-up Windows-logs; eerste controledag (routine 4b) met twee bevindingen; zelfevaluatie voorbereid en in de officiële CCB-tool ingevuld; Automattic DPA aangevraagd en ontvangen; Play Protect op de smartphone aangetoond |
 
 ## Nog te doen
 
 Zelfevaluatie in de officiële CCB-tool (11-12-2026): Total Maturity level 2,82; 12 key measures op 3,0 en PR.AA-05.1 op 2,5 (drempel 2,5).
 
-Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: smartphone (schermvergrendeling) en printer afwerken, tweede back-upschijf buiten het gebouw, restore-test website. Automattic DPA: aangevraagd en ontvangen op 11-12-2026, niet teruggestuurd (lab); bij een echte klant vult de klant zelf in en stuurt hij ze terug. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
+Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: printer afwerken, tweede back-upschijf buiten het gebouw, restore-test website. Automattic DPA: aangevraagd en ontvangen op 11-12-2026, niet teruggestuurd (lab); bij een echte klant vult de klant zelf in en stuurt hij ze terug. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.

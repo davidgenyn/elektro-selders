@@ -66,6 +66,7 @@ Alle beleidsdocumenten zijn gebaseerd op de CCB-sjablonen voor CyFun Basic (cyfu
 | DE.CM-01.2 | Windows Security-aanbevelingen nagelopen: "Block potentially unwanted apps" in Defender aangezet; Microsoft-account en OneDrive bewust afgewezen (lokale accounts, offline back-up). Local Security Authority protection: aan. Memory integrity (Core isolation): **kan niet aan in de VM** (stuurprogramma's VirtualBox); bij een fysieke pc verplicht aan | 03-12-2026 | `bewijs/2026-12-03_defender-home-4-aanbevelingen.png`, `…_defender-core-isolation-vm-beperking.png` |
 | ID.AM-08.2 | Smartphone (Samsung Galaxy A56) bijgewerkt: Android 15, beveiligingspatch van 05-10-2026 naar 05-11-2026 | 05-12-2026 | `bewijs/2026-12-05_smartphone-android-patchniveau.png` |
 | ID.RA-05.1 (dreiging 7) | Smartphone met de authenticator-app: schermvergrendeling met pincode en vingerafdruk | 05-12-2026 | `bewijs/2026-12-05_smartphone-schermvergrendeling.png` |
+| DE.CM-01.2 | Smartphone: Google Play Protect nagekeken. "Geen schadelijke apps gevonden" (scan 11-12-2026 20:42, 87 apps); "Apps scannen met Play Protect" en "Detectie van schadelijke apps verbeteren" staan aan | 11-12-2026 | `bewijs/2026-12-11_smartphone-play-protect.png`, `bewijs/2026-12-11_smartphone-play-protect-instellingen.png` |
 | ID.AM-01.1 | Smartphone verbonden met het kantoornetwerk ElektroSelders, niet met het gastnetwerk | 05-12-2026 | `bewijs/2026-12-05_smartphone-wifi-kantoornetwerk.png` (lijst van andere netwerken afgesneden) |
 | DE.AE-03.1 | Back-up van de Windows-logs geregeld: Security-log geëxporteerd met `wevtutil epl Security` naar Documents\Logs (22,6 MB), meegenomen door File History. Maandelijks op de controledag. Open punt 4c gesloten | 09-12-2026 | `bewijs/2026-12-09_ctrl_security-log-export.png` |
 | PR.PS-04.1, DE.AE-03.1, ID.AM-08.2, PR.DS-11.1 | **Eerste controledag (routine 4b) uitgevoerd**, zie 4d | 10-12-2026 | `bewijs/2026-12-10_ctrl_*.png`, `2026-12-11_ctrl_documents-logs.png` |
@@ -89,7 +90,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | PR.PS-04.1 | Logs bijgehouden, gedocumenteerd, gemonitord | Aangetoond | Routine 4b, eerste uitvoering 10-12-2026 (4d) |
 | PR.IR-01.1 | Firewall op alle netwerken, geconfigureerd en onderhouden | Aangetoond | Dit dossier, 21-11-2026 |
 | PR.IR-01.2 | Segmentatie | Gedeeltelijk | Gastnetwerk gescheiden en getest (Small punt 4). Verder niets |
-| DE.CM-01.2 | Antimalware geïnstalleerd en bijgewerkt | Gedeeltelijk | Defender op de pc (Small punt 3). Smartphone (Samsung A56): Google Play Protect nog na te kijken |
+| DE.CM-01.2 | Antimalware geïnstalleerd en bijgewerkt | Aangetoond | Defender op de pc (Small punt 3; EICAR-test 03-12-2026). Smartphone (Samsung A56): Google Play Protect aan, geen schadelijke apps (11-12-2026) |
 | DE.AE-03.1 | Logging van beveiligingstools aan, geback-upt, bewaard, nagekeken | Aangetoond | Logging aan; bewaartermijn vastgelegd; maandelijkse export naar Documents\Logs (File History); routine 4b uitgevoerd 10-12-2026 |
 
 ### Overige eisen (21)
@@ -122,8 +123,8 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 
 | | Alle 34 | Key measures (13) |
 |---|---|---|
-| Aangetoond | 29 | 11 |
-| Gedeeltelijk | 5 | 2 |
+| Aangetoond | 30 | 12 |
+| Gedeeltelijk | 4 | 1 |
 | Afwezig | 0 | 0 |
 
 ## 4. Afspraken en open punten
@@ -144,7 +145,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - Verschil lab/klant: een echte ping of scan van buiten komt niet in het routerlog, want het publieke adres hoort bij de thuisrouter ervóór. Bij een klant is dat anders.
 - Herziening toegangsrechten: halfjaarlijks, op dezelfde dag als het incidentcontactblad en de restore-test (Small 5a, 5b).
 - Verschil lab/klant: de printer Brother DCP-J1460DW hangt op het thuisnetwerk van de dienstverlener, niet op het kantoornetwerk ElektroSelders. Bij een klant hangt hij op het kantoornetwerk en krijgt hij dezelfde behandeling als de router: standaardwachtwoord van de beheerpagina wijzigen, firmware bijwerken.
-- Open: firmware van de printer nakijken; Google Play Protect op de smartphone (bewijs nog toe te voegen); WordPress.com-back-up (Jetpack) nakijken en een restore-test plannen; de gebruiker met rol Klant op WordPress.com heeft geen MFA (WordPress.com biedt dat alleen per WordPress.com-account).
+- Open: firmware van de printer nakijken; WordPress.com-back-up (Jetpack) nakijken en een restore-test plannen; de gebruiker met rol Klant op WordPress.com heeft geen MFA (WordPress.com biedt dat alleen per WordPress.com-account).
 - Open na stap 5: tweede back-upschijf buiten het gebouw; restore-test website.
 - Bevinding 02-12-2026: Gmail zet de meldingen van de eigen WordPress-site (nieuwe klant, nieuwe gebruiker) in Spam, omdat WordPress.com ze verstuurt namens het Gmail-adres. Bij een klant betekent dat gemiste afspraken. Mogelijke oplossing: één filter "never send to Spam" voor het afzenderadres van WordPress.com, en alleen dat; of de meldingen laten versturen vanaf een WordPress.com-adres. Nog te beslissen.
 - **AiProtection, afweging en alternatieven (03-12-2026):** met AiProtection aan stuurt de router de domeinnamen van bezochte sites en app-verkeer naar Trend Micro (zie de Trend Micro EULA op de router; uit te schakelen via Beheer > Privacy). Niet de inhoud van pagina's of mails. De zaakvoerder heeft dat aanvaard voor de bescherming die het geeft. Alternatieven, te kiezen per klant: (a) AiProtection uit, alleen Edge SmartScreen op de pc; dan geen detectie van besmette toestellen op het netwerk; (b) beveiligde DNS op de router (bv. Quad9: blokkeert bekende kwaadaardige domeinen voor alle toestellen, stuurt alleen DNS-vragen naar een stichting zonder logging per gebruiker); (c) AiProtection aan. Bij een klant met gevoelige surfgegevens (advocaat, arts) eerder (b).
