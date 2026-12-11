@@ -24,7 +24,7 @@ KM = key measure. D = documentatie, U = uitvoering.
 
 | Eis | KM | D | U | Gem. | Onderbouwing |
 |---|---|---|---|---|---|
-| GV.OC-03.1 wettelijke eisen | | 3 | 3 | 3,0 | beleid 00 deel 4; DPA WordPress.com nog te aanvaarden |
+| GV.OC-03.1 wettelijke eisen | | 3 | 3 | 3,0 | beleid 00 deel 4; DPA WordPress.com aangevraagd en ontvangen op 11-12-2026, niet teruggestuurd (lab) |
 | GV.RM-03.1 risicostrategie | | 3 | 3 | 3,0 | beleid 00 deel 5 |
 | GV.RR-04.1 authenticatie personeel | | 3 | 2 | 2,5 | MFA op mailbox en website; lokale Windows-accounts zonder MFA |
 | GV.PO-01.1 beleid | | 3 | 3 | 3,0 | beleid 00–05 goedgekeurd 03-12-2026 |
@@ -73,5 +73,5 @@ Boven het minimum van 2,5. Eén key measure op exact 2,5 (PR.AA-05.1: de eerste 
 
 1. ~~Eerste controledag~~ gedaan 10-12-2026.
 2. ~~Back-up Windows-logs~~ gedaan 09-12-2026.
-3. **Automattic DPA** aanvaarden op WordPress.com.
+3. **Automattic DPA**: aangevraagd en ontvangen op 11-12-2026, niet teruggestuurd (lab). Bij een echte klant vult de klant zelf in en stuurt hij ze terug.
 4. Eerste halfjaarlijkse herziening van toegangsrechten en inventaris: mei 2027; tot dan blijft PR.AA-05.1 op 2,5.

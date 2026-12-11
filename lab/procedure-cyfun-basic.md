@@ -89,6 +89,16 @@ Elke online dienst die je tegenkomt, krijgt meteen een nulmeting van het account
 ### WordPress.com
 Mijn WordPress.com-account > Beveiliging: wachtwoord instellen, tweestapsverificatie met authenticator-app (back-upcodes offline), herstel-e-mail. Schermafbeelding vóór en ná.
 
+### WordPress.com: verwerkersovereenkomst (DPA)
+De DPA (Data Processing Addendum) is het contract waarin Automattic vastlegt hoe het de persoonsgegevens van de sitebezoekers verwerkt; de AVG vraagt zo'n overeenkomst met elke verwerker. Het is geen vinkje maar een aanvraag met een document dat terug moet.
+
+1. Aangemeld met het account dat eigenaar is van de site: my.wordpress.com/me > **Voorkeuren** > **Privacy** > kader **Addendum gegevensverwerking**. Schermafbeelding, dan **Een DPA aanvragen**. Rechtstreeks adres: my.wordpress.com/me/privacy.
+2. Binnen enkele minuten komt er een mail van Privacy Team (privacypolicyupdates@automattic.com) op het adres van het account, met de DPA als pdf (13 pagina's, door Automattic al getekend via Docusign).
+3. De klant vult op pagina 6 het kader USER in: Name, Address, Email, Date. Een aparte handtekeninglijn is er niet. De pdf heeft geen invulbare velden: afdrukken en met de hand invullen, of de tekst er met een pdf-programma op zetten.
+4. Terugsturen met **Reply** op die mail, pdf als bijlage. Schermafbeelding van de verzonden mail als bewijs. Een "privacy representative" alleen opgeven als de klant er een heeft.
+
+De klant is de partij in het contract, niet de dienstverlener: naam en adres van de klant, en de klant stuurt terug. In het lab (11-12-2026) is alleen stap 1 en 2 uitgevoerd; de DPA is niet teruggestuurd.
+
 ### Smartphone (Android, Samsung)
 De gsm hoort in de inventaris zodra er een authenticator-app of zakelijke mail op staat. Vier controles, elk een schermafbeelding. Menunamen zoals op een Samsung in het Nederlands (One UI, Android 15):
 
@@ -191,6 +201,7 @@ De vraag aan de klant is niet "wil je een VPN" maar "wat staat er op kantoor dat
 - Een WordPress.com-account kan bestaan zonder wachtwoord (magic link via e-mail). Dan is de hele site zo veilig als de mailbox. Altijd wachtwoord én MFA zetten.
 - Na het wijzigen van wachtwoord of MFA weigert WordPress.com gevoelige wijzigingen met "A fresh access token must be used to access this endpoint". Uitloggen, opnieuw inloggen, dan de herstel-e-mail invullen.
 - Een gebruiker met rol Klant op de site (geen WordPress.com-account) krijgt geen MFA. Noteren als beperking.
+- De Engelse helppagina's van WordPress.com geven voor de DPA een ander menupad (**Privacy** rechtstreeks in het zijmenu). In het huidige dashboard zit Privacy onder Voorkeuren. Eerst op het scherm van de klant kijken, dan pas het pad noteren.
 - De gebruikersnaam op WordPress.com staat rechtsboven in het dashboard ("Hallo …") en in het profielmenu (@…). Niet uit het hoofd noteren.
 
 - Als Standard user zie je het Security-log niet en geeft Administrative Events een foutmelding. Niet proberen te omzeilen; aanmelden als beheerder.

@@ -76,10 +76,10 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 5 die niet
 | 22-11-2026 | Stap 2: Security-log bewaartermijn, routerlog. Stap 3: toegangsrechten |
 | 29-11 / 02-12-2026 | Stap 4: inventaris; WordPress.com-account beveiligd (wachtwoord, MFA, herstel). Stap 5: beleid uit CCB-sjablonen; filters; lockout |
 | 03-12-2026 | Routerscan, UPnP uit, AiProtection; beleid goedgekeurd; DMZ; verificatie tests 1–8; klantgegevens website |
-| 09–11-12-2026 | Back-up Windows-logs; eerste controledag (routine 4b) met twee bevindingen; zelfevaluatie voorbereid |
+| 09–11-12-2026 | Back-up Windows-logs; eerste controledag (routine 4b) met twee bevindingen; zelfevaluatie voorbereid; Automattic DPA aangevraagd en ontvangen |
 
 ## Nog te doen
 
 Zelfevaluatie: voorlopig gemiddeld 2,87, key measures 2,96 (minimum 2,5). Officiële CCB-Excel invullen zodra cyfun.eu weer bereikbaar is.
 
-Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: smartphone (schermvergrendeling) en printer afwerken, tweede back-upschijf buiten het gebouw, restore-test website, Automattic DPA aanvaarden. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
+Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: smartphone (schermvergrendeling) en printer afwerken, tweede back-upschijf buiten het gebouw, restore-test website. Automattic DPA: aangevraagd en ontvangen op 11-12-2026, niet teruggestuurd (lab); bij een echte klant vult de klant zelf in en stuurt hij ze terug. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
