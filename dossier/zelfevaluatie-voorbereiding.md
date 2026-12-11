@@ -47,14 +47,14 @@ KM = key measure. D = documentatie, U = uitvoering.
 | PR.AT-01.1 opleiding | | 3 | 2 | 2,5 | 10 gouden regels aanvaard; phishingtest 2/6; jaarlijkse oefening nog niet gelopen |
 | PR.DS-01.9 afvoer | | 3 | 2 | 2,5 | inventaris deel 5; nog nooit toegepast |
 | PR.DS-11.1 back-up | KM | 3 | 3 | 3,0 | beleid 04; restore getest 11-11 en 03-12 |
-| PR.PS-04.1 logs bijhouden en monitoren | KM | 3 | 2 | **2,5** | routine 4b vastgelegd; eerste controledag nog niet uitgevoerd |
+| PR.PS-04.1 logs bijhouden en monitoren | KM | 3 | 3 | 3,0 | routine 4b; eerste controledag 10-12-2026 met bevindingen (4d) |
 | PR.PS-05.1 web- en mailfilters | | 3 | 3 | 3,0 | bewijs Edge en Gmail |
 | PR.IR-01.1 firewall | KM | 3 | 3 | 3,0 | beleid 02; bewijs; poortscan en UPnP-test |
 | PR.IR-01.2 segmentatie | KM | 3 | 3 | 3,0 | gastnetwerk; gasttest |
 | DE.CM-01.1 firewall grens en endpoint | | 3 | 3 | 3,0 | bewijs; tests |
 | DE.CM-01.2 antimalware | KM | 3 | 3 | 3,0 | Defender; EICAR-test; Play Protect smartphone |
 | DE.CM-03.1 gebruikersgedrag | | 3 | 3 | 3,0 | Defender, SmartScreen, AiProtection; EDR bewust niet |
-| DE.AE-03.1 logging bewaard en nagekeken | KM | 3 | 2 | **2,5** | bewaartermijn vastgelegd; routerlog opgeslagen; Windows-logs niet geback-upt (4c); routine niet gelopen |
+| DE.AE-03.1 logging bewaard en nagekeken | KM | 3 | 3 | 3,0 | bewaartermijn; maandelijkse export Security-log en routerlog naar Documents\Logs (4c gesloten); routine gelopen 10-12-2026 |
 | RS.MA-01.1 incidentresponsplan | | 3 | 2 | 2,5 | incidentcontactblad; nooit geoefend |
 | RS.CO-02.1 personeel informeren | | 3 | 2 | 2,5 | idem |
 | RC.RP-01.1 herstel | | 3 | 3 | 3,0 | beleid 04 deel 3; restore getest |
@@ -63,17 +63,15 @@ KM = key measure. D = documentatie, U = uitvoering.
 
 | | Documentatie | Uitvoering | Gemiddeld |
 |---|---|---|---|
-| Alle 34 | 2,97 | 2,71 | **2,84** |
-| 13 key measures | 3,00 | 2,77 | **2,88** |
-| Laagste key measure | | | 2,5 (PR.PS-04.1, DE.AE-03.1) |
+| Alle 34 | 2,97 | 2,76 | **2,87** |
+| 13 key measures | 3,00 | 2,92 | **2,96** |
+| Laagste key measure | | | 2,5 (PR.AA-05.1, herziening pas mei 2027) |
 
-Boven het minimum van 2,5, maar twee key measures staan er precies op. Eén lagere score bij verificatie (bv. uitvoering 1 omdat de routine nog nooit gelopen heeft) zet ze eronder.
+Boven het minimum van 2,5. Eén key measure op exact 2,5 (PR.AA-05.1: de eerste halfjaarlijkse herziening is pas in mei 2027).
 
 ## Vóór het invullen van de officiële tool
 
-1. **Eerste controledag uitvoeren en documenteren** (datum, wat nagekeken, wat gevonden): zet PR.PS-04.1 en DE.AE-03.1 op uitvoering 3.
-2. **Back-up van de Windows-logs** regelen (bv. maandelijks `wevtutil epl Security` naar Documenten\Logs, mee met File History): sluit open punt 4c.
+1. ~~Eerste controledag~~ gedaan 10-12-2026.
+2. ~~Back-up Windows-logs~~ gedaan 09-12-2026.
 3. **Automattic DPA** aanvaarden op WordPress.com.
-4. Eerste halfjaarlijkse herziening van toegangsrechten en inventaris kan pas in mei 2027; tot dan blijft PR.AA-05.1 op 2,5.
-
-Daarna verwacht: gemiddeld ≈ 2,9, geen key measure onder 3.
+4. Eerste halfjaarlijkse herziening van toegangsrechten en inventaris: mei 2027; tot dan blijft PR.AA-05.1 op 2,5.

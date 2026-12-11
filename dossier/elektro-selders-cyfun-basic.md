@@ -7,7 +7,7 @@
 | Kader | CyFun Basic, Centrum voor Cybersecurity België, CyFun 2025, versie 2025-10-01 |
 | Vorig niveau | CyFun Small, afgerond 11 november 2026 (`elektro-selders-cyfun-small.md`) |
 | Datum opmaak | 21 november 2026 |
-| Laatste bijwerking | 3 december 2026 (avond) |
+| Laatste bijwerking | 11 december 2026 |
 | Status | In uitvoering. Stap 1 firewall aangetoond; stap 2 logs ingericht (back-up van de logs open, 4c); stap 3 toegangsrechten vastgelegd; stap 4 inventaris vastgelegd, WordPress.com-account beveiligd; stap 5 beleid goedgekeurd 03-12-2026; verificatie gestart (`verificatie.md`). |
 
 Bron: `CyFun2025_Booklet-BASIC.pdf` (CCB). Basic telt 34 eisen in 6 functies; 13 daarvan zijn key measures (Annex A). Het CCB schrijft dat de key measures op dit niveau verplicht aangepakt moeten worden.
@@ -67,6 +67,8 @@ Alle beleidsdocumenten zijn gebaseerd op de CCB-sjablonen voor CyFun Basic (cyfu
 | ID.AM-08.2 | Smartphone (Samsung Galaxy A56) bijgewerkt: Android 15, beveiligingspatch van 05-10-2026 naar 05-11-2026 | 05-12-2026 | `bewijs/2026-12-05_smartphone-android-patchniveau.png` |
 | ID.RA-05.1 (dreiging 7) | Smartphone met de authenticator-app: schermvergrendeling met pincode en vingerafdruk | 05-12-2026 | `bewijs/2026-12-05_smartphone-schermvergrendeling.png` |
 | ID.AM-01.1 | Smartphone verbonden met het kantoornetwerk ElektroSelders, niet met het gastnetwerk | 05-12-2026 | `bewijs/2026-12-05_smartphone-wifi-kantoornetwerk.png` (lijst van andere netwerken afgesneden) |
+| DE.AE-03.1 | Back-up van de Windows-logs geregeld: Security-log geëxporteerd met `wevtutil epl Security` naar Documents\Logs (22,6 MB), meegenomen door File History. Maandelijks op de controledag. Open punt 4c gesloten | 09-12-2026 | `bewijs/2026-12-09_ctrl_security-log-export.png` |
+| PR.PS-04.1, DE.AE-03.1, ID.AM-08.2, PR.DS-11.1 | **Eerste controledag (routine 4b) uitgevoerd**, zie 4d | 10-12-2026 | `bewijs/2026-12-10_ctrl_*.png`, `2026-12-11_ctrl_documents-logs.png` |
 
 ## 3. Toets aan het Basic-document (CCB, CyFun 2025, versie 2025-10-01)
 
@@ -84,11 +86,11 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | PR.AA-05.3 | Least privilege | Aangetoond | `toegangsrechten.md`, deel 3; Standard user zonder leesrecht op Security-log aangetoond 21-11-2026 |
 | PR.AA-05.4 | Niemand admin voor dagelijks werk | Aangetoond | Small punt 6: `labadmin` / `David` |
 | PR.DS-11.1 | Back-up op een ander systeem | Aangetoond | Small punt 5: File History naar externe schijf, restore getest |
-| PR.PS-04.1 | Logs bijgehouden, gedocumenteerd, gemonitord | Gedeeltelijk | Logs aanwezig en nagekeken (dit dossier); maandelijkse controle vastgelegd (4b). Nog geen eerste uitvoering van die routine |
+| PR.PS-04.1 | Logs bijgehouden, gedocumenteerd, gemonitord | Aangetoond | Routine 4b, eerste uitvoering 10-12-2026 (4d) |
 | PR.IR-01.1 | Firewall op alle netwerken, geconfigureerd en onderhouden | Aangetoond | Dit dossier, 21-11-2026 |
 | PR.IR-01.2 | Segmentatie | Gedeeltelijk | Gastnetwerk gescheiden en getest (Small punt 4). Verder niets |
 | DE.CM-01.2 | Antimalware geïnstalleerd en bijgewerkt | Gedeeltelijk | Defender op de pc (Small punt 3). Smartphone (Samsung A56): Google Play Protect nog na te kijken |
-| DE.AE-03.1 | Logging van beveiligingstools aan, geback-upt, bewaard, nagekeken | Gedeeltelijk | Logging aan (router, Windows); bewaartermijn Security-log vastgelegd (archiveren, 100 MB); controleroutine 4b. Back-up van de Windows-logs nog open (4c) |
+| DE.AE-03.1 | Logging van beveiligingstools aan, geback-upt, bewaard, nagekeken | Aangetoond | Logging aan; bewaartermijn vastgelegd; maandelijkse export naar Documents\Logs (File History); routine 4b uitgevoerd 10-12-2026 |
 
 ### Overige eisen (21)
 
@@ -120,8 +122,8 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 
 | | Alle 34 | Key measures (13) |
 |---|---|---|
-| Aangetoond | 27 | 9 |
-| Gedeeltelijk | 7 | 4 |
+| Aangetoond | 29 | 11 |
+| Gedeeltelijk | 5 | 2 |
 | Afwezig | 0 | 0 |
 
 ## 4. Afspraken en open punten
@@ -130,7 +132,15 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 - Het lab-verschil uit het Small-dossier (kantoor-pc via NAT van VirtualBox, niet achter de ASUS) is op 21-11-2026 weggewerkt: de pc hangt nu achter de ASUS, zoals bij een klant.
 - **4a. Logcontrole 21-11-2026, bevindingen:** event 2042 "Windows Firewall With Advanced Security, Config Read Failed, Config 18, Access is denied", tweemaal bij elke start. Bekend Microsoft-probleem in Windows 11 24H2 sinds de preview-update van juni 2025; de firewall werkt (drie profielen aan). Genegeerd. Bron: Microsoft Q&A, november 2026. Service Control Manager 7023 "Downloaded Maps Manager": kaartendienst, niet in gebruik, genegeerd. DistributedCOM 10016, DeviceSetupManager 137, TPM-WMI 1040, User Device Registration 360: standaardruis bij opstarten. Geen Critical bij de herstart van 21-11-2026.
 - **4b. Logcontrole, routine:** op de maandelijkse controledag (Small 5d), als beheerder: Event Viewer > Custom Views > Administrative Events, Errors en Criticals sinds de vorige controle duiden; Windows Logs > Security, mislukte aanmeldingen (4625) nakijken. Router: Systeemlogboek nakijken op onbekende aanmeldingen (`HTTPD: [LOGIN]`) en met Opslaan als bestand bewaren in Documenten\Logs (bestandsnaam = datum). Jaarlijks: archieven van het Security-log ouder dan twee jaar verwijderen. Uitgevoerd op 21/22-11-2026 door de dienstverlener.
-- **4c. Back-up van de logs, open:** File History neemt `C:\Windows\System32\winevt\Logs` niet mee. Het opgeslagen routerlog in Documenten wel. Oplossing voor de Windows-logs nog te bepalen.
+- **4c. Back-up van de logs, gesloten 09-12-2026:** File History neemt `winevt\Logs` niet mee; daarom op elke controledag, als beheerder: `wevtutil epl Security C:\Users\David\Documents\Logs\Security-<datum>.evtx`. Het routerlog wordt op dezelfde dag opgeslagen als `asus-syslog-<datum>.txt` in dezelfde map (vanuit een browser in de kantoor-pc, anders landt het op het verkeerde toestel). File History neemt beide mee.
+- **4d. Controledag 10-12-2026 (eerste uitvoering van 4b), door de dienstverlener als `labadmin`:**
+  1. Windows Update: up to date, laatste controle 10-12 11:44.
+  2. Defender: quick scan 10-12 11:41, 30.858 bestanden, 0 bedreigingen; definities 10-12 11:44.
+  3. Administrative Events sinds 21-11 (331): alleen gekende ruis (2042 bij elke start, 10016, 7023 Maps, 1040 TPM, 360 Entra). **Bevinding:** Explorer.EXE crasht bij openen (event 1000, 0xc0000409, driemaal om 14:09); na herstart van de pc verholpen. Opvolgen bij de volgende controledag.
+  4. Security-log, mislukte aanmeldingen (4625): 12 sinds 11-11, alle op werkmomenten van de zaakvoerder/dienstverlener (eigen typfouten); geen patroon van buitenaf.
+  5. Routerlog: 14 dagen actief; één aanmelding op de beheerpagina (laptop dienstverlener, 192.168.50.241). **Bevinding:** 85.217.140.x klopt sinds 03-12 onafgebroken aan op wisselende poorten, elke paar seconden; alles DROP. Vast scanadres, geen actie. Log opgeslagen in Documents\Logs.
+  6. File History: aan, laatste kopie 10-12 14:05, 747 GB vrij.
+  Volgende controledag: januari 2027.
 - Verschil lab/klant: een echte ping of scan van buiten komt niet in het routerlog, want het publieke adres hoort bij de thuisrouter ervóór. Bij een klant is dat anders.
 - Herziening toegangsrechten: halfjaarlijks, op dezelfde dag als het incidentcontactblad en de restore-test (Small 5a, 5b).
 - Verschil lab/klant: de printer Brother DCP-J1460DW hangt op het thuisnetwerk van de dienstverlener, niet op het kantoornetwerk ElektroSelders. Bij een klant hangt hij op het kantoornetwerk en krijgt hij dezelfde behandeling als de router: standaardwachtwoord van de beheerpagina wijzigen, firmware bijwerken.
