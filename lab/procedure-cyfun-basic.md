@@ -89,6 +89,16 @@ Elke online dienst die je tegenkomt, krijgt meteen een nulmeting van het account
 ### WordPress.com
 Mijn WordPress.com-account > Beveiliging: wachtwoord instellen, tweestapsverificatie met authenticator-app (back-upcodes offline), herstel-e-mail. Schermafbeelding vóór en ná.
 
+### WordPress.com: back-up van de website
+Eerst nakijken wat het plan van de klant bevat: cloud.jetpack.com/backup/<domein>. Staat daar "Upgraden naar het Business abonnement", dan is er geen terugzetbare back-up (Jetpack VaultPress Backup zit pas in Business). Niet aannemen dat een betaald plan een back-up heeft.
+
+Zonder Business, op de controledag:
+1. wp-admin > **Tools** > **Exporteren** > **Gehele inhoud** > **Exportbestand downloaden**. Levert één XML-bestand met pagina's, berichten, menu's, stijlen en sjablonen.
+2. Het bestand op de kantoor-pc in Documents zetten (hier: `Documents\Website-bacckup`), zodat File History het meeneemt. Downloaden in een browser op de kantoor-pc zelf, of overzetten; een export die op de laptop van de dienstverlener blijft staan is geen back-up van de klant.
+3. Thema en originele afbeeldingen horen in GitHub (of een andere plek buiten WordPress.com).
+
+Wat de export niet bevat: de mediabestanden zelf (alleen naam en adres), en gebruikers of klantgegevens van een klantenzone. Het exportbestand openen en nakijken leert ook wat er aan ongebruikte media op de site staat.
+
 ### WordPress.com: verwerkersovereenkomst (DPA)
 De DPA (Data Processing Addendum) is het contract waarin Automattic vastlegt hoe het de persoonsgegevens van de sitebezoekers verwerkt; de AVG vraagt zo'n overeenkomst met elke verwerker. Het is geen vinkje maar een aanvraag met een document dat terug moet.
 
@@ -201,6 +211,7 @@ De vraag aan de klant is niet "wil je een VPN" maar "wat staat er op kantoor dat
 - Een WordPress.com-account kan bestaan zonder wachtwoord (magic link via e-mail). Dan is de hele site zo veilig als de mailbox. Altijd wachtwoord én MFA zetten.
 - Na het wijzigen van wachtwoord of MFA weigert WordPress.com gevoelige wijzigingen met "A fresh access token must be used to access this endpoint". Uitloggen, opnieuw inloggen, dan de herstel-e-mail invullen.
 - Een gebruiker met rol Klant op de site (geen WordPress.com-account) krijgt geen MFA. Noteren als beperking.
+- WordPress.com Premium heeft geen Jetpack-back-up, en "Tools > Mediabestanden exporteren" is op dat plan alleen een doorverwijzing naar Jetpack VaultPress Backup (Business). In het dossier stond eerst dat Premium een back-up bevatte; dat was niet nagekeken. Altijd op het scherm controleren.
 - De Engelse helppagina's van WordPress.com geven voor de DPA een ander menupad (**Privacy** rechtstreeks in het zijmenu). In het huidige dashboard zit Privacy onder Voorkeuren. Eerst op het scherm van de klant kijken, dan pas het pad noteren.
 - De gebruikersnaam op WordPress.com staat rechtsboven in het dashboard ("Hallo …") en in het profielmenu (@…). Niet uit het hoofd noteren.
 

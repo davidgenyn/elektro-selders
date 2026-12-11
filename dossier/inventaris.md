@@ -38,7 +38,7 @@ Geen andere software op de kantoor-pc. Elke installatie gebeurt via `labadmin` e
 | Boekhouding, facturen, offertes | kantoor-pc, map Documenten | ja (klanten, leveranciers) | hoog: wettelijke bewaarplicht, nodig om te factureren | aanmelding pc, File History naar offline schijf |
 | Klantgegevens (naam, adres, telefoon, installatie) | kantoor-pc, Documenten; klantenzone op de website | ja | hoog | idem; WordPress.com-account met MFA |
 | Zakelijke e-mail | Gmail | ja | hoog: communicatie met klanten en leveranciers | wachtwoord + MFA; geen lokale back-up (open) |
-| Website-inhoud, afspraken | WordPress.com, Cal.com | beperkt (contactformulier, afspraken) | middel: vindbaarheid, imago | WordPress.com-back-up (Jetpack); thema in GitHub |
+| Website-inhoud, afspraken | WordPress.com, Cal.com | beperkt (contactformulier, afspraken) | middel: vindbaarheid, imago | handmatige export (XML) naar de kantoor-pc, mee met File History; thema en originele afbeeldingen in GitHub. Geen Jetpack-back-up op het plan Premium |
 | Routerconfiguratie en -logs | router; opgeslagen logs in Documenten\Logs | nee (wel IP/MAC) | middel | routerbeheerder; opslaan op controledag |
 | Windows-logs | kantoor-pc, winevt\Logs | beperkt | middel: bewijs bij incident | alleen `labadmin`; back-up open (4c) |
 | Wachtwoorden, back-upcodes, wifi-sleutels | offline, bij de klant (zie incidentcontactblad) | nee | hoog | fysiek |

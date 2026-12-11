@@ -20,7 +20,7 @@ Gebaseerd op het CCB-sjabloon "Back-up en herstelbeleid". GFS-rotatie uit het sj
 | Documenten, Bureaublad, Afbeeldingen op de kantoor-pc | File History | externe schijf WD Elements (offline, afgesloten kast) | elk uur als de schijf aangesloten is; schijf aansluiten op de wekelijkse back-updag | versies tot de schijf vol is |
 | Opgeslagen routerlogs | in Documenten\Logs | mee met File History | maandelijks | 2 jaar |
 | Mailbox | Google bewaart; geen lokale kopie | — | — | **open**: export (Google Takeout) halfjaarlijks overwegen |
-| Website | WordPress.com (Jetpack-back-up in het plan Premium); thema in GitHub | WordPress.com; GitHub | automatisch | **open**: restore-test nog niet gedaan |
+| Website | Geen automatische back-up: Jetpack VaultPress Backup zit pas in het plan Business, de site staat op Premium (nagekeken 11-12-2026). Daarom handmatig: Tools > Exporteren > Gehele inhoud (XML: pagina's, stijlen, navigatie). Thema en originele afbeeldingen in GitHub | kantoor-pc, `Documents\Website-bacckup` (mee met File History); GitHub | maandelijks op de controledag, en na elke grote wijziging aan de site | laatste 3 exports. **Niet gedekt**: klantgegevens van "Mijn Elektro" en de mediabibliotheek als geheel (het XML-bestand bevat alleen verwijzingen). **Open**: restore-test (import op een testsite) nog niet gedaan |
 | Routerconfiguratie | handmatig: Beheer > Instellingen opslaan | Documenten\Router | na elke wijziging | laatste 3 |
 
 3-2-1: drie kopieën (pc, schijf 1, schijf 2), twee media, één buiten het gebouw. **Schijf 2 buiten het gebouw is nog niet aanwezig**; aankoop en wisselritme (tweewekelijks) af te spreken met de zaakvoerder (Small 5a).
@@ -38,7 +38,7 @@ Gebaseerd op het CCB-sjabloon "Back-up en herstelbeleid". GFS-rotatie uit het sj
 | Defect of gestolen pc | zaakvoerder | aangifte bij diefstal; wachtwoorden wisselen | nieuwe pc, zelfde procedure |
 | Brand, water, inbraak | zaakvoerder | verzekeraar en politie | schijf 2 van buiten het gebouw; nieuwe pc en router |
 | Mailbox gekaapt | zaakvoerder | bank bellen als er geld in het spel is | Google-herstel met back-upcodes; MFA opnieuw instellen |
-| Website gekaapt of offline | zaakvoerder, met dienstverlener | WordPress.com-wachtwoord wisselen | WordPress.com-back-up terugzetten; thema uit GitHub |
+| Website gekaapt of offline | zaakvoerder, met dienstverlener | WordPress.com-wachtwoord wisselen | inhoud opnieuw importeren uit het laatste exportbestand (Tools > Importeren); thema en afbeeldingen uit GitHub |
 
 ## 4. Bewaking en test
 
