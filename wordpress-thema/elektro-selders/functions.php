@@ -7,7 +7,7 @@
  * - SEO-basis en schema.org (inc/seo.php)
  */
 
-define( 'ES_THEME_VERSION', '2.6' );
+define( 'ES_THEME_VERSION', '2.7' );
 
 
 function es_setup() {
@@ -624,6 +624,10 @@ add_filter( 'document_title_parts', function ( $parts ) {
 	if ( is_front_page() ) { $parts['title'] = es_info( 'slogan' ); }
 	return $parts;
 } );
+
+/** v2.7: geen bijlagepagina's. WordPress maakt voor elke geüploade foto/video een eigen openbare pagina
+ *  (bv. /1-home/, /elektrologo/) die Google mee-indexeert. Uit: zo'n adres gaat nu naar het bestand zelf. */
+add_filter( 'wp_attachment_pages_enabled', '__return_false' );
 
 
 /* ====================== inc/mijn-elektro.php ====================== */

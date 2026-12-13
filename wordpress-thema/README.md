@@ -1,4 +1,4 @@
-# WordPress-thema "Elektro Selders" v2.6 (Weblotus)
+# WordPress-thema "Elektro Selders" v2.7 (Weblotus)
 
 Klassiek WordPress-thema voor klantsites die de klant zelf bewerkt. Staat sinds 25 nov 2026 op de
 WordPress.com-site van Elektro Selders (`famous-pirate-blizzard.wpcomstaging.com`, plan Premium), waaraan
@@ -22,10 +22,15 @@ wordt niet meer gebruikt; die code blijft als archief in de hoofdmap van deze re
 - **SEO**: paginatitel, meta description (uit de samenvatting, anders de eerste 28 woorden), canonical,
   Open Graph (als Yoast niet actief is) en schema.org `Electrician` uit de Bedrijfsgegevens (altijd).
   Sitemap maakt WordPress zelf (`/wp-sitemap.xml`). Yoast SEO is voor deze site niet nodig.
+- **Geen bijlagepagina's** (v2.7): WordPress maakt standaard voor elke geüploade foto/video een eigen openbare
+  pagina (`/1-home/`, `/elektrologo/`, …) die Google mee-indexeert; op 13 dec 2026 stonden er zo zes lege
+  pagina's in Google. Het thema zet dat uit (`wp_attachment_pages_enabled` → false); zo'n adres gaat nu naar
+  het bestand zelf. Les: testbestanden (video's, probeersels) meteen uit de mediabibliotheek halen, want elk
+  bestand is openbaar.
 
 ## Bestanden
 ```
-style.css       huisstijl (v2.6)
+style.css       huisstijl (v2.7)
 functions.php   alles in één bestand: setup, Bedrijfsgegevens, rol Klant, sjablonen + FAQ, SEO + FAQPage
 header.php, footer.php, page.php, index.php, single.php, 404.php, logo.png
 docs/domein-en-lancering.md   domein koppelen, DNS bij Vimexx, lanceren, Netlify stopzetten (met screenshots)
