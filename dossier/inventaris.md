@@ -23,7 +23,7 @@ Niet aanwezig: server, NAS, vaste telefoon, kassasysteem, camera's.
 | Microsoft Defender | meegeleverd | antimalware, firewall | — | automatisch | 21-11-2026 |
 | File History | meegeleverd | back-up | — | met Windows | 11-11-2026 |
 | Gmail (Google) | gratis | zakelijke e-mail, lotusflow.contact@gmail.com | zaakvoerder, MFA | Google | 11-11-2026 |
-| WordPress.com | plan Premium, WordPress 7.1.5, thema "Elektro Selders" v2.7 | website lotusflow.net, klantenzone "Mijn Elektro" | eigenaar `lotusflowcontact` (MFA); rol Klant voor inhoud | WordPress.com (kern, Jetpack); thema door de dienstverlener via GitHub | 02-12-2026 |
+| WordPress.com | plan Premium, WordPress 7.1.5, thema "Elektro Selders" v2.8 | website lotusflow.net, klantenzone "Mijn Elektro" | eigenaar `lotusflowcontact` (MFA); rol Klant voor inhoud | WordPress.com (kern, Jetpack); thema door de dienstverlener via GitHub | 02-12-2026 |
 | Vimexx | — | domein en DNS lotusflow.net | bestaand account | — | 26-11-2026 |
 | Cal.com | gratis | online afspraken op /afspraak/ | gekoppeld aan de mailbox (Google) | Cal.com | 25-11-2026 |
 | GitHub `davidgenyn/elektro-selders` | publiek | broncode van het thema, dossier | dienstverlener | — | 02-12-2026 |

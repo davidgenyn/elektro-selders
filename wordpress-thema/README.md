@@ -29,8 +29,8 @@ wordt niet meer gebruikt; die code blijft als archief in de hoofdmap van deze re
   bestand is openbaar.
 - **Beveiligingsheaders** (v2.8): het thema stuurt X-Frame-Options (SAMEORIGIN), X-Content-Type-Options (nosniff),
   Referrer-Policy en Permissions-Policy mee (`send_headers`). Aanleiding: securityheaders.com gaf op 13 dec 2026 een D.
-  Content-Security-Policy bewust niet (breekt Analytics en Cal.com als ze te streng staat). Na het plaatsen opnieuw
-  scannen, en nakijken of de voorvertoning in het WordPress.com-dashboard nog werkt; zo niet, de regel X-Frame-Options weghalen.
+  Content-Security-Policy bewust niet (breekt Analytics en Cal.com als ze te streng staat). Op de site geplaatst op 13 dec 2026;
+  herscan: A. Ziet iemand in het WordPress.com-dashboard een leeg vak waar de site getoond werd, dan de regel X-Frame-Options weghalen.
 
 ## Bestanden
 ```

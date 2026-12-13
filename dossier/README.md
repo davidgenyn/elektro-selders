@@ -57,7 +57,7 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 4 die niet
 | Restore uit back-up | Bestand terug binnen één minuut |
 | Phishingmail | Komt in Inbox (niet Spam); 2 van 6 kenmerken herkend → jaarlijkse oefening |
 | Website gebruikersnamen | Aanmeldnaam zichtbaar via REST-API; weergavenaam aangepast, rest aanvaard (MFA) |
-| Website beveiligingsheaders | Score D: alleen https afgedwongen; vier headers toegevoegd in thema v2.8, opnieuw te scannen |
+| Website beveiligingsheaders | Van D naar A: vier headers toegevoegd in thema v2.8; alleen Content-Security-Policy ontbreekt |
 
 ## Wat bij een echte klant anders is
 
