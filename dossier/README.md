@@ -12,7 +12,7 @@
 | Niveau Small | Afgerond 11-11-2026. 7 punten, alle conform |
 | Niveau Basic | CyFun 2025, versie 2025-10-01: 34 eisen, 13 key measures. Stand 11-12-2026: **30 aangetoond, 4 gedeeltelijk, 0 afwezig**. 12 van 13 key measures volledig |
 | Beleid | 6 documenten, gebaseerd op de CCB-sjablonen, goedgekeurd door de zaakvoerder op 03-12-2026 |
-| Verificatie | 9 tests uitgevoerd (van buitenaf, van binnenuit, herstel, mens, website). 6 geslaagd, 3 met bevinding |
+| Verificatie | 10 tests uitgevoerd (van buitenaf, van binnenuit, herstel, mens, website). 6 geslaagd, 4 met bevinding |
 | Bewijs | 48 schermafbeeldingen in `bewijs/`, bestandsnaam = datum + onderwerp; wachtwoorden, sleutels, adressen en publieke IP's afgedekt |
 | Periode | 10-11-2026 tot 11-12-2026, elf werksessies |
 
@@ -24,7 +24,7 @@ Wat er beveiligd is: één router (ASUS RT-AX55), één kantoor-pc (Windows 11),
 |---|---|---|
 | `elektro-selders-cyfun-basic.md` | Het hoofddossier Basic: scope, uitgevoerde maatregelen met bewijs, toets per eis, open punten, klantgegevens op de website | verificateur, klant |
 | `elektro-selders-cyfun-small.md` | Het afgeronde Small-dossier (nulmeting, maatregelen, afspraken) | verificateur |
-| `verificatie.md` | De 9 tests met resultaat en gevolg | verificateur, klant |
+| `verificatie.md` | De 10 tests met resultaat en gevolg | verificateur, klant |
 | `zelfevaluatie-voorbereiding.md` | Maturiteitsscores (documentatie/uitvoering, 1–5) per eis, met het resultaat van de officiële CCB-tool | dienstverlener |
 | `CyFun2025_Self-Assessment_BASIC_Elektro-Selders_2026-12-11_TEST.xlsx` | De officiële CCB-zelfevaluatietool (CyFun 2025 Basic), ingevuld op 11-12-2026; gemarkeerd als testlabo | dienstverlener |
 | `inventaris.md` | Hardware, software en diensten, gegevens, prioriteit, afvoer | klant (bijhouden) |
@@ -56,7 +56,8 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 4 die niet
 | Antimalware (EICAR) | Defender detecteert en quarantineert |
 | Restore uit back-up | Bestand terug binnen één minuut |
 | Phishingmail | Komt in Inbox (niet Spam); 2 van 6 kenmerken herkend → jaarlijkse oefening |
-| Website gebruikersnamen | Aanmeldnaam zichtbaar via REST-API; weergavenaam aangepast, rest aanvaard (MFA) |
+| Website gebruikersnamen | Aanmeldnaam was zichtbaar via REST-API; sinds thema v2.9 (13-12) afgesloten voor bezoekers |
+| Website aanmeldpagina | Open op het eigen domein; WordPress.com-aanmelding met MFA, of gebruikersnaam en wachtwoord met rekensom (geen MFA) |
 | Website beveiligingsheaders | Van D naar A: vier headers toegevoegd in thema v2.8; alleen Content-Security-Policy ontbreekt |
 
 ## Wat bij een echte klant anders is
