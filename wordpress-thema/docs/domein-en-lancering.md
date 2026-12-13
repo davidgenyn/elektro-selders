@@ -167,9 +167,8 @@ automatische verlenging daarna **uitgezet**. Na 26 december valt de site terug o
 weg, eigen thema en plugins verwijderd, 13 GB opslag weg. Alles staat op GitHub; herbouwen = thema opnieuw via de
 thema-editor + pagina's uit de patronen (zie README). Wie de demo langer wil, moet vóór 26 december verlengen.
 
-**Agenda:** ~~3 december 2026~~ **10 december 2026** — in WordPress.com → Instellingen → Zichtbaarheid site de twee
-vinkjes ("Zoekmachines ontmoedigen", "Voorkom delen door derden") **terug aan** (demo uit Google en AI-crawlers).
-Op 3 dec met een week uitgesteld, zie hieronder.
+**Agenda:** ~~3 december~~ ~~10 december~~ **gedaan op 13 december 2026** — de twee vinkjes terug aan (demo uit
+Google en AI-crawlers), zie "Omkering" hieronder. Volgende datum: **26 december 2026**, Premium verloopt.
 
 ## SEO: bewijs dat het werkt (controle 3 dec 2026, 7 dagen na lancering)
 
@@ -204,6 +203,36 @@ Google haalt de rest in zijn eigen tempo op. SEO (titels, beschrijvingen, sitema
 **Versnellen (gedaan 3 dec):** Search Console → veld "Inspect any URL" → adres plakken → **Request indexing**,
 voor de vier ontbrekende pagina's. Google haalt ze dan meestal binnen enkele dagen op. Daarom de omkering
 (vinkjes aan) een week uitgesteld naar 10 dec: dan controle herhalen (`site:lotusflow.net` → verwacht 9).
+
+## Omkering: site weer uit de zoekmachines (gedaan 13 dec 2026)
+
+Wat eerst is nagekeken: WordPress.com stuurt in "Klassieke stijl" elke instellingenlink naar wp-admin, dus
+`wordpress.com/settings/general/…` komt uit op `wp-admin/options-general.php`. De juiste plek is dan
+**wp-admin → Instellingen → Lezen → Zichtbaarheid site**: daar staan onder "Openbaar" de twee vinkjes.
+
+Gedaan: beide vinkjes aan ("Zoekmachines ontmoedigen om deze site te indexeren" en "Delen met derden
+voorkomen"), site blijft Openbaar → **Wijzigingen opslaan**.
+
+![Instellingen → Lezen, beide vinkjes aan](domein/17_vinkjes_aan_13dec.png)
+
+Controle, en wat erbij hoort:
+- `https://lotusflow.net/robots.txt`: het tweede vinkje zet AI-bots (GPTBot, ClaudeBot, Google-Extended,
+  PerplexityBot, …) op `Disallow: /`. Voor `User-agent: *` blijft alleen `/wp-admin/` geblokkeerd — het eerste
+  vinkje werkt op WordPress.com **niet** via robots.txt.
+- `view-source:https://lotusflow.net/` → regel 7: `<meta name='robots' content='noindex, nofollow' />`. Dát is
+  het eerste vinkje; Google haalt de pagina's bij de volgende crawl uit de index.
+
+![robots.txt: AI-bots geblokkeerd](domein/18_robots_ai_bots.png)
+![noindex-tag in de broncode](domein/19_noindex_tag.png)
+
+Stand in Google op 13 dec (vlak vóór de omkering): Home, Diensten, Contact zichtbaar, plus de
+bijlagepagina `/elektrologo/` (logo); volledige telling niet gemaakt. De vier indexeringsverzoeken van 3 dec
+zijn dus niet meer gecontroleerd — bij een echte klant wél doen vóór je iets omkeert.
+
+![Google op 13 dec 2026](domein/20_google_13dec.png)
+
+Terugdraaien (site weer vindbaar maken): zelfde plek, beide vinkjes uit, opslaan; daarna sitemap opnieuw
+indienen in Search Console en Bing.
 
 **Bij een echte klant:** dezelfde twee controles 1–2 weken na lancering, screenshot bewaren. Zeg erbij dat
 Google weken kan nemen voor alle pagina's en dat "gevonden worden op de bedrijfsnaam" eerder komt dan
