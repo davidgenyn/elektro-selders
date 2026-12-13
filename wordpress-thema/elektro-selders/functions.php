@@ -7,7 +7,7 @@
  * - SEO-basis en schema.org (inc/seo.php)
  */
 
-define( 'ES_THEME_VERSION', '2.7' );
+define( 'ES_THEME_VERSION', '2.8' );
 
 
 function es_setup() {
@@ -628,6 +628,22 @@ add_filter( 'document_title_parts', function ( $parts ) {
 /** v2.7: geen bijlagepagina's. WordPress maakt voor elke geüploade foto/video een eigen openbare pagina
  *  (bv. /1-home/, /elektrologo/) die Google mee-indexeert. Uit: zo'n adres gaat nu naar het bestand zelf. */
 add_filter( 'pre_option_wp_attachment_pages_enabled', '__return_zero' );
+
+/** v2.8: beveiligingsheaders. securityheaders.com gaf op 13 dec 2026 een D: alleen Strict-Transport-Security
+ *  (van WordPress.com) was aanwezig. Deze vier vertellen de browser van de bezoeker wat hij niet mag doen:
+ *  - X-Frame-Options: de site niet in een kader van een andere site laden (clickjacking).
+ *  - X-Content-Type-Options: niet raden naar het bestandstype (een upload wordt geen script).
+ *  - Referrer-Policy: bij een klik naar een andere site alleen het domein doorgeven, niet het volledige adres.
+ *  - Permissions-Policy: camera, microfoon en locatie uit; de site gebruikt ze niet.
+ *  Content-Security-Policy bewust niet: te streng ingesteld breekt die Analytics en de Cal.com-inbedding.
+ *  Blokkeert X-Frame-Options de voorvertoning in het WordPress.com-dashboard, dan die ene regel weghalen. */
+add_action( 'send_headers', function () {
+	if ( headers_sent() ) { return; }
+	header( 'X-Frame-Options: SAMEORIGIN' );
+	header( 'X-Content-Type-Options: nosniff' );
+	header( 'Referrer-Policy: strict-origin-when-cross-origin' );
+	header( 'Permissions-Policy: camera=(), microphone=(), geolocation=()' );
+} );
 
 
 /* ====================== inc/mijn-elektro.php ====================== */

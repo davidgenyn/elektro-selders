@@ -1,4 +1,4 @@
-# WordPress-thema "Elektro Selders" v2.7 (Weblotus)
+# WordPress-thema "Elektro Selders" v2.8 (Weblotus)
 
 Klassiek WordPress-thema voor klantsites die de klant zelf bewerkt. Staat sinds 25 nov 2026 op de
 WordPress.com-site van Elektro Selders (`famous-pirate-blizzard.wpcomstaging.com`, plan Premium), waaraan
@@ -27,10 +27,14 @@ wordt niet meer gebruikt; die code blijft als archief in de hoofdmap van deze re
   pagina's in Google. Het thema zet dat uit (optie `wp_attachment_pages_enabled` via `pre_option_…` op 0); zo'n adres gaat nu naar
   het bestand zelf. Les: testbestanden (video's, probeersels) meteen uit de mediabibliotheek halen, want elk
   bestand is openbaar.
+- **Beveiligingsheaders** (v2.8): het thema stuurt X-Frame-Options (SAMEORIGIN), X-Content-Type-Options (nosniff),
+  Referrer-Policy en Permissions-Policy mee (`send_headers`). Aanleiding: securityheaders.com gaf op 13 dec 2026 een D.
+  Content-Security-Policy bewust niet (breekt Analytics en Cal.com als ze te streng staat). Na het plaatsen opnieuw
+  scannen, en nakijken of de voorvertoning in het WordPress.com-dashboard nog werkt; zo niet, de regel X-Frame-Options weghalen.
 
 ## Bestanden
 ```
-style.css       huisstijl (v2.7)
+style.css       huisstijl (v2.8)
 functions.php   alles in één bestand: setup, Bedrijfsgegevens, rol Klant, sjablonen + FAQ, SEO + FAQPage
 header.php, footer.php, page.php, index.php, single.php, 404.php, logo.png
 docs/domein-en-lancering.md   domein koppelen, DNS bij Vimexx, lanceren, Netlify stopzetten (met screenshots)
