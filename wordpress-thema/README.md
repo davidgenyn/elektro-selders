@@ -24,7 +24,7 @@ wordt niet meer gebruikt; die code blijft als archief in de hoofdmap van deze re
   Sitemap maakt WordPress zelf (`/wp-sitemap.xml`). Yoast SEO is voor deze site niet nodig.
 - **Geen bijlagepagina's** (v2.7): WordPress maakt standaard voor elke geüploade foto/video een eigen openbare
   pagina (`/1-home/`, `/elektrologo/`, …) die Google mee-indexeert; op 13 dec 2026 stonden er zo zes lege
-  pagina's in Google. Het thema zet dat uit (`wp_attachment_pages_enabled` → false); zo'n adres gaat nu naar
+  pagina's in Google. Het thema zet dat uit (optie `wp_attachment_pages_enabled` via `pre_option_…` op 0); zo'n adres gaat nu naar
   het bestand zelf. Les: testbestanden (video's, probeersels) meteen uit de mediabibliotheek halen, want elk
   bestand is openbaar.
 

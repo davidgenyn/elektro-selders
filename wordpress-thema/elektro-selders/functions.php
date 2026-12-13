@@ -627,7 +627,7 @@ add_filter( 'document_title_parts', function ( $parts ) {
 
 /** v2.7: geen bijlagepagina's. WordPress maakt voor elke geüploade foto/video een eigen openbare pagina
  *  (bv. /1-home/, /elektrologo/) die Google mee-indexeert. Uit: zo'n adres gaat nu naar het bestand zelf. */
-add_filter( 'wp_attachment_pages_enabled', '__return_false' );
+add_filter( 'pre_option_wp_attachment_pages_enabled', '__return_zero' );
 
 
 /* ====================== inc/mijn-elektro.php ====================== */
