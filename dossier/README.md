@@ -57,7 +57,7 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 4 die niet
 | Restore uit back-up | Bestand terug binnen één minuut |
 | Phishingmail | Komt in Inbox (niet Spam); 2 van 6 kenmerken herkend → jaarlijkse oefening |
 | Website gebruikersnamen | Aanmeldnaam was zichtbaar via REST-API; sinds thema v2.9 (13-12) afgesloten voor bezoekers |
-| Website aanmeldpagina | Open op het eigen domein; WordPress.com-aanmelding met MFA, of gebruikersnaam en wachtwoord met rekensom (geen MFA) |
+| Website aanmeldpagina | Open op het eigen domein, twee aanmeldwegen; de eigenaar krijgt langs beide de code van de authenticator gevraagd. Gewone sitegebruikers (rol Klant, Mijn Elektro) hebben geen MFA |
 | Website beveiligingsheaders | Van D naar A: vier headers toegevoegd in thema v2.8; alleen Content-Security-Policy ontbreekt |
 
 ## Wat bij een echte klant anders is
