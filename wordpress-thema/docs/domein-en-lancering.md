@@ -229,7 +229,8 @@ Stand in Google op 13 dec (vlak vóór de omkering): Home, Diensten, Contact, Ov
 dienstpagina's (installatie, storingen, energie) — de indexeringsverzoeken van 3 dec hebben dus gewerkt,
 binnen 10 dagen. Daarnaast twee bijlagepagina's (`/elektrologo/`, `/favicon/`) die WordPress voor
 mediabestanden aanmaakt; onschuldig, maar bij een echte klant beter uitschakelen (bijlagepagina's
-doorsturen naar het bestand). Mijn Elektro en Afspraak stonden lager in de lijst; niet apart nagekeken.
+doorsturen naar het bestand). Mijn Elektro staat onderaan pagina 1 van de resultaten; er is een pagina 2 (Afspraak vermoedelijk daar, niet
+nagekeken). Van de 9 echte pagina's zijn er dus minstens 8 bevestigd in Google na 17 dagen.
 
 ![Google op 13 dec 2026 (boven)](domein/20_google_13dec.png)
 ![Google op 13 dec 2026 (dienstpagina's)](domein/21_google_13dec_dienstpaginas.png)
