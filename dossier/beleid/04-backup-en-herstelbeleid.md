@@ -23,7 +23,7 @@ Gebaseerd op het CCB-sjabloon "Back-up en herstelbeleid". GFS-rotatie uit het sj
 | Website | Geen automatische back-up: Jetpack VaultPress Backup zit pas in het plan Business, de site staat op Premium (nagekeken 11-12-2026). Daarom handmatig: Tools > Exporteren > Gehele inhoud (XML: pagina's, stijlen, navigatie). Thema en originele afbeeldingen in GitHub | kantoor-pc, `Documents\Website-bacckup` (mee met File History); GitHub | maandelijks op de controledag, en na elke grote wijziging aan de site | laatste 3 exports. **Niet gedekt**: klantgegevens van "Mijn Elektro" en de mediabibliotheek als geheel (het XML-bestand bevat alleen verwijzingen). **Open**: restore-test (import op een testsite) nog niet gedaan |
 | Routerconfiguratie | handmatig: Beheer > Instellingen opslaan | Documenten\Router | na elke wijziging | laatste 3 |
 
-3-2-1: drie kopieën (pc, schijf 1, schijf 2), twee media, één buiten het gebouw. **Schijf 2 buiten het gebouw is nog niet aanwezig**; aankoop en wisselritme (tweewekelijks) af te spreken met de zaakvoerder (Small 5a).
+3-2-1: drie kopieën (pc, schijf 1, schijf 2), twee media, één buiten het gebouw. **Schijf 2 buiten het gebouw is een aanbeveling aan de klant**; aankoop en wisselritme (tweewekelijks) beslist de zaakvoerder (Small 5a). Zonder schijf 2 liggen pc en back-up in hetzelfde gebouw.
 
 ## 2. Hersteldoelen
 
@@ -36,7 +36,7 @@ Gebaseerd op het CCB-sjabloon "Back-up en herstelbeleid". GFS-rotatie uit het sj
 |---|---|---|---|
 | Ransomware / versleutelde pc | zaakvoerder, met dienstverlener | netwerk af, back-upschijf niet aansluiten (incidentcontactblad) | pc opnieuw installeren, File History terugzetten vanaf de schijf die niet aangesloten was |
 | Defect of gestolen pc | zaakvoerder | aangifte bij diefstal; wachtwoorden wisselen | nieuwe pc, zelfde procedure |
-| Brand, water, inbraak | zaakvoerder | verzekeraar en politie | schijf 2 van buiten het gebouw; nieuwe pc en router |
+| Brand, water, inbraak | zaakvoerder | verzekeraar en politie | schijf 2 van buiten het gebouw; nieuwe pc en router. Pas gedekt als de klant schijf 2 aanschaft; tot dan is bij brand, water of inbraak ook de back-up verloren |
 | Mailbox gekaapt | zaakvoerder | bank bellen als er geld in het spel is | Google-herstel met back-upcodes; MFA opnieuw instellen |
 | Website gekaapt of offline | zaakvoerder, met dienstverlener | WordPress.com-wachtwoord wisselen | inhoud opnieuw importeren uit het laatste exportbestand (Tools > Importeren); thema en afbeeldingen uit GitHub |
 

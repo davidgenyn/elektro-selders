@@ -21,6 +21,6 @@ Lab-beperking: de back-upschijf hangt aan de laptop en bereikt de VM als gedeeld
 
 Lab-beperking: een bridged VM krijgt geen adres op het ASUS-gastnetwerk (AP-isolatie); de gasttest is met de laptop zelf gedaan.
 
-Nog uit te voeren: IPv6-poortscan (DMZ geldt alleen voor IPv4; inkomend IPv6 hangt af van de IPv6-firewall van b-box en ASUS); scans herhalen na fiber; restore-oefening met tijdmeting tegen de RTO; phishingtest op de mailbox; test van de website: HTTPS-headers (securityheaders.com) en aanmeldpagina; is ook de maandelijkse routine: de WordPress.com-activiteitenlog nakijken op onbekende aanmeldingen.
+Nog uit te voeren: IPv6-poortscan (DMZ geldt alleen voor IPv4; inkomend IPv6 hangt af van de IPv6-firewall van b-box en ASUS); scans herhalen na fiber; internet vanaf het gastnetwerk herhalen zonder kabel (test 4); test van de website: HTTPS-headers (securityheaders.com) en aanmeldpagina; is ook de maandelijkse routine: de WordPress.com-activiteitenlog nakijken op onbekende aanmeldingen.
 
 Bewijs: `bewijs/2026-12-03_test_*.png`.

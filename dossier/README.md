@@ -82,4 +82,4 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 4 die niet
 
 Zelfevaluatie in de officiële CCB-tool (11-12-2026): Total Maturity level 2,82; 12 key measures op 3,0 en PR.AA-05.1 op 2,5 (drempel 2,5).
 
-Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: printer afwerken, tweede back-upschijf buiten het gebouw, restore-test website. Automattic DPA: aangevraagd en ontvangen op 11-12-2026, niet teruggestuurd (lab); bij een echte klant vult de klant zelf in en stuurt hij ze terug. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
+Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: printer afwerken, restore-test website. Automattic DPA: aangevraagd en ontvangen op 11-12-2026, niet teruggestuurd (lab); bij een echte klant vult de klant zelf in en stuurt hij ze terug. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
