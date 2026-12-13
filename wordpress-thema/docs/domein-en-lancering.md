@@ -225,11 +225,14 @@ Controle, en wat erbij hoort:
 ![robots.txt: AI-bots geblokkeerd](domein/18_robots_ai_bots.png)
 ![noindex-tag in de broncode](domein/19_noindex_tag.png)
 
-Stand in Google op 13 dec (vlak vóór de omkering): Home, Diensten, Contact zichtbaar, plus de
-bijlagepagina `/elektrologo/` (logo); volledige telling niet gemaakt. De vier indexeringsverzoeken van 3 dec
-zijn dus niet meer gecontroleerd — bij een echte klant wél doen vóór je iets omkeert.
+Stand in Google op 13 dec (vlak vóór de omkering): Home, Diensten, Contact, Over ons én de drie
+dienstpagina's (installatie, storingen, energie) — de indexeringsverzoeken van 3 dec hebben dus gewerkt,
+binnen 10 dagen. Daarnaast twee bijlagepagina's (`/elektrologo/`, `/favicon/`) die WordPress voor
+mediabestanden aanmaakt; onschuldig, maar bij een echte klant beter uitschakelen (bijlagepagina's
+doorsturen naar het bestand). Mijn Elektro en Afspraak stonden lager in de lijst; niet apart nagekeken.
 
-![Google op 13 dec 2026](domein/20_google_13dec.png)
+![Google op 13 dec 2026 (boven)](domein/20_google_13dec.png)
+![Google op 13 dec 2026 (dienstpagina's)](domein/21_google_13dec_dienstpaginas.png)
 
 Terugdraaien (site weer vindbaar maken): zelfde plek, beide vinkjes uit, opslaan; daarna sitemap opnieuw
 indienen in Search Console en Bing.
