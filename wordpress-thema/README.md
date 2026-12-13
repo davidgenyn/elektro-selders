@@ -1,4 +1,4 @@
-# WordPress-thema "Elektro Selders" v2.8 (Weblotus)
+# WordPress-thema "Elektro Selders" v2.9 (Weblotus)
 
 Klassiek WordPress-thema voor klantsites die de klant zelf bewerkt. Staat sinds 25 nov 2026 op de
 WordPress.com-site van Elektro Selders (`famous-pirate-blizzard.wpcomstaging.com`, plan Premium), waaraan
@@ -31,10 +31,14 @@ wordt niet meer gebruikt; die code blijft als archief in de hoofdmap van deze re
   Referrer-Policy en Permissions-Policy mee (`send_headers`). Aanleiding: securityheaders.com gaf op 13 dec 2026 een D.
   Content-Security-Policy bewust niet (breekt Analytics en Cal.com als ze te streng staat). Op de site geplaatst op 13 dec 2026;
   herscan: A. Ziet iemand in het WordPress.com-dashboard een leeg vak waar de site getoond werd, dan de regel X-Frame-Options weghalen.
+- **Gebruikersnamen niet publiek** (v2.9): `/wp-json/wp/v2/users`, `/?author=1`, `/author/<naam>/` en de
+  gebruikers-sitemap toonden aan iedereen de aanmeldnaam van de beheerder. Het thema sluit die vier af voor
+  niet-aangemelde bezoekers (`rest_pre_dispatch`, `template_redirect`, `wp_sitemaps_add_provider`).
+  Eerder genoteerd als "niet af te schermen op het plan Premium"; dat gold voor plugins, niet voor het eigen thema.
 
 ## Bestanden
 ```
-style.css       huisstijl (v2.8)
+style.css       huisstijl (v2.9)
 functions.php   alles in één bestand: setup, Bedrijfsgegevens, rol Klant, sjablonen + FAQ, SEO + FAQPage
 header.php, footer.php, page.php, index.php, single.php, 404.php, logo.png
 docs/domein-en-lancering.md   domein koppelen, DNS bij Vimexx, lanceren, Netlify stopzetten (met screenshots)

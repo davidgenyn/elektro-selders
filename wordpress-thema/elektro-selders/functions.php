@@ -7,7 +7,7 @@
  * - SEO-basis en schema.org (inc/seo.php)
  */
 
-define( 'ES_THEME_VERSION', '2.8' );
+define( 'ES_THEME_VERSION', '2.9' );
 
 
 function es_setup() {
@@ -644,6 +644,23 @@ add_action( 'send_headers', function () {
 	header( 'Referrer-Policy: strict-origin-when-cross-origin' );
 	header( 'Permissions-Policy: camera=(), microphone=(), geolocation=()' );
 } );
+
+/** v2.9: gebruikersnamen niet meer publiek. Tot nu toonde de site aan iedereen de aanmeldnaam van de beheerder:
+ *  via /wp-json/wp/v2/users, via /?author=1 en /author/<naam>/, en via de gebruikers-sitemap. Een aanmeldnaam is
+ *  de helft van een aanmelding. Voor aangemelde gebruikers (editor, dashboard) verandert er niets. */
+add_filter( 'rest_pre_dispatch', function ( $result, $server, $request ) {
+	if ( null !== $result ) { return $result; }
+	if ( 0 === strpos( $request->get_route(), '/wp/v2/users' ) && ! is_user_logged_in() ) {
+		return new WP_Error( 'rest_forbidden', 'Niet beschikbaar.', array( 'status' => 401 ) );
+	}
+	return $result;
+}, 10, 3 );
+add_action( 'template_redirect', function () {
+	if ( is_author() && ! is_user_logged_in() ) { wp_safe_redirect( home_url( '/' ), 301 ); exit; }
+}, 1 );
+add_filter( 'wp_sitemaps_add_provider', function ( $provider, $name ) {
+	return ( 'users' === $name ) ? false : $provider;
+}, 10, 2 );
 
 
 /* ====================== inc/mijn-elektro.php ====================== */
