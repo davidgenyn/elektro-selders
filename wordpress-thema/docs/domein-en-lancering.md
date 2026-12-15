@@ -15,7 +15,7 @@ keer zelf, voor een echte klant.
 | Vimexx (domein lotusflow.net, DNS) | my.vimexx.nl | eigen Vimexx-klantaccount van David | Domein opgezegd per 05-09-2027. |
 | GitHub (code + documentatie) | github.com/davidgenyn/elektro-selders | davidgenyn | |
 | Netlify (oude Decap-hosting) | app.netlify.com | login via GitHub (davidgenyn), team "Weblotus" | Project elektro-selders **verwijderd op 3 dec 2026**; team gaat op 9 dec 2026 naar Free. Zie §5. |
-| DecapBridge (oude klantlogin Decap) | decapbridge.com | eigenaar: Google-login **persoonlijk Google-account van David**; klantlogin: lotusflow.contact@gmail.com (e-mail) | **Afgesloten 3 dec 2026**: site Elektro Selders verwijderd, klantaccount verwijderd. Het eigenaarsaccount zelf gaf bij "Delete your account" een "unexpected error" en staat nog leeg; onschadelijk. |
+| DecapBridge (oude klantlogin Decap) | decapbridge.com | eigenaar: Google-login **persoonlijk Google-account van David (contact: info@weblotus.be)**; klantlogin: lotusflow.contact@gmail.com (e-mail) | **Afgesloten 3 dec 2026**: site Elektro Selders verwijderd, klantaccount verwijderd. Het eigenaarsaccount zelf gaf bij "Delete your account" een "unexpected error" en staat nog leeg; onschadelijk. |
 
 Les (3 dec 2026): dit blok ontbrak en daardoor was niet meer terug te vinden onder welk Google-account Search Console
 stond. Bij elke nieuwe dienst meteen hier een regel toevoegen.
