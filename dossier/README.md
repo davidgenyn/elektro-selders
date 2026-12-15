@@ -13,7 +13,7 @@
 | Niveau Basic | CyFun 2025, versie 2025-10-01: 34 eisen, 13 key measures. Stand 11-12-2026: **30 aangetoond, 4 gedeeltelijk, 0 afwezig**. 12 van 13 key measures volledig |
 | Beleid | 6 documenten, gebaseerd op de CCB-sjablonen, goedgekeurd door de zaakvoerder op 03-12-2026 |
 | Verificatie | 10 tests uitgevoerd (van buitenaf, van binnenuit, herstel, mens, website). 6 geslaagd, 4 met bevinding |
-| Bewijs | 48 schermafbeeldingen in `bewijs/`, bestandsnaam = datum + onderwerp; wachtwoorden, sleutels, adressen en publieke IP's afgedekt |
+| Bewijs | 72 schermafbeeldingen in `bewijs/`, bestandsnaam = datum + onderwerp; wachtwoorden, sleutels, adressen en publieke IP's afgedekt |
 | Periode | 10-11-2026 tot 11-12-2026, elf werksessies |
 
 Wat er beveiligd is: één router (ASUS RT-AX55), één kantoor-pc (Windows 11), één back-upschijf, één zakelijke mailbox (Gmail), één website (WordPress.com), één smartphone, één printer. Geen server, geen toegang op afstand, geen Microsoft 365.

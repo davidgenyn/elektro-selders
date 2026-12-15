@@ -33,8 +33,8 @@ wijziging met naam en tijdstip in de GitHub-geschiedenis en kan ze teruggedraaid
 | Dienst | Account | Rol |
 |---|---|---|
 | GitHub | davidgenyn | eigenaar repository |
-| Netlify | david.genyn@gmail.com, team Weblotus | eigenaar; Personal-plan 10–25 nov 2026, **sinds 25 nov terug Free** (geen kosten; site gaat offline bij 0 credits) |
-| DecapBridge | david.genyn@gmail.com (Google-login) | **Owner**: enige die site-instellingen (login-URL, GitHub-sleutel) kan wijzigen |
+| Netlify | persoonlijk Google-account van David, team Weblotus | eigenaar; Personal-plan 10–25 nov 2026, **sinds 25 nov terug Free** (geen kosten; site gaat offline bij 0 credits) |
+| DecapBridge | persoonlijk Google-account van David (Google-login) | **Owner**: enige die site-instellingen (login-URL, GitHub-sleutel) kan wijzigen |
 | DecapBridge | lotusflow.contact@gmail.com (wachtwoord) | **Collaborator** = de "klant": kan inhoud bewerken, geen instellingen |
 | Umami Cloud | lotusflow.contact@gmail.com (Google-login), regio EU, Hobby-plan | website "Elektro Selders", ID `3128268b-5f0e-4544-890c-76da63d4afc7` |
 | Google Analytics | lotusflow.contact@gmail.com | property "Elektro Selders website", stream `lotusflow.net`, Measurement ID `G-ZGG925D6E5`, Google tag `GTM-5TJNBBFF` |
