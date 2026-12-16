@@ -199,7 +199,8 @@ verscheen correct. Niet nagekeken: of de bevestigingsmails zijn aangekomen.
 
 ## 6. Afbouw na de test
 
-- Het plan Premium is op 16 dec 2026 verlengd. Na de test mag het niet opnieuw automatisch verlengen.
+- Het plan Premium is op 16 dec 2026 verlengd. Het mag verder verlengd worden (beslist door David op 16 dec 2026);
+  opzeggen gebeurt pas als de test en de demo afgerond zijn.
 - WooCommerce deactiveren en verwijderen haalt de shop weg; de producten en bestellingen blijven in de database
   tot ze apart gewist worden.
 - De regels in het thema hinderen niet als WooCommerce uit staat (`es_woo_hooks` doet dan niets), maar de
