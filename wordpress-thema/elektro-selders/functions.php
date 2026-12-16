@@ -7,7 +7,7 @@
  * - SEO-basis en schema.org (inc/seo.php)
  */
 
-define( 'ES_THEME_VERSION', '2.11' );
+define( 'ES_THEME_VERSION', '2.12' );
 
 
 function es_setup() {
@@ -899,6 +899,7 @@ function es_woo_hooks() {
 	add_action( 'woocommerce_before_main_content', 'es_woo_wrapper_start', 10 );
 	add_action( 'woocommerce_after_main_content', 'es_woo_wrapper_end', 10 );
 	add_filter( 'woocommerce_show_page_title', '__return_false' );
+	add_action( 'woocommerce_before_shop_loop', 'es_woo_categorie_knoppen', 5 );
 }
 add_action( 'wp', 'es_woo_hooks' );
 
@@ -913,4 +914,22 @@ function es_woo_wrapper_start() {
 
 function es_woo_wrapper_end() {
 	echo '</div></div>';
+}
+
+/** Rij categorieknoppen boven de productlijst. */
+function es_woo_categorie_knoppen() {
+	if ( ! ( is_shop() || is_product_category() ) ) {
+		return;
+	}
+	$cats = get_terms( array( 'taxonomy' => 'product_cat', 'hide_empty' => true, 'parent' => 0, 'orderby' => 'id' ) );
+	if ( is_wp_error( $cats ) || ! $cats ) {
+		return;
+	}
+	$huidig = is_product_category() ? (int) get_queried_object_id() : 0;
+	echo '<nav class="es-woo-cats" aria-label="Categorieën">';
+	echo '<a href="' . esc_url( wc_get_page_permalink( 'shop' ) ) . '"' . ( $huidig ? '' : ' class="is-current"' ) . '>Alle producten</a>';
+	foreach ( $cats as $cat ) {
+		echo '<a href="' . esc_url( get_term_link( $cat ) ) . '"' . ( $huidig === (int) $cat->term_id ? ' class="is-current"' : '' ) . '>' . esc_html( $cat->name ) . '</a>';
+	}
+	echo '</nav>';
 }

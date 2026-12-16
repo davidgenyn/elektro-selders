@@ -11,7 +11,7 @@ Alles in deze shop is fictief: bedrijf, producten, prijzen, verzendkosten en kla
 | Onderdeel | Stand op 16 dec 2026 |
 |---|---|
 | Plugin | WooCommerce 11.3.2, actief |
-| Thema | Elektro Selders v2.11 (WooCommerce-ondersteuning sinds v2.10) |
+| Thema | Elektro Selders v2.12 (WooCommerce-ondersteuning sinds v2.10) |
 | Adres | `https://lotusflow.net/webshop/` |
 | Zichtbaarheid | afgeschermd: winkelpagina's tonen "binnenkort" aan wie niet ingelogd is |
 | Producten | 20, in 5 categorieën, 3 met varianten |
@@ -99,6 +99,12 @@ geen foto, geen bestelknop. Het thema had geen WooCommerce-ondersteuning. Wijzig
   853 px nodig; tussen 760 en 860 px brak het over twee regels.
 - `style.css`: webshopknoppen in het blauw van de huisstijl met ronde hoeken, prijzen in donkerblauw.
 
+**v2.12**
+- `functions.php`: rij categorieknoppen boven de productlijst (`es_woo_categorie_knoppen`): "Alle producten"
+  en één knop per categorie met producten; de actieve categorie is ingekleurd. Een categoriepagina heeft het
+  adres `/product-categorie/<naam>/`.
+- `style.css`: opmaak van die knoppen (`.es-woo-cats`).
+
 De drie bestanden in `wordpress-thema/elektro-selders/` zijn byte voor byte gelijk aan wat op de site staat
 (SHA-256 vergeleken op 16 dec 2026).
 
@@ -175,13 +181,13 @@ verscheen correct. Niet nagekeken: of de bevestigingsmails zijn aangekomen.
 - Webshop-overzicht, productpagina, winkelwagen, afrekenen en bevestiging: in de huisstijl.
 - Menu op 1280 px (volledig), 820 px en 375 px (hamburger).
 - Variant kiezen bij de installatiekabel: prijs past zich aan, bestelknop wordt actief.
+- Categorieknoppen: op `/webshop/` is "Alle producten" actief; `/product-categorie/kabel-en-draad/` toont 4 producten.
 - Afscherming: zonder login tonen `/webshop/` en `/winkelwagen/` het "binnenkort"-bericht; Home en Diensten niet.
 
 ## 5. Open punten
 
 | Punt | Status |
 |---|---|
-| Categorieën zichtbaar maken op de webshoppagina (rij knoppen) | voorgesteld, wacht op akkoord |
 | Bij afrekenen stond het land voor het ingelogde account op Verenigde Staten | niet getest voor een nieuwe bezoeker |
 | Knoppen "Doorgaan naar afrekenen" en "Bestelling plaatsen" in huisstijl | stijlregel staat erin, niet nagekeken |
 | Bevestigingsmails van de testbestelling | niet nagekeken |
