@@ -2,7 +2,7 @@
 Theme Name: Elektro Selders
 Description: Huisstijlthema voor Elektro Selders (wit/blauw). Header, menu en footer zitten in het thema; de klant bewerkt alleen pagina's.
 Author: Weblotus
-Version: 2.9
+Version: 2.11
 Requires at least: 6.4
 Requires PHP: 7.4
 Text Domain: elektro-selders
@@ -92,7 +92,7 @@ h3 { font-size: 1.3rem; }
   cursor: pointer;
   color: var(--es-dark);
 }
-@media (max-width: 760px) {
+@media (max-width: 880px) {
   .es-nav__toggle { display: block; }
   .es-nav { display: none; width: 100%; }
   .es-nav.is-open { display: block; }
@@ -202,3 +202,39 @@ body:not(.home) .es-content { padding-top: 2rem; }
 .es-portaal__fout { background: #FDECEC; border: 1px solid #B23B3B; color: #8a1f1f; padding: .7rem 1rem; border-radius: 8px; }
 .es-portaal__ok { background: #E8F5E9; border: 1px solid #2E7D32; color: #1b5e20; padding: .7rem 1rem; border-radius: 8px; }
 .es-cal { width: 100%; min-height: 600px; overflow: auto; }
+
+/* ---------- Webshop (WooCommerce) ---------- */
+.es-content > .es-woo__inner { padding: 0 1.25rem 3rem; box-sizing: border-box; }
+.es-page-title .es-woo-kop { max-width: var(--es-max); margin: 0 auto; color: var(--es-dark); font-size: 2.4rem; font-weight: 600; line-height: 1.2; }
+.woocommerce-cart .es-content > .alignwide,
+.woocommerce-checkout .es-content > .alignwide { padding-left: 1.25rem; padding-right: 1.25rem; padding-bottom: 3rem; box-sizing: border-box; }
+.es-nav a { white-space: nowrap; }
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit,
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt,
+.wc-block-components-button:not(.is-link) {
+  background: var(--es-blue);
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  padding: .65rem 1.4rem;
+  font-weight: 500;
+}
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+.woocommerce input.button:hover,
+.woocommerce #respond input#submit:hover,
+.woocommerce a.button.alt:hover,
+.woocommerce button.button.alt:hover,
+.woocommerce input.button.alt:hover,
+.wc-block-components-button:not(.is-link):hover {
+  background: var(--es-dark);
+  color: #fff;
+}
+.woocommerce ul.products li.product .price,
+.woocommerce div.product p.price,
+.woocommerce div.product span.price { color: var(--es-dark); }

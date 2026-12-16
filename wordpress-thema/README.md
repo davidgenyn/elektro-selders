@@ -1,4 +1,4 @@
-# WordPress-thema "Elektro Selders" v2.9 (Weblotus)
+# WordPress-thema "Elektro Selders" v2.11 (Weblotus)
 
 Klassiek WordPress-thema voor klantsites die de klant zelf bewerkt. Staat sinds 25 nov 2026 op de
 WordPress.com-site van Elektro Selders (`famous-pirate-blizzard.wpcomstaging.com`, plan Premium), waaraan
@@ -35,14 +35,18 @@ wordt niet meer gebruikt; die code blijft als archief in de hoofdmap van deze re
   gebruikers-sitemap toonden aan iedereen de aanmeldnaam van de beheerder. Het thema sluit die vier af voor
   niet-aangemelde bezoekers (`rest_pre_dispatch`, `template_redirect`, `wp_sitemaps_add_provider`).
   Eerder genoteerd als "niet af te schermen op het plan Premium"; dat gold voor plugins, niet voor het eigen thema.
+- **Webshop** (v2.10–2.11): ondersteuning voor WooCommerce — productpagina, winkelwagen en afrekenen in de
+  huisstijl, "Webshop" in menu en footer, hamburgermenu vanaf 880 px. Testwebshop opgezet op 16 dec 2026 met
+  20 fictieve producten; afgeschermd voor bezoekers. Zie `docs/webshop.md`.
 
 ## Bestanden
 ```
-style.css       huisstijl (v2.9)
+style.css       huisstijl (v2.11)
 functions.php   alles in één bestand: setup, Bedrijfsgegevens, rol Klant, sjablonen + FAQ, SEO + FAQPage
 header.php, footer.php, page.php, index.php, single.php, 404.php, logo.png
 docs/domein-en-lancering.md   domein koppelen, DNS bij Vimexx, lanceren, Netlify stopzetten (met screenshots)
 docs/klant-handleiding.md     voor de klant: inloggen, tekst/foto/FAQ aanpassen, Bedrijfsgegevens (met screenshots)
+docs/webshop.md               testwebshop met WooCommerce: kosten, stappen, instellingen, valkuilen (16 dec 2026)
 docs/mijn-elektro-plan.md     fase 3: klantenzone "Mijn Elektro" + afspraken via Cal.com (gebouwd en getest 25 nov, incl. Cal.com-opzet)
 ```
 Alles in één `functions.php` zodat het via Weergave → Thema bestand editor in het dashboard geplaatst kan worden

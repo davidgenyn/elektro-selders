@@ -7,11 +7,12 @@
  * - SEO-basis en schema.org (inc/seo.php)
  */
 
-define( 'ES_THEME_VERSION', '2.9' );
+define( 'ES_THEME_VERSION', '2.11' );
 
 
 function es_setup() {
 	add_theme_support( 'title-tag' );
+	add_theme_support( 'woocommerce' );
 	add_theme_support( 'post-thumbnails' );
 	add_theme_support( 'align-wide' );
 	add_theme_support( 'wp-block-styles' );
@@ -45,6 +46,7 @@ function es_fallback_menu() {
 		'Diensten'  => '/diensten/',
 		'Over ons'  => '/over-ons/',
 		'Contact'   => '/contact/',
+		'Webshop'   => '/webshop/',
 	);
 	$current = trailingslashit( wp_parse_url( home_url( add_query_arg( array() ) ), PHP_URL_PATH ) );
 	echo '<ul>';
@@ -880,4 +882,35 @@ function es_klanten_pagina() {
 	}
 	if ( ! $users ) { echo '<tr><td colspan="6">Nog geen klanten.</td></tr>'; }
 	echo '</tbody></table></div>';
+}
+
+
+/* ====================== Webshop (WooCommerce) ====================== */
+/**
+ * WooCommerce in de huisstijl: eigen titelbalk en inhoudsbreedte, geen zijbalk.
+ */
+function es_woo_hooks() {
+	if ( ! class_exists( 'WooCommerce' ) ) {
+		return;
+	}
+	remove_action( 'woocommerce_before_main_content', 'woocommerce_output_content_wrapper', 10 );
+	remove_action( 'woocommerce_after_main_content', 'woocommerce_output_content_wrapper_end', 10 );
+	remove_action( 'woocommerce_sidebar', 'woocommerce_get_sidebar', 10 );
+	add_action( 'woocommerce_before_main_content', 'es_woo_wrapper_start', 10 );
+	add_action( 'woocommerce_after_main_content', 'es_woo_wrapper_end', 10 );
+	add_filter( 'woocommerce_show_page_title', '__return_false' );
+}
+add_action( 'wp', 'es_woo_hooks' );
+
+function es_woo_wrapper_start() {
+	if ( function_exists( 'is_product' ) && is_product() ) {
+		echo '<div class="es-page-title"><p class="es-woo-kop">Webshop</p></div>';
+	} else {
+		echo '<div class="es-page-title"><h1>' . esc_html( woocommerce_page_title( false ) ) . '</h1></div>';
+	}
+	echo '<div class="es-content"><div class="alignwide es-woo__inner">';
+}
+
+function es_woo_wrapper_end() {
+	echo '</div></div>';
 }
