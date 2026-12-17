@@ -1,4 +1,4 @@
-# WordPress-thema "Elektro Selders" v2.12 (Weblotus)
+# WordPress-thema "Elektro Selders" v2.13 (Weblotus)
 
 Klassiek WordPress-thema voor klantsites die de klant zelf bewerkt. Staat sinds 25 nov 2026 op de
 WordPress.com-site van Elektro Selders (`famous-pirate-blizzard.wpcomstaging.com`, plan Premium), waaraan
@@ -35,13 +35,13 @@ wordt niet meer gebruikt; die code blijft als archief in de hoofdmap van deze re
   gebruikers-sitemap toonden aan iedereen de aanmeldnaam van de beheerder. Het thema sluit die vier af voor
   niet-aangemelde bezoekers (`rest_pre_dispatch`, `template_redirect`, `wp_sitemaps_add_provider`).
   Eerder genoteerd als "niet af te schermen op het plan Premium"; dat gold voor plugins, niet voor het eigen thema.
-- **Webshop** (v2.10–2.12): ondersteuning voor WooCommerce — productpagina, winkelwagen en afrekenen in de
-  huisstijl, "Webshop" in menu en footer, hamburgermenu vanaf 880 px, categorieknoppen boven de productlijst. Testwebshop opgezet op 16 dec 2026 met
+- **Webshop** (v2.10–2.13): ondersteuning voor WooCommerce — productpagina, winkelwagen en afrekenen in de
+  huisstijl, "Webshop" in menu en footer, hamburgermenu vanaf 880 px, categorieknoppen boven de productlijst, afgeschermde shop zichtbaar voor wie ingelogd is. Testwebshop opgezet op 16 dec 2026 met
   20 fictieve producten; afgeschermd voor bezoekers. Zie `docs/webshop.md`.
 
 ## Bestanden
 ```
-style.css       huisstijl (v2.12)
+style.css       huisstijl (v2.13)
 functions.php   alles in één bestand: setup, Bedrijfsgegevens, rol Klant, sjablonen + FAQ, SEO + FAQPage
 header.php, footer.php, page.php, index.php, single.php, 404.php, logo.png
 docs/domein-en-lancering.md   domein koppelen, DNS bij Vimexx, lanceren, Netlify stopzetten (met screenshots)

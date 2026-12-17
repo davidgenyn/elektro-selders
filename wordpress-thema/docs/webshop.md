@@ -11,9 +11,9 @@ Alles in deze shop is fictief: bedrijf, producten, prijzen, verzendkosten en kla
 | Onderdeel | Stand op 16 dec 2026 |
 |---|---|
 | Plugin | WooCommerce 11.3.2, actief |
-| Thema | Elektro Selders v2.12 (WooCommerce-ondersteuning sinds v2.10) |
+| Thema | Elektro Selders v2.13 (WooCommerce-ondersteuning sinds v2.10) |
 | Adres | `https://lotusflow.net/webshop/` |
-| Zichtbaarheid | afgeschermd: winkelpagina's tonen "binnenkort" aan wie niet ingelogd is |
+| Zichtbaarheid | afgeschermd: winkelpagina's tonen "binnenkort" aan wie niet ingelogd is; elke ingelogde gebruiker ziet de shop en kan bestellen (v2.13) |
 | Producten | 20, in 5 categorieën, 3 met varianten |
 | Afbeeldingen | 20 eigen tekeningen (PNG, 800 × 800) |
 | Betaling | overschrijving, zonder rekeningnummer |
@@ -105,6 +105,15 @@ geen foto, geen bestelknop. Het thema had geen WooCommerce-ondersteuning. Wijzig
   adres `/product-categorie/<naam>/`.
 - `style.css`: opmaak van die knoppen (`.es-woo-cats`).
 
+**v2.13** (17 dec 2026)
+- `functions.php`: elke ingelogde gebruiker ziet de afgeschermde winkel en kan bestellen
+  (`es_woo_ingelogd_ziet_winkel` op het filter `woocommerce_coming_soon_exclude`). Aanleiding: WooCommerce laat
+  bij "Binnenkort beschikbaar" alleen gebruikers door met het recht `manage_woocommerce` (beheerder,
+  winkelbeheerder); de rol Klant (`bea`) en de klanten van Mijn Elektro kregen het "binnenkort"-bericht.
+  Nagelezen in `woocommerce/src/Internal/ComingSoon/ComingSoonRequestHandler.php` (WooCommerce 11.3.2).
+  De rechten van de rollen zijn niet gewijzigd: bestellen vraagt geen bijzondere rechten, producten en
+  bestellingen beheren blijft voor de beheerder.
+
 De drie bestanden in `wordpress-thema/elektro-selders/` zijn byte voor byte gelijk aan wat op de site staat
 (SHA-256 vergeleken op 16 dec 2026).
 
@@ -193,6 +202,7 @@ verscheen correct. Niet nagekeken: of de bevestigingsmails zijn aangekomen.
 | Bevestigingsmails van de testbestelling | niet nagekeken |
 | "Mijn account" van WooCommerce naast de klantenzone "Mijn Elektro" | keuze nog te maken |
 | Het "binnenkort"-bericht is standaardtekst van WooCommerce | aan te passen |
+| Bestellen als gebruiker `bea` (rol Klant) en als klant van Mijn Elektro | door David te testen; niet getest door Claude |
 | Privacytekst: alinea over cookies | af te stemmen op de site |
 | Betaalprovider (Mollie) in testmodus | niet gedaan |
 | Yoast SEO staat gedeactiveerd | zo gelaten |

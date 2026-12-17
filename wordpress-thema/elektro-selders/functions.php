@@ -7,7 +7,7 @@
  * - SEO-basis en schema.org (inc/seo.php)
  */
 
-define( 'ES_THEME_VERSION', '2.12' );
+define( 'ES_THEME_VERSION', '2.13' );
 
 
 function es_setup() {
@@ -933,3 +933,9 @@ function es_woo_categorie_knoppen() {
 	}
 	echo '</nav>';
 }
+
+/** Afgeschermde webshop ("Binnenkort beschikbaar"): wie ingelogd is, ziet de winkel wel en kan bestellen. */
+function es_woo_ingelogd_ziet_winkel( $uitgesloten ) {
+	return $uitgesloten || is_user_logged_in();
+}
+add_filter( 'woocommerce_coming_soon_exclude', 'es_woo_ingelogd_ziet_winkel' );
