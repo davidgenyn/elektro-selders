@@ -64,7 +64,7 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 4 die niet
 
 - De providerrouter is de grens, of een eigen router met DMZ/bridge erachter. In het lab hangt de ASUS achter de thuisrouter van de dienstverlener.
 - De kantoor-pc is fysiek; in het lab een VM. Gevolgen: Memory integrity kan aan, back-upschijf zit rechtstreeks in de pc, geen gedeelde map.
-- De printer hangt op het kantoornetwerk en krijgt dezelfde behandeling als de router.
+- De printer hangt op het kantoornetwerk en krijgt dezelfde behandeling als de router: standaardwachtwoord van de beheerpagina wijzigen, firmware bijwerken.
 - Beleid wordt op papier ondertekend; hier is de goedkeuring in de werksessie vastgelegd.
 - AiProtection (Trend Micro) is een keuze van de klant; alternatieven staan in het hoofddossier, deel 4.
 

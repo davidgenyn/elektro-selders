@@ -10,7 +10,7 @@ CyFun Basic 2025, ID.AM-01.1 (hardware), ID.AM-02.1 (software en diensten), ID.A
 | Kantoor-pc | Windows 11 Enterprise 26H2 (lab: VirtualBox-VM Win11-Lab) | administratie, e-mail, facturatie | zaakvoerder | Windows Update automatisch | kantoornetwerk, bekabeld, achter de router | 22-11-2026 |
 | Back-upschijf | WD Elements 1 TB, USB, NTFS | File History | zaakvoerder | — | geen; alleen aangesloten tijdens de back-up | 11-11-2026 |
 | Smartphone | Samsung Galaxy A56, Android | authenticator-app (MFA mailbox en WordPress.com), telefonie | zaakvoerder | Android 15, beveiligingspatch 05-11-2026; updates door Samsung. Schermvergrendeling: pincode en vingerafdruk. Google Play Protect aan, geen schadelijke apps (11-12-2026) | kantoorwifi ElektroSelders; mobiele data | 11-12-2026 |
-| Printer | Brother DCP-J1460DW, multifunctioneel | afdrukken, scannen | zaakvoerder | firmware: nog na te kijken | wifi (lab: thuisnetwerk, niet het kantoornetwerk) | open |
+| Printer | Brother DCP-J1460DW, multifunctioneel | afdrukken, scannen | zaakvoerder | zelfde behandeling als de router: standaardwachtwoord van de beheerpagina wijzigen, firmware bijwerken | kantoorwifi ElektroSelders, 192.168.50.221 | 19-12-2026 (op het kantoornetwerk gezet) |
 
 Niet aanwezig: server, NAS, vaste telefoon, kassasysteem, camera's.
 
@@ -60,3 +60,4 @@ Geen andere software op de kantoor-pc. Elke installatie gebeurt via `labadmin` e
 | Datum | Door | Wat |
 |---|---|---|
 | 02-12-2026 | dienstverlener | eerste versie; prioriteit en afvoer toegevoegd (uit CCB-sjabloon Assetmanagement) |
+| 19-12-2026 | dienstverlener | printer van het thuisnetwerk naar het kantoornetwerk ElektroSelders gezet (192.168.50.221) |
