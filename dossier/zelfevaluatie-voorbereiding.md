@@ -16,7 +16,7 @@ Elke eis krijgt twee scores van 1 tot 5:
 
 Minimum voor Basic: gemiddeld ≥ 2,5, én elke key measure afzonderlijk ≥ 2,5.
 
-Uitgangspunten bij het scoren: beleid 00–05 is op 03-12-2026 goedgekeurd (documentatie 3 waar het beleid de eis dekt); een maatregel met bewijs én test staat op uitvoering 3; een routine die nog niet één keer gelopen heeft staat op 2; niveau 4 pas na meerdere controledagen.
+Uitgangspunten bij het scoren: beleid 00–05 is op 03-12-2026 goedgekeurd, beleid 06 op 19-12-2026 (documentatie 3 waar het beleid de eis dekt); een maatregel met bewijs én test staat op uitvoering 3; een routine die nog niet één keer gelopen heeft staat op 2; niveau 4 pas na meerdere controledagen.
 
 ## Scores per eis
 
@@ -43,7 +43,7 @@ KM = key measure. D = documentatie, U = uitvoering.
 | PR.AA-05.2 toegang kritieke info | KM | 3 | 3 | 3,0 | toegangsrechten deel 2 |
 | PR.AA-05.3 least privilege | KM | 3 | 3 | 3,0 | toegangsrechten deel 3; bewijs Security-log |
 | PR.AA-05.4 geen admin dagelijks | KM | 3 | 3 | 3,0 | Small punt 6 |
-| PR.AA-06.1 fysieke toegang | | 2 | 2 | 2,0 | advies 5c; geen eigen document; "should" |
+| PR.AA-06.1 fysieke toegang | | 3 | 2 | 2,5 | beleid 06 goedgekeurd 19-12-2026 (documentatie van 2 naar 3); uitvoering: advies 5c, in het lab geen kantoor om het op toe te passen; "should" |
 | PR.AT-01.1 opleiding | | 3 | 2 | 2,5 | 10 gouden regels aanvaard; phishingtest 2/6; jaarlijkse oefening nog niet gelopen |
 | PR.DS-01.9 afvoer | | 3 | 2 | 2,5 | inventaris deel 5; nog nooit toegepast |
 | PR.DS-11.1 back-up | KM | 3 | 3 | 3,0 | beleid 04; restore getest 11-11 en 03-12 |
@@ -63,7 +63,7 @@ KM = key measure. D = documentatie, U = uitvoering.
 
 | | Documentatie | Uitvoering | Gemiddeld |
 |---|---|---|---|
-| Alle 34 | 2,97 | 2,76 | **2,87** |
+| Alle 34 | 3,00 | 2,76 | **2,88** |
 | 13 key measures | 3,00 | 2,92 | **2,96** |
 | Laagste key measure | | | 2,5 (PR.AA-05.1, herziening pas mei 2027) |
 
@@ -75,11 +75,13 @@ Bestand: `CyFun2025_Self-Assessment_BASIC_Elektro-Selders_2026-12-11_TEST.xlsx` 
 
 | | Score | Drempel Basic |
 |---|---|---|
-| Total Maturity level | **2,82** | 2,5 |
+| Total Maturity level | **2,83** (was 2,82 tot 19-12-2026) | 2,5 |
 | 12 key measures | 3,0 | 2,5 |
 | PR.AA-05.1 (key measure) | 2,5 | 2,5 |
 
-De tool komt op 2,82 en niet op 2,87 omdat ze anders middelt: eerst per categorie (17 categorieën), dan het gemiddelde van die categorieën. Hierboven is het gemiddelde over de 34 eisen genomen. Laagste categorieën, elk 2,5: GV.RR, ID.IM, PR.AT, RS.MA, RS.CO.
+Bijgewerkt op 19-12-2026: PR.AA-06.1 documentatie van 2 naar 3 (beleid 06); de categorie PR.AA gaat van 2,72 naar 2,84 en het totaal van 2,82 naar 2,83. De invuldatum in de tool blijft 11-12-2026.
+
+De tool komt op 2,83 en niet op 2,88 omdat ze anders middelt: eerst per categorie (17 categorieën), dan het gemiddelde van die categorieën. Hierboven is het gemiddelde over de 34 eisen genomen. Laagste categorieën, elk 2,5: GV.RR, ID.IM, PR.AT, RS.MA, RS.CO.
 
 Let op bij het downloaden: op atwork.safeonweb.be/cyberfundamentals-toolbox staat de tool voor CyFun **2023** (`CyFun2023_Self-Assessment_tool_V2025-10-21.xlsx`; de datum in de naam is de toolversie, niet het raamwerk). De tool voor 2025 staat op cyfun.eu/en/cyberfundamentals-framework-2025, per niveau een apart bestand.
 

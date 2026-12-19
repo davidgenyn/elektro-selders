@@ -100,7 +100,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | GV.OC-03.1 | Wettelijke en reglementaire eisen geïdentificeerd | Aangetoond | beleid 00, deel 4 |
 | GV.RM-03.1 | Strategie voor cyberrisico's | Aangetoond | beleid 00, deel 5 |
 | GV.RR-04.1 | Personeel met toegang tot kritieke info geauthenticeerd | Gedeeltelijk | Persoonlijke accounts; MFA op mailbox en WordPress.com. Lokale Windows-accounts zonder MFA |
-| GV.PO-01.1 | Beleid en procedures vastgelegd, goedgekeurd, gecommuniceerd | Aangetoond | beleid 00–05, goedgekeurd 03-12-2026; jaarlijkse herziening |
+| GV.PO-01.1 | Beleid en procedures vastgelegd, goedgekeurd, gecommuniceerd | Aangetoond | beleid 00–05, goedgekeurd 03-12-2026; beleid 06, goedgekeurd 19-12-2026; jaarlijkse herziening |
 | ID.AM-01.1 | Inventaris infrastructuur | Aangetoond | `inventaris.md`, deel 1; smartphone nagekeken 05-12-2026; firmware printer nog na te kijken |
 | ID.AM-02.1 | Inventaris software en diensten | Aangetoond | `inventaris.md`, deel 2 |
 | ID.AM-05.1 | Prioritering van middelen | Aangetoond | `inventaris.md` deel 4; beleid 00 deel 5 |
@@ -109,7 +109,7 @@ Elke eis, met de stand op 21 november 2026. "Aangetoond" = maatregel met datum e
 | ID.RA-05.1 | Risicoanalyse | Aangetoond | beleid 00, deel 5: kans, impact, maatregel, restrisico |
 | ID.IM-03.1 | Evaluatie na incident | Aangetoond | incidentcontactblad, "Na het incident" |
 | PR.AA-03.1 | Wifi veilig ingesteld, beheerd en gemonitord | Gedeeltelijk | Instellingen aangetoond (Small punt 4); monitoring niet |
-| PR.AA-06.1 | Fysieke toegang ("should") | Gedeeltelijk | Advies gegeven (Small 5c) |
+| PR.AA-06.1 | Fysieke toegang ("should") | Gedeeltelijk | beleid 06 fysieke toegang, goedgekeurd 19-12-2026; toepassing bij de klant (lab: geen kantoor); advies Small 5c |
 | PR.AT-01.1 | Opleidingsprogramma | Aangetoond | 10 gouden regels aanvaard 03-12-2026; jaarlijkse herhaling en bij elke nieuwe gebruiker |
 | PR.DS-01.9 | Veilige afvoer van toestellen | Aangetoond | `inventaris.md`, deel 5 |
 | PR.PS-05.1 | Web- en e-mailfilters | Aangetoond | Edge SmartScreen; Gmail-spamfilter |

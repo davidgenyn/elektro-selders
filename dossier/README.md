@@ -30,7 +30,7 @@ Wat er beveiligd is: één router (ASUS RT-AX55), één kantoor-pc (Windows 11),
 | `inventaris.md` | Hardware, software en diensten, gegevens, prioriteit, afvoer | klant (bijhouden) |
 | `toegangsrechten.md` | Accounts, rechten, kritieke informatie, least privilege, herziening | klant (bijhouden) |
 | `incidentcontactblad-sjabloon.md` | Wie bellen, eerste handelingen, classificatie, datalekmelding, evaluatie | klant (afdrukken, in de kast) |
-| `beleid/00` t.e.m. `05` | Cyberbeveiligingsbeleid (met risicoanalyse), wachtwoorden, netwerk, updates, back-up en herstel, 10 gouden regels | klant (ondertekenen, jaarlijks) |
+| `beleid/00` t.e.m. `06` | Cyberbeveiligingsbeleid (met risicoanalyse), wachtwoorden, netwerk, updates, back-up en herstel, 10 gouden regels, fysieke toegang | klant (ondertekenen, jaarlijks) |
 | `schema-lab.html`, `schema-lab-ip.md` | Netwerkschema, met adressen | dienstverlener |
 | `bewijs/` | Schermafbeeldingen | verificateur |
 
@@ -43,7 +43,7 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 4 die niet
 | PR.IR-01.2 segmentatie | Alleen gast/kantoor gescheiden | Meer is er niet te segmenteren bij één pc |
 | GV.RR-04.1 authenticatie | Lokale Windows-accounts zonder MFA | Vraagt Microsoft Entra (Microsoft 365 Business); bewuste keuze zonder abonnement |
 | PR.AA-03.1 wifi | Monitoring | AiProtection dekt het deels sinds 03-12; geen aparte wifi-monitoring |
-| PR.AA-06.1 fysiek | Alleen advies gegeven | "Should", geen harde eis; klant beslist |
+| PR.AA-06.1 fysiek | Beleid 06 goedgekeurd 19-12-2026; toepassing bij de klant | "Should", geen harde eis; in het lab geen kantoor |
 
 ## Verificatie in één oogopslag
 
@@ -82,6 +82,6 @@ Volledige tabel met toelichting: hoofddossier, deel 3. Hier alleen de 4 die niet
 
 ## Nog te doen
 
-Zelfevaluatie in de officiële CCB-tool (11-12-2026): Total Maturity level 2,82; 12 key measures op 3,0 en PR.AA-05.1 op 2,5 (drempel 2,5).
+Zelfevaluatie in de officiële CCB-tool (11-12-2026, bijgewerkt 19-12-2026): Total Maturity level 2,83; 12 key measures op 3,0 en PR.AA-05.1 op 2,5 (drempel 2,5).
 
 Na de fiber-installatie (december 2026): DMZ en vast IP op de nieuwe box, scans herhalen, IPv6-scan. Verder: printer afwerken, restore-test website. Automattic DPA: aangevraagd en ontvangen op 11-12-2026, niet teruggestuurd (lab); bij een echte klant vult de klant zelf in en stuurt hij ze terug. Volgend niveau: Microsoft 365 Business Premium met Entra (MFA op Windows, Intune, Defender for Business) als stap naar CyFun Important.
